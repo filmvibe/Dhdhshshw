@@ -1,6 +1,0 @@
-{
-  "name": "خريطة عالم Family Time ثلاثية الأبعاد",
-  "description": "خريطة تفاعلية ثلاثية الأبعاد لعالم لعبة Family Time مبنية على المجسمات والخامات المستخرجة والتضاريس الإجرائية.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
