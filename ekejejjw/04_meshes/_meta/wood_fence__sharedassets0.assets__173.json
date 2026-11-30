@@ -1,0 +1,83 @@
+{
+ "m_Name": "wood_fence",
+ "m_SubMeshes": [
+  {
+   "firstByte": 0,
+   "indexCount": 954,
+   "topology": 0,
+   "baseVertex": 0,
+   "firstVertex": 0,
+   "vertexCount": 468,
+   "localAABB": {
+    "m_Center": {
+     "x": 0.5,
+     "y": 0.44999998807907104,
+     "z": -2.2351741790771484e-08
+    },
+    "m_Extent": {
+     "x": 0.5,
+     "y": 0.44999998807907104,
+     "z": 0.040000010281801224
+    }
+   }
+  }
+ ],
+ "m_Shapes": {
+  "vertices": [],
+  "shapes": [],
+  "channels": [],
+  "fullWeights": []
+ },
+ "m_BindPose": [],
+ "m_BoneNameHashes": [],
+ "m_RootBoneNameHash": 0,
+ "m_BonesAABB": [],
+ "m_VariableBoneCountWeights": {
+  "m_Data": []
+ },
+ "m_MeshCompression": 0,
+ "m_IsReadable": true,
+ "m_KeepVertices": false,
+ "m_KeepIndices": false,
+ "m_IndexFormat": 0,
+ "m_LocalAABB": {
+  "m_Center": {
+   "x": 0.5,
+   "y": 0.44999998807907104,
+   "z": -2.2351741790771484e-08
+  },
+  "m_Extent": {
+   "x": 0.5,
+   "y": 0.44999998807907104,
+   "z": 0.040000010281801224
+  }
+ },
+ "m_MeshUsageFlags": 0,
+ "m_CookingOptions": 30,
+ "m_BakedConvexCollisionMesh": [],
+ "m_BakedTriangleCollisionMesh": [],
+ "m_MeshMetrics[0]": 2.2552199363708496,
+ "m_MeshMetrics[1]": 1.0,
+ "m_StreamData": {
+  "offset": 0,
+  "size": 0,
+  "path": ""
+ },
+ "m_MeshLodInfo": {
+  "m_LodSelectionCurve": {
+   "m_LodSlope": 0.0,
+   "m_LodBias": 0.0
+  },
+  "m_NumLevels": 1,
+  "m_SubMeshes": [
+   {
+    "m_Levels": [
+     {
+      "m_IndexStart": 0,
+      "m_IndexCount": 0
+     }
+    ]
+   }
+  ]
+ }
+}

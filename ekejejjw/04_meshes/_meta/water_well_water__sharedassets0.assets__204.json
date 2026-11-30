@@ -1,0 +1,83 @@
+{
+ "m_Name": "water_well_water",
+ "m_SubMeshes": [
+  {
+   "firstByte": 0,
+   "indexCount": 972,
+   "topology": 0,
+   "baseVertex": 0,
+   "firstVertex": 0,
+   "vertexCount": 217,
+   "localAABB": {
+    "m_Center": {
+     "x": 0.0033357739448547363,
+     "y": 0.4127289354801178,
+     "z": -0.0039241015911102295
+    },
+    "m_Extent": {
+     "x": 0.9616789817810059,
+     "y": 0.4514360725879669,
+     "z": 0.9786664247512817
+    }
+   }
+  }
+ ],
+ "m_Shapes": {
+  "vertices": [],
+  "shapes": [],
+  "channels": [],
+  "fullWeights": []
+ },
+ "m_BindPose": [],
+ "m_BoneNameHashes": [],
+ "m_RootBoneNameHash": 0,
+ "m_BonesAABB": [],
+ "m_VariableBoneCountWeights": {
+  "m_Data": []
+ },
+ "m_MeshCompression": 0,
+ "m_IsReadable": true,
+ "m_KeepVertices": false,
+ "m_KeepIndices": false,
+ "m_IndexFormat": 0,
+ "m_LocalAABB": {
+  "m_Center": {
+   "x": 0.0033357739448547363,
+   "y": 0.4127289354801178,
+   "z": -0.0039241015911102295
+  },
+  "m_Extent": {
+   "x": 0.9616789817810059,
+   "y": 0.4514360725879669,
+   "z": 0.9786664247512817
+  }
+ },
+ "m_MeshUsageFlags": 0,
+ "m_CookingOptions": 30,
+ "m_BakedConvexCollisionMesh": [],
+ "m_BakedTriangleCollisionMesh": [],
+ "m_MeshMetrics[0]": 73.04226684570312,
+ "m_MeshMetrics[1]": 1.0,
+ "m_StreamData": {
+  "offset": 0,
+  "size": 0,
+  "path": ""
+ },
+ "m_MeshLodInfo": {
+  "m_LodSelectionCurve": {
+   "m_LodSlope": 0.0,
+   "m_LodBias": 0.0
+  },
+  "m_NumLevels": 1,
+  "m_SubMeshes": [
+   {
+    "m_Levels": [
+     {
+      "m_IndexStart": 0,
+      "m_IndexCount": 0
+     }
+    ]
+   }
+  ]
+ }
+}
