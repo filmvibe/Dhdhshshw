@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7818182656
+ },
+ "m_Name": "",
+ "behaviorShader": {
+  "m_FileID": 2,
+  "m_PathID": 283
+ },
+ "debugSightShader": {
+  "m_FileID": 2,
+  "m_PathID": 262
+ },
+ "smallSightCone": {
+  "m_FileID": 2,
+  "m_PathID": 1682
+ },
+ "bigSightCone": {
+  "m_FileID": 2,
+  "m_PathID": 1681
+ },
+ "smallObjUpdateFrequency": 60.0,
+ "largeObjUpdateFrequency": 30.0,
+ "sharedFactionDeltaStrideLength": 20.0,
+ "maxExtraLookEvents": 5000,
+ "nearPerFarIterations": 3,
+ "failLookFlushInterval": 0.5,
+ "debugSight": 0,
+ "debugToggleCurrentTargets": 1,
+ "__script__": "unknown"
+}

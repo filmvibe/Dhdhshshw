@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 424
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 327
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 324
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 563
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 564
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Patreon Logo",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

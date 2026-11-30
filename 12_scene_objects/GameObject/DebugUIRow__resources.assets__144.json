@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 881
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1553
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1509
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1470
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1511
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DebugUIRow",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

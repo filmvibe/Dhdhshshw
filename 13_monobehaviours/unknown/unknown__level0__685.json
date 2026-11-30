@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42328915968
+ },
+ "m_Name": "",
+ "berserkShader": {
+  "m_FileID": 2,
+  "m_PathID": 254
+ },
+ "minHitVelocity": 5.0,
+ "berserkPushUpForce": 8.0,
+ "berserkHorizPushForce": 5.0,
+ "wallHitKnockoutDuration": 12.0,
+ "collisionInflateRadius": 0.20000000298023224,
+ "collisionAlignDotMin": 0.20000000298023224,
+ "berserkHitAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1602
+ },
+ "berserkHitDegreeRange": 80.0,
+ "pigWallHitAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1603
+ },
+ "__script__": "unknown"
+}

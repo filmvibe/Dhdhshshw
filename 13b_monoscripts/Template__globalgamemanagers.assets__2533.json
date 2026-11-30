@@ -1,0 +1,25 @@
+{
+ "m_Name": "Template",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 115,
+  "bytes[1]": 179,
+  "bytes[2]": 195,
+  "bytes[3]": 130,
+  "bytes[4]": 86,
+  "bytes[5]": 213,
+  "bytes[6]": 178,
+  "bytes[7]": 68,
+  "bytes[8]": 8,
+  "bytes[9]": 108,
+  "bytes[10]": 227,
+  "bytes[11]": 155,
+  "bytes[12]": 25,
+  "bytes[13]": 233,
+  "bytes[14]": 47,
+  "bytes[15]": 40
+ },
+ "m_ClassName": "Template",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

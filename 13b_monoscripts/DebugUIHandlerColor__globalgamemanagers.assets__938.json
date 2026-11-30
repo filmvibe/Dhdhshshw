@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerColor",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 103,
+  "bytes[1]": 186,
+  "bytes[2]": 152,
+  "bytes[3]": 248,
+  "bytes[4]": 168,
+  "bytes[5]": 151,
+  "bytes[6]": 127,
+  "bytes[7]": 62,
+  "bytes[8]": 96,
+  "bytes[9]": 229,
+  "bytes[10]": 240,
+  "bytes[11]": 224,
+  "bytes[12]": 73,
+  "bytes[13]": 146,
+  "bytes[14]": 48,
+  "bytes[15]": 51
+ },
+ "m_ClassName": "DebugUIHandlerColor",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

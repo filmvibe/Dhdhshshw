@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "wolf_mama_roar",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 477
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 431
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 317
+  }
+ ],
+ "phonemes": "a",
+ "phonemeFramerate": 5,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 1.0,
+ "__script__": "unknown"
+}

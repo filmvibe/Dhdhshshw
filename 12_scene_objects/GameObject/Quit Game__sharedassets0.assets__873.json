@@ -1,0 +1,50 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1417
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1313
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1771
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1844
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1746
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1955
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1742
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Quit Game",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

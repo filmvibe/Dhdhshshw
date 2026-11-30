@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42412802048
+ },
+ "m_Name": "UI/Cancel",
+ "m_Asset": {
+  "m_FileID": 0,
+  "m_PathID": 1560
+ },
+ "m_ActionId": "15cef263-9014-4fd5-94d9-4e4a6234a6ef",
+ "__script__": "unknown"
+}

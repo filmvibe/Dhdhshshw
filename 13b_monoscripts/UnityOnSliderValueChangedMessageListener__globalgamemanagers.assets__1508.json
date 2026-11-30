@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnSliderValueChangedMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 139,
+  "bytes[1]": 21,
+  "bytes[2]": 227,
+  "bytes[3]": 94,
+  "bytes[4]": 185,
+  "bytes[5]": 143,
+  "bytes[6]": 194,
+  "bytes[7]": 88,
+  "bytes[8]": 236,
+  "bytes[9]": 46,
+  "bytes[10]": 131,
+  "bytes[11]": 157,
+  "bytes[12]": 247,
+  "bytes[13]": 195,
+  "bytes[14]": 201,
+  "bytes[15]": 176
+ },
+ "m_ClassName": "UnityOnSliderValueChangedMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

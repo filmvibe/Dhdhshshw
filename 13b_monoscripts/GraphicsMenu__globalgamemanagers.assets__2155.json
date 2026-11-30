@@ -1,0 +1,25 @@
+{
+ "m_Name": "GraphicsMenu",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 185,
+  "bytes[1]": 73,
+  "bytes[2]": 29,
+  "bytes[3]": 24,
+  "bytes[4]": 130,
+  "bytes[5]": 46,
+  "bytes[6]": 34,
+  "bytes[7]": 200,
+  "bytes[8]": 80,
+  "bytes[9]": 89,
+  "bytes[10]": 176,
+  "bytes[11]": 111,
+  "bytes[12]": 250,
+  "bytes[13]": 38,
+  "bytes[14]": 87,
+  "bytes[15]": 18
+ },
+ "m_ClassName": "GraphicsMenu",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

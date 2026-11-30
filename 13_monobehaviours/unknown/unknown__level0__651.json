@@ -1,0 +1,107 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36607885312
+ },
+ "m_Name": "",
+ "waterComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 275
+ },
+ "centerMeshLowQuality": {
+  "m_FileID": 2,
+  "m_PathID": 168
+ },
+ "lodMesh": {
+  "m_FileID": 2,
+  "m_PathID": 188
+ },
+ "lodCount": 0,
+ "material": {
+  "m_FileID": 2,
+  "m_PathID": 54
+ },
+ "simulationStep": 0.20000000298023224,
+ "flowRate": 0.5,
+ "flowDirectionResponse": 0.10000000149011612,
+ "interpolateFlowFields": 1,
+ "flowMinimumDrop": 0.10000000149011612,
+ "flowFullDrop": 0.5,
+ "submersionSwimStateThreshold": 0.25,
+ "minWaterSpeedForForce": 0.009999999776482582,
+ "maxWaterForce": 32.0,
+ "instanceBuoyancy": 12.0,
+ "waterVerticalDampening": 0.8999999761581421,
+ "waterHorizDampening": 0.8500000238418579,
+ "waterShakeSound": {
+  "m_FileID": 2,
+  "m_PathID": 1647
+ },
+ "clearWaterShakeAnimationBufferInterval": 1.0,
+ "waterShakeAnimationProbability": 0.20000000298023224,
+ "spawnWaterLevel": 1.0,
+ "terrainCarveInterval": 1.0,
+ "minCarveWaterAmount": 0.001500000013038516,
+ "swimmingStateCheckFrequency": 10.0,
+ "minSplashDistance": 30.0,
+ "splashSmallVelSq": 1.0,
+ "splashMedVelSq": 12.0,
+ "splashBigVelSq": 50.0,
+ "smallSplash": {
+  "mesh": {
+   "m_FileID": 2,
+   "m_PathID": 205
+  },
+  "material": {
+   "m_FileID": 2,
+   "m_PathID": 57
+  },
+  "animationScrollLength": 1.0,
+  "boundsRadius": 1.0,
+  "sound": {
+   "m_FileID": 2,
+   "m_PathID": 1649
+  }
+ },
+ "mediumSplash": {
+  "mesh": {
+   "m_FileID": 2,
+   "m_PathID": 187
+  },
+  "material": {
+   "m_FileID": 2,
+   "m_PathID": 56
+  },
+  "animationScrollLength": 1.25,
+  "boundsRadius": 1.0,
+  "sound": {
+   "m_FileID": 2,
+   "m_PathID": 1648
+  }
+ },
+ "bigSplash": {
+  "mesh": {
+   "m_FileID": 2,
+   "m_PathID": 191
+  },
+  "material": {
+   "m_FileID": 2,
+   "m_PathID": 55
+  },
+  "animationScrollLength": 1.5,
+  "boundsRadius": 1.0,
+  "sound": {
+   "m_FileID": 2,
+   "m_PathID": 1648
+  }
+ },
+ "waterNavUpdateInterval": 1.100000023841858,
+ "waterNavYOffset": 0.0,
+ "waterNavFloodGroupVerticalTolerance": 1,
+ "__script__": "unknown"
+}

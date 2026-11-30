@@ -1,0 +1,25 @@
+{
+ "m_Name": "SpriteAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 76,
+  "bytes[1]": 120,
+  "bytes[2]": 18,
+  "bytes[3]": 178,
+  "bytes[4]": 169,
+  "bytes[5]": 106,
+  "bytes[6]": 219,
+  "bytes[7]": 176,
+  "bytes[8]": 97,
+  "bytes[9]": 135,
+  "bytes[10]": 143,
+  "bytes[11]": 39,
+  "bytes[12]": 164,
+  "bytes[13]": 166,
+  "bytes[14]": 106,
+  "bytes[15]": 250
+ },
+ "m_ClassName": "SpriteAsset",
+ "m_Namespace": "UnityEngine.TextCore.Text",
+ "m_AssemblyName": "UnityEngine"
+}

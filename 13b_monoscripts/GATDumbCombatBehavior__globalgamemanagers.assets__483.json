@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATDumbCombatBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 164,
+  "bytes[1]": 62,
+  "bytes[2]": 71,
+  "bytes[3]": 53,
+  "bytes[4]": 58,
+  "bytes[5]": 125,
+  "bytes[6]": 167,
+  "bytes[7]": 9,
+  "bytes[8]": 9,
+  "bytes[9]": 6,
+  "bytes[10]": 251,
+  "bytes[11]": 5,
+  "bytes[12]": 108,
+  "bytes[13]": 234,
+  "bytes[14]": 225,
+  "bytes[15]": 151
+ },
+ "m_ClassName": "GATDumbCombatBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

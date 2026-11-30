@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnTriggerEnter2DMListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 210,
+  "bytes[1]": 236,
+  "bytes[2]": 217,
+  "bytes[3]": 69,
+  "bytes[4]": 80,
+  "bytes[5]": 237,
+  "bytes[6]": 241,
+  "bytes[7]": 181,
+  "bytes[8]": 106,
+  "bytes[9]": 255,
+  "bytes[10]": 7,
+  "bytes[11]": 177,
+  "bytes[12]": 244,
+  "bytes[13]": 228,
+  "bytes[14]": 28,
+  "bytes[15]": 87
+ },
+ "m_ClassName": "UnityOnTriggerEnter2DMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

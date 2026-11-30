@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnBecameInvisibleMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 216,
+  "bytes[1]": 32,
+  "bytes[2]": 134,
+  "bytes[3]": 64,
+  "bytes[4]": 95,
+  "bytes[5]": 70,
+  "bytes[6]": 222,
+  "bytes[7]": 20,
+  "bytes[8]": 130,
+  "bytes[9]": 159,
+  "bytes[10]": 107,
+  "bytes[11]": 75,
+  "bytes[12]": 203,
+  "bytes[13]": 221,
+  "bytes[14]": 143,
+  "bytes[15]": 201
+ },
+ "m_ClassName": "UnityOnBecameInvisibleMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

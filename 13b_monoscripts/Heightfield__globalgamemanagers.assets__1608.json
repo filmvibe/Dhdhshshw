@@ -1,0 +1,25 @@
+{
+ "m_Name": "Heightfield",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 88,
+  "bytes[1]": 171,
+  "bytes[2]": 191,
+  "bytes[3]": 219,
+  "bytes[4]": 55,
+  "bytes[5]": 137,
+  "bytes[6]": 104,
+  "bytes[7]": 67,
+  "bytes[8]": 100,
+  "bytes[9]": 61,
+  "bytes[10]": 212,
+  "bytes[11]": 93,
+  "bytes[12]": 113,
+  "bytes[13]": 102,
+  "bytes[14]": 176,
+  "bytes[15]": 255
+ },
+ "m_ClassName": "Heightfield",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

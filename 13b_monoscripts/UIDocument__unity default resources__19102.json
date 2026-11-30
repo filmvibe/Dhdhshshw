@@ -1,0 +1,25 @@
+{
+ "m_Name": "UIDocument",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 114,
+  "bytes[1]": 252,
+  "bytes[2]": 219,
+  "bytes[3]": 163,
+  "bytes[4]": 53,
+  "bytes[5]": 76,
+  "bytes[6]": 77,
+  "bytes[7]": 243,
+  "bytes[8]": 144,
+  "bytes[9]": 95,
+  "bytes[10]": 48,
+  "bytes[11]": 175,
+  "bytes[12]": 114,
+  "bytes[13]": 152,
+  "bytes[14]": 19,
+  "bytes[15]": 226
+ },
+ "m_ClassName": "UIDocument",
+ "m_Namespace": "UnityEngine.UIElements",
+ "m_AssemblyName": "UnityEngine"
+}

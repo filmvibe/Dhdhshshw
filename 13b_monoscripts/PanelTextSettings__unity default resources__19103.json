@@ -1,0 +1,25 @@
+{
+ "m_Name": "PanelTextSettings",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 150,
+  "bytes[1]": 180,
+  "bytes[2]": 25,
+  "bytes[3]": 124,
+  "bytes[4]": 136,
+  "bytes[5]": 243,
+  "bytes[6]": 249,
+  "bytes[7]": 86,
+  "bytes[8]": 243,
+  "bytes[9]": 253,
+  "bytes[10]": 125,
+  "bytes[11]": 5,
+  "bytes[12]": 168,
+  "bytes[13]": 28,
+  "bytes[14]": 15,
+  "bytes[15]": 72
+ },
+ "m_ClassName": "PanelTextSettings",
+ "m_Namespace": "UnityEngine.UIElements",
+ "m_AssemblyName": "UnityEngine"
+}

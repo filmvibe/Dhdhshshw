@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnMouseUpMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 86,
+  "bytes[1]": 130,
+  "bytes[2]": 146,
+  "bytes[3]": 251,
+  "bytes[4]": 126,
+  "bytes[5]": 166,
+  "bytes[6]": 196,
+  "bytes[7]": 247,
+  "bytes[8]": 166,
+  "bytes[9]": 103,
+  "bytes[10]": 229,
+  "bytes[11]": 255,
+  "bytes[12]": 118,
+  "bytes[13]": 188,
+  "bytes[14]": 126,
+  "bytes[15]": 133
+ },
+ "m_ClassName": "UnityOnMouseUpMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "Shadow",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 135,
+  "bytes[1]": 3,
+  "bytes[2]": 182,
+  "bytes[3]": 174,
+  "bytes[4]": 43,
+  "bytes[5]": 14,
+  "bytes[6]": 239,
+  "bytes[7]": 217,
+  "bytes[8]": 218,
+  "bytes[9]": 251,
+  "bytes[10]": 196,
+  "bytes[11]": 77,
+  "bytes[12]": 141,
+  "bytes[13]": 51,
+  "bytes[14]": 63,
+  "bytes[15]": 177
+ },
+ "m_ClassName": "Shadow",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

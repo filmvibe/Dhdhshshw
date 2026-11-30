@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATStationManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 17,
+  "bytes[1]": 130,
+  "bytes[2]": 92,
+  "bytes[3]": 37,
+  "bytes[4]": 209,
+  "bytes[5]": 189,
+  "bytes[6]": 102,
+  "bytes[7]": 0,
+  "bytes[8]": 221,
+  "bytes[9]": 13,
+  "bytes[10]": 214,
+  "bytes[11]": 202,
+  "bytes[12]": 74,
+  "bytes[13]": 137,
+  "bytes[14]": 36,
+  "bytes[15]": 65
+ },
+ "m_ClassName": "GATStationManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

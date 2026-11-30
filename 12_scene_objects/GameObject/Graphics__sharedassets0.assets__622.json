@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1423
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 2009
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Graphics",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

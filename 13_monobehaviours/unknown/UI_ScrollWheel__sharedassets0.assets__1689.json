@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42412802048
+ },
+ "m_Name": "UI/ScrollWheel",
+ "m_Asset": {
+  "m_FileID": 0,
+  "m_PathID": 1560
+ },
+ "m_ActionId": "0489e84a-4833-4c40-bfae-cea84b696689",
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnTriggerStayMListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 236,
+  "bytes[1]": 108,
+  "bytes[2]": 246,
+  "bytes[3]": 115,
+  "bytes[4]": 84,
+  "bytes[5]": 11,
+  "bytes[6]": 45,
+  "bytes[7]": 78,
+  "bytes[8]": 66,
+  "bytes[9]": 198,
+  "bytes[10]": 18,
+  "bytes[11]": 97,
+  "bytes[12]": 30,
+  "bytes[13]": 234,
+  "bytes[14]": 254,
+  "bytes[15]": 77
+ },
+ "m_ClassName": "UnityOnTriggerStayMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

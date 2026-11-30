@@ -1,0 +1,44 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 879
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1551
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1507
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1660
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 805
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1702
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DebugUIMessageBox",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

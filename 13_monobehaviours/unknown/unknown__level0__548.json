@@ -1,0 +1,135 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15820914688
+ },
+ "m_Name": "",
+ "camera": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "commandStartAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1607
+ },
+ "commandStopAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1608
+ },
+ "dropOffStartAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1609
+ },
+ "queueAddAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1622
+ },
+ "queueRemoveAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1623
+ },
+ "commandConstructionAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1610
+ },
+ "commandAttackAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1611
+ },
+ "commandStationAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1612
+ },
+ "autonomyManager": {
+  "m_FileID": 0,
+  "m_PathID": 658
+ },
+ "commandTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1600
+ },
+ "maxDistanceFromSourceCommand": 20.0,
+ "followPathRefreshTime": 1.0,
+ "followCursorMaxDistance": 40.0,
+ "followLongPressDuration": 0.20000000298023224,
+ "followStartAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1617
+ },
+ "followEndAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1616
+ },
+ "lockAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1625
+ },
+ "unlockAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1625
+ },
+ "pickupHoverColor": {
+  "r": 0.13231825828552246,
+  "g": 1.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "queuedPickupColor": {
+  "r": 0.0,
+  "g": 0.5215686559677124,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "constructionColor": {
+  "r": 0.7290468215942383,
+  "g": 0.0,
+  "b": 1.0,
+  "a": 1.0
+ },
+ "insufficientPickupColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "sufficientPickupColor": {
+  "r": 0.0,
+  "g": 1.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "quadMesh": {
+  "m_FileID": 3,
+  "m_PathID": 10210
+ },
+ "dropoffHudMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 7
+ },
+ "gotoHudMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 8
+ },
+ "constructionHudMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 6
+ },
+ "attackHudMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 3
+ },
+ "pickupHudMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 27
+ },
+ "lockedHudMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 13
+ },
+ "__script__": "unknown"
+}

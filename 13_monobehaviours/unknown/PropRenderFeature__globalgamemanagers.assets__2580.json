@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 35181821952
+ },
+ "m_Name": "PropRenderFeature",
+ "m_Active": 1,
+ "settings": {
+  "renderPassEvent": 300
+ },
+ "__script__": "unknown"
+}

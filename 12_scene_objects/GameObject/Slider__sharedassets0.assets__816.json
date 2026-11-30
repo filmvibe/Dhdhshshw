@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1544
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1719
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1987
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Slider",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

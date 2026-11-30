@@ -1,0 +1,25 @@
+{
+ "m_Name": "TextColorGradient",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 82,
+  "bytes[1]": 203,
+  "bytes[2]": 10,
+  "bytes[3]": 209,
+  "bytes[4]": 75,
+  "bytes[5]": 213,
+  "bytes[6]": 30,
+  "bytes[7]": 160,
+  "bytes[8]": 129,
+  "bytes[9]": 177,
+  "bytes[10]": 4,
+  "bytes[11]": 62,
+  "bytes[12]": 28,
+  "bytes[13]": 242,
+  "bytes[14]": 140,
+  "bytes[15]": 40
+ },
+ "m_ClassName": "TextColorGradient",
+ "m_Namespace": "UnityEngine.TextCore.Text",
+ "m_AssemblyName": "UnityEngine"
+}

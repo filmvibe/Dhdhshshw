@@ -1,0 +1,25 @@
+{
+ "m_Name": "AudioVoiceLine",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 223,
+  "bytes[1]": 209,
+  "bytes[2]": 77,
+  "bytes[3]": 240,
+  "bytes[4]": 117,
+  "bytes[5]": 235,
+  "bytes[6]": 169,
+  "bytes[7]": 75,
+  "bytes[8]": 49,
+  "bytes[9]": 116,
+  "bytes[10]": 49,
+  "bytes[11]": 70,
+  "bytes[12]": 206,
+  "bytes[13]": 125,
+  "bytes[14]": 58,
+  "bytes[15]": 14
+ },
+ "m_ClassName": "AudioVoiceLine",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

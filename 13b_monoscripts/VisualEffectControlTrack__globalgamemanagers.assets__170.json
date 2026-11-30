@@ -1,0 +1,25 @@
+{
+ "m_Name": "VisualEffectControlTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 222,
+  "bytes[1]": 189,
+  "bytes[2]": 117,
+  "bytes[3]": 232,
+  "bytes[4]": 111,
+  "bytes[5]": 106,
+  "bytes[6]": 217,
+  "bytes[7]": 229,
+  "bytes[8]": 5,
+  "bytes[9]": 3,
+  "bytes[10]": 13,
+  "bytes[11]": 168,
+  "bytes[12]": 31,
+  "bytes[13]": 140,
+  "bytes[14]": 164,
+  "bytes[15]": 65
+ },
+ "m_ClassName": "VisualEffectControlTrack",
+ "m_Namespace": "UnityEngine.VFX",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

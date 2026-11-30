@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnPointerUpMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 27,
+  "bytes[1]": 198,
+  "bytes[2]": 255,
+  "bytes[3]": 141,
+  "bytes[4]": 2,
+  "bytes[5]": 210,
+  "bytes[6]": 214,
+  "bytes[7]": 128,
+  "bytes[8]": 25,
+  "bytes[9]": 170,
+  "bytes[10]": 106,
+  "bytes[11]": 2,
+  "bytes[12]": 143,
+  "bytes[13]": 141,
+  "bytes[14]": 64,
+  "bytes[15]": 157
+ },
+ "m_ClassName": "UnityOnPointerUpMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UniversalRendererData",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 197,
+  "bytes[1]": 167,
+  "bytes[2]": 135,
+  "bytes[3]": 48,
+  "bytes[4]": 220,
+  "bytes[5]": 36,
+  "bytes[6]": 224,
+  "bytes[7]": 196,
+  "bytes[8]": 71,
+  "bytes[9]": 42,
+  "bytes[10]": 20,
+  "bytes[11]": 133,
+  "bytes[12]": 103,
+  "bytes[13]": 88,
+  "bytes[14]": 166,
+  "bytes[15]": 181
+ },
+ "m_ClassName": "UniversalRendererData",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

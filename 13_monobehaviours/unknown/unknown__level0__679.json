@@ -1,0 +1,50 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16626221056
+ },
+ "m_Name": "",
+ "minDrinkWater": 100,
+ "effectiveDrinkWater": 250,
+ "hungerShader": {
+  "m_FileID": 2,
+  "m_PathID": 273
+ },
+ "hungerTemplates": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1600
+  }
+ ],
+ "checkHungerFrequency": 0.05999999865889549,
+ "checkHungerPieces": 20,
+ "hungerType": 1,
+ "hungerTypeInfos": [
+  {
+   "screenIconIndex": 1,
+   "name": "Hungry",
+   "icon": {
+    "m_FileID": 2,
+    "m_PathID": 569
+   }
+  },
+  {
+   "screenIconIndex": 2,
+   "name": "Thirsty",
+   "icon": {
+    "m_FileID": 2,
+    "m_PathID": 557
+   }
+  }
+ ],
+ "hungerStartAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1638
+ },
+ "__script__": "unknown"
+}

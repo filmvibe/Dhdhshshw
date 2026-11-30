@@ -1,0 +1,25 @@
+{
+ "m_Name": "HIDDescriptorWindow",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 90,
+  "bytes[1]": 5,
+  "bytes[2]": 103,
+  "bytes[3]": 94,
+  "bytes[4]": 91,
+  "bytes[5]": 92,
+  "bytes[6]": 12,
+  "bytes[7]": 140,
+  "bytes[8]": 25,
+  "bytes[9]": 10,
+  "bytes[10]": 68,
+  "bytes[11]": 71,
+  "bytes[12]": 134,
+  "bytes[13]": 238,
+  "bytes[14]": 168,
+  "bytes[15]": 244
+ },
+ "m_ClassName": "HIDDescriptorWindow",
+ "m_Namespace": "UnityEngine.InputSystem.HID.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

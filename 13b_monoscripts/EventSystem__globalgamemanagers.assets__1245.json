@@ -1,0 +1,25 @@
+{
+ "m_Name": "EventSystem",
+ "m_ExecutionOrder": -1000,
+ "m_PropertiesHash": {
+  "bytes[0]": 233,
+  "bytes[1]": 135,
+  "bytes[2]": 149,
+  "bytes[3]": 49,
+  "bytes[4]": 144,
+  "bytes[5]": 235,
+  "bytes[6]": 76,
+  "bytes[7]": 18,
+  "bytes[8]": 207,
+  "bytes[9]": 25,
+  "bytes[10]": 223,
+  "bytes[11]": 121,
+  "bytes[12]": 5,
+  "bytes[13]": 102,
+  "bytes[14]": 220,
+  "bytes[15]": 44
+ },
+ "m_ClassName": "EventSystem",
+ "m_Namespace": "UnityEngine.EventSystems",
+ "m_AssemblyName": "UnityEngine.UI"
+}

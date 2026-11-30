@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15535702016
+ },
+ "m_Name": "",
+ "lifecycleComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 249
+ },
+ "dryChance": 0.5,
+ "grassSpreadChance": 0.5,
+ "grassSpreadVertTolerance": 2.0,
+ "minWaterEvaporation": 0.009999999776482582,
+ "__script__": "unknown"
+}

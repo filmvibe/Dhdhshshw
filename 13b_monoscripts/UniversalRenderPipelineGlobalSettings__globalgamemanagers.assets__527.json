@@ -1,0 +1,25 @@
+{
+ "m_Name": "UniversalRenderPipelineGlobalSettings",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 249,
+  "bytes[1]": 156,
+  "bytes[2]": 232,
+  "bytes[3]": 82,
+  "bytes[4]": 110,
+  "bytes[5]": 193,
+  "bytes[6]": 72,
+  "bytes[7]": 242,
+  "bytes[8]": 144,
+  "bytes[9]": 81,
+  "bytes[10]": 192,
+  "bytes[11]": 169,
+  "bytes[12]": 220,
+  "bytes[13]": 237,
+  "bytes[14]": 26,
+  "bytes[15]": 3
+ },
+ "m_ClassName": "UniversalRenderPipelineGlobalSettings",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

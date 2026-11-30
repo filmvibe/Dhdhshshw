@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 41372614656
+ },
+ "m_Name": "ScreenSpaceAmbientOcclusion",
+ "m_Active": 0,
+ "m_Settings": {
+  "AOMethod": 1,
+  "Downsample": 0,
+  "AfterOpaque": 0,
+  "Source": 1,
+  "NormalSamples": 1,
+  "Intensity": 0.4000000059604645,
+  "DirectLightingStrength": 0.25,
+  "Radius": 0.30000001192092896,
+  "Samples": 1,
+  "BlurQuality": 0,
+  "Falloff": 100.0,
+  "SampleCount": -1
+ },
+ "__script__": "unknown"
+}

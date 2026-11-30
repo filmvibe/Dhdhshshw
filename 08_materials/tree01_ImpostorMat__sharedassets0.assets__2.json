@@ -1,0 +1,71 @@
+{
+ "m_Name": "tree01_ImpostorMat",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 234
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_Atlas",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 68
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_BoundsRadius",
+    5.427738666534424
+   ],
+   [
+    "_Cutoff",
+    0.10000000149011612
+   ],
+   [
+    "_FramesPerAxis",
+    16.0
+   ],
+   [
+    "_HeightfieldMeshInstance",
+    0.0
+   ],
+   [
+    "_ImpostorBlend",
+    0.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_Center",
+    {
+     "r": 0.24341416358947754,
+     "g": 4.970046520233154,
+     "b": -0.22733968496322632,
+     "a": 0.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

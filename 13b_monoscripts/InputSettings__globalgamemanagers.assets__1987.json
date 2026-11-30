@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputSettings",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 10,
+  "bytes[1]": 78,
+  "bytes[2]": 243,
+  "bytes[3]": 196,
+  "bytes[4]": 231,
+  "bytes[5]": 59,
+  "bytes[6]": 47,
+  "bytes[7]": 62,
+  "bytes[8]": 239,
+  "bytes[9]": 145,
+  "bytes[10]": 62,
+  "bytes[11]": 35,
+  "bytes[12]": 37,
+  "bytes[13]": 146,
+  "bytes[14]": 64,
+  "bytes[15]": 132
+ },
+ "m_ClassName": "InputSettings",
+ "m_Namespace": "UnityEngine.InputSystem",
+ "m_AssemblyName": "Unity.InputSystem"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "TextStyleSheet",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 253,
+  "bytes[1]": 133,
+  "bytes[2]": 217,
+  "bytes[3]": 115,
+  "bytes[4]": 198,
+  "bytes[5]": 142,
+  "bytes[6]": 45,
+  "bytes[7]": 166,
+  "bytes[8]": 51,
+  "bytes[9]": 89,
+  "bytes[10]": 36,
+  "bytes[11]": 102,
+  "bytes[12]": 135,
+  "bytes[13]": 83,
+  "bytes[14]": 131,
+  "bytes[15]": 237
+ },
+ "m_ClassName": "TextStyleSheet",
+ "m_Namespace": "UnityEngine.TextCore.Text",
+ "m_AssemblyName": "UnityEngine"
+}

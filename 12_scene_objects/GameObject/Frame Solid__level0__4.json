@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 399
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 343
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 513
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 512
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 511
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Frame Solid",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

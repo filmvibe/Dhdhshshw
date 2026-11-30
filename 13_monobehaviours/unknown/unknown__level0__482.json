@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39007027200
+ },
+ "m_Name": "",
+ "defaultTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1594
+ },
+ "positionQueryShader": {
+  "m_FileID": 2,
+  "m_PathID": 253
+ },
+ "positionSmoothTime": 0.03999999910593033,
+ "predictionFrames": 2.0,
+ "__script__": "unknown"
+}

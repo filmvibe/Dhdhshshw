@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_ScrollbarEventHandler",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 21,
+  "bytes[1]": 83,
+  "bytes[2]": 242,
+  "bytes[3]": 9,
+  "bytes[4]": 174,
+  "bytes[5]": 11,
+  "bytes[6]": 45,
+  "bytes[7]": 93,
+  "bytes[8]": 58,
+  "bytes[9]": 53,
+  "bytes[10]": 104,
+  "bytes[11]": 95,
+  "bytes[12]": 202,
+  "bytes[13]": 85,
+  "bytes[14]": 249,
+  "bytes[15]": 195
+ },
+ "m_ClassName": "TMP_ScrollbarEventHandler",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

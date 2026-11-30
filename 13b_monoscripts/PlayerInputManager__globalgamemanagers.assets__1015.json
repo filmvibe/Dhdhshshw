@@ -1,0 +1,25 @@
+{
+ "m_Name": "PlayerInputManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 196,
+  "bytes[1]": 205,
+  "bytes[2]": 185,
+  "bytes[3]": 2,
+  "bytes[4]": 34,
+  "bytes[5]": 141,
+  "bytes[6]": 245,
+  "bytes[7]": 109,
+  "bytes[8]": 91,
+  "bytes[9]": 43,
+  "bytes[10]": 99,
+  "bytes[11]": 157,
+  "bytes[12]": 106,
+  "bytes[13]": 107,
+  "bytes[14]": 189,
+  "bytes[15]": 60
+ },
+ "m_ClassName": "PlayerInputManager",
+ "m_Namespace": "UnityEngine.InputSystem",
+ "m_AssemblyName": "Unity.InputSystem"
+}

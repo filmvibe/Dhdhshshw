@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 781
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19780337664
+ },
+ "m_Name": "",
+ "openBookSound": {
+  "m_FileID": 0,
+  "m_PathID": 375
+ },
+ "closeBookSound": {
+  "m_FileID": 0,
+  "m_PathID": 397
+ },
+ "__script__": "unknown"
+}

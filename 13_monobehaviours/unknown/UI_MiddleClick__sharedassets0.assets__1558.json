@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42412802048
+ },
+ "m_Name": "UI/MiddleClick",
+ "m_Asset": {
+  "m_FileID": 0,
+  "m_PathID": 1560
+ },
+ "m_ActionId": "dad70c86-b58c-4b17-88ad-f5e53adf419e",
+ "__script__": "unknown"
+}

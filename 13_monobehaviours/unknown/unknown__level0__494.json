@@ -1,0 +1,54 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8640266240
+ },
+ "m_Name": "",
+ "camera": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "gridHelper": {
+  "m_FileID": 0,
+  "m_PathID": 551
+ },
+ "maxShovelRadius": 3.0,
+ "collisionMeshes": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1684
+  }
+ ],
+ "blockedColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.699999988079071
+ },
+ "defaultColor": {
+  "r": 0.0,
+  "g": 0.003661632537841797,
+  "b": 1.0,
+  "a": 0.699999988079071
+ },
+ "digStartAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1632
+ },
+ "digDumpAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1633
+ },
+ "digAnimStartRot": 0.0,
+ "digAnimEndRot": 35.0,
+ "digAnimDuration": 0.10000000149011612,
+ "dumpAnimStartRot": 0.0,
+ "dumpAnimEndRot": -35.0,
+ "dumpAnimDuration": 0.10000000149011612,
+ "__script__": "unknown"
+}

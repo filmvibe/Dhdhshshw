@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dFixedJoint",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 48,
+  "bytes[1]": 235,
+  "bytes[2]": 199,
+  "bytes[3]": 37,
+  "bytes[4]": 20,
+  "bytes[5]": 108,
+  "bytes[6]": 109,
+  "bytes[7]": 98,
+  "bytes[8]": 203,
+  "bytes[9]": 80,
+  "bytes[10]": 6,
+  "bytes[11]": 139,
+  "bytes[12]": 141,
+  "bytes[13]": 223,
+  "bytes[14]": 201,
+  "bytes[15]": 204
+ },
+ "m_ClassName": "Box3dFixedJoint",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

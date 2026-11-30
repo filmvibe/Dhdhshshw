@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATScreenIconsRenderFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 133,
+  "bytes[1]": 190,
+  "bytes[2]": 57,
+  "bytes[3]": 56,
+  "bytes[4]": 59,
+  "bytes[5]": 92,
+  "bytes[6]": 213,
+  "bytes[7]": 232,
+  "bytes[8]": 203,
+  "bytes[9]": 245,
+  "bytes[10]": 48,
+  "bytes[11]": 205,
+  "bytes[12]": 132,
+  "bytes[13]": 26,
+  "bytes[14]": 217,
+  "bytes[15]": 159
+ },
+ "m_ClassName": "GATScreenIconsRenderFeature",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

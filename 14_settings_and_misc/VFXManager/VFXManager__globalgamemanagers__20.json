@@ -1,0 +1,38 @@
+{
+ "m_IndirectShader": {
+  "m_FileID": 1,
+  "m_PathID": 103
+ },
+ "m_CopyBufferShader": {
+  "m_FileID": 1,
+  "m_PathID": 98
+ },
+ "m_PrefixSumShader": {
+  "m_FileID": 1,
+  "m_PathID": 102
+ },
+ "m_SortShader": {
+  "m_FileID": 1,
+  "m_PathID": 107
+ },
+ "m_StripUpdateShader": {
+  "m_FileID": 1,
+  "m_PathID": 105
+ },
+ "m_EmptyShader": {
+  "m_FileID": 1,
+  "m_PathID": 61
+ },
+ "m_RenderPipeSettingsPath": "",
+ "m_FixedTimeStep": 0.01666666753590107,
+ "m_MaxDeltaTime": 0.05000000074505806,
+ "m_MaxScrubTime": 30.0,
+ "m_MaxCapacity": 100000000,
+ "m_CompiledVersion": 7,
+ "m_RuntimeVersion": 38,
+ "m_RuntimeResources": {
+  "m_FileID": 1,
+  "m_PathID": 2595
+ },
+ "m_BatchEmptyLifetime": 300
+}

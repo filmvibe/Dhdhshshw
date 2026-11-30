@@ -1,0 +1,131 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 857
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29947330560
+ },
+ "m_Name": "",
+ "addDynamicBoneRootProxies": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1056
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1155
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1099
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1170
+  }
+ ],
+ "m_headpatSphere": {
+  "m_FileID": 0,
+  "m_PathID": 1183
+ },
+ "m_headBone": {
+  "m_FileID": 0,
+  "m_PathID": 1118
+ },
+ "m_earBones": [
+  {
+   "transform": {
+    "m_FileID": 0,
+    "m_PathID": 1056
+   },
+   "degreeCenter": 130.0,
+   "degreeRange": 20.0,
+   "multiplier": 1.0,
+   "eyeSide": 1,
+   "eyeBlinkBlendshape": "blink_r"
+  },
+  {
+   "transform": {
+    "m_FileID": 0,
+    "m_PathID": 1155
+   },
+   "degreeCenter": 50.0,
+   "degreeRange": 20.0,
+   "multiplier": -1.0,
+   "eyeSide": 0,
+   "eyeBlinkBlendshape": "blink_l"
+  }
+ ],
+ "headSettings": {
+  "decay": 0.8500000238418579,
+  "strength": 0.014999999664723873,
+  "springiness": 0.699999988079071,
+  "maxRoll": 80.0,
+  "activeHeadpatPitchForward": 30.0
+ },
+ "earSettings": {
+  "decay": 0.8999999761581421,
+  "strength": 0.30000001192092896,
+  "springiness": 0.75,
+  "maxRoll": 60.0,
+  "activeHeadpatPitchForward": -45.0
+ },
+ "m_scratchLoop": {
+  "m_FileID": 0,
+  "m_PathID": 1196
+ },
+ "m_mouth": {
+  "m_FileID": 0,
+  "m_PathID": 1789
+ },
+ "activeHeadpatSounds": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1665
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1666
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1667
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1668
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1669
+  }
+ ],
+ "activeChinpatSounds": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1660
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1661
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1662
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1663
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1664
+  }
+ ],
+ "minNextSoundInterval": 2.0,
+ "maxNextSoundInterval": 10.0,
+ "__script__": "unknown"
+}

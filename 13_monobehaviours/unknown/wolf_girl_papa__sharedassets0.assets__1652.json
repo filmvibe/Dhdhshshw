@@ -1,0 +1,43 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "wolf_girl_papa",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 482
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 446
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 315
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 320
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 451
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 426
+  }
+ ],
+ "phonemes": "a-aa",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 1.0,
+ "__script__": "unknown"
+}

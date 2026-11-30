@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnButtonClickMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 109,
+  "bytes[1]": 57,
+  "bytes[2]": 77,
+  "bytes[3]": 230,
+  "bytes[4]": 145,
+  "bytes[5]": 246,
+  "bytes[6]": 208,
+  "bytes[7]": 24,
+  "bytes[8]": 127,
+  "bytes[9]": 97,
+  "bytes[10]": 192,
+  "bytes[11]": 136,
+  "bytes[12]": 137,
+  "bytes[13]": 53,
+  "bytes[14]": 61,
+  "bytes[15]": 14
+ },
+ "m_ClassName": "UnityOnButtonClickMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 209
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 529
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 528
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "Chickens",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 428
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 362
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 496
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 572
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Placeholder",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

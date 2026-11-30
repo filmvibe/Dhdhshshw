@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXRigidBodyCollisionEventBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 142,
+  "bytes[1]": 209,
+  "bytes[2]": 152,
+  "bytes[3]": 12,
+  "bytes[4]": 190,
+  "bytes[5]": 241,
+  "bytes[6]": 118,
+  "bytes[7]": 101,
+  "bytes[8]": 27,
+  "bytes[9]": 2,
+  "bytes[10]": 110,
+  "bytes[11]": 203,
+  "bytes[12]": 103,
+  "bytes[13]": 154,
+  "bytes[14]": 210,
+  "bytes[15]": 148
+ },
+ "m_ClassName": "VFXRigidBodyCollisionEventBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

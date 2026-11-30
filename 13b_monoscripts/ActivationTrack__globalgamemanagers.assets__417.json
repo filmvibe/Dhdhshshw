@@ -1,0 +1,25 @@
+{
+ "m_Name": "ActivationTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 251,
+  "bytes[1]": 121,
+  "bytes[2]": 233,
+  "bytes[3]": 93,
+  "bytes[4]": 168,
+  "bytes[5]": 137,
+  "bytes[6]": 31,
+  "bytes[7]": 199,
+  "bytes[8]": 172,
+  "bytes[9]": 108,
+  "bytes[10]": 54,
+  "bytes[11]": 202,
+  "bytes[12]": 105,
+  "bytes[13]": 103,
+  "bytes[14]": 175,
+  "bytes[15]": 35
+ },
+ "m_ClassName": "ActivationTrack",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

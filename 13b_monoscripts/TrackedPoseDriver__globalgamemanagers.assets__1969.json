@@ -1,0 +1,25 @@
+{
+ "m_Name": "TrackedPoseDriver",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 43,
+  "bytes[1]": 189,
+  "bytes[2]": 5,
+  "bytes[3]": 23,
+  "bytes[4]": 93,
+  "bytes[5]": 76,
+  "bytes[6]": 221,
+  "bytes[7]": 33,
+  "bytes[8]": 226,
+  "bytes[9]": 79,
+  "bytes[10]": 151,
+  "bytes[11]": 22,
+  "bytes[12]": 205,
+  "bytes[13]": 210,
+  "bytes[14]": 79,
+  "bytes[15]": 131
+ },
+ "m_ClassName": "TrackedPoseDriver",
+ "m_Namespace": "UnityEngine.InputSystem.XR",
+ "m_AssemblyName": "Unity.InputSystem"
+}

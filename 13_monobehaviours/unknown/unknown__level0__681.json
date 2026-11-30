@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 6526337024
+ },
+ "m_Name": "",
+ "navigationComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 282
+ },
+ "flowFieldLerping": 0.03500000014901161,
+ "flowFieldAlignment": 0.10000000149011612,
+ "randomLookStraggleInterval": 0.30000001192092896,
+ "sampleFlowFieldFrequency": 10.0,
+ "__script__": "unknown"
+}

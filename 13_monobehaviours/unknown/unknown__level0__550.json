@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28840034304
+ },
+ "m_Name": "",
+ "camera": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "choppableTrees": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1684
+  }
+ ],
+ "maxAxeQueryDistance": 1.5,
+ "maxCutDistance": 0.20000000298023224,
+ "debugTreeCutCandidates": 1,
+ "chopWindUpDuration": 0.4000000059604645,
+ "chopsToComplete": 3,
+ "chopAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1641
+ },
+ "treeFellAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1642
+ },
+ "chopAnimStartRot": -10.0,
+ "chopAnimEndRot": 90.0,
+ "chopAnimDuration": 0.05000000074505806,
+ "__script__": "unknown"
+}

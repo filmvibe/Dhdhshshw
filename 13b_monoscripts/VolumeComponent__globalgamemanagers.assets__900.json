@@ -1,0 +1,25 @@
+{
+ "m_Name": "VolumeComponent",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 169,
+  "bytes[1]": 240,
+  "bytes[2]": 21,
+  "bytes[3]": 63,
+  "bytes[4]": 198,
+  "bytes[5]": 117,
+  "bytes[6]": 225,
+  "bytes[7]": 244,
+  "bytes[8]": 173,
+  "bytes[9]": 232,
+  "bytes[10]": 24,
+  "bytes[11]": 184,
+  "bytes[12]": 62,
+  "bytes[13]": 79,
+  "bytes[14]": 240,
+  "bytes[15]": 193
+ },
+ "m_ClassName": "VolumeComponent",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

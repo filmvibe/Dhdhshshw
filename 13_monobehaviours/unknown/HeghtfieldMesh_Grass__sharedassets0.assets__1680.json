@@ -1,0 +1,66 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36490444800
+ },
+ "m_Name": "HeghtfieldMesh_Grass",
+ "lods": [
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 151
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 33
+   },
+   "maxDistance": 8.0,
+   "enableDepthOcclusion": 1,
+   "renderShadows": 0
+  },
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 162
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 33
+   },
+   "maxDistance": 30.0,
+   "enableDepthOcclusion": 1,
+   "renderShadows": 0
+  }
+ ],
+ "minFrustumCullDistance": 1.0,
+ "frustumCullOffset": 1.0,
+ "minOcclusionDistance": 5.0,
+ "occlusionHeightOffset": 0.25,
+ "randomness": 0.0,
+ "density": 1.0,
+ "gridSize": 52,
+ "orientToGround": 0.5,
+ "scaleMin": {
+  "x": 0.8999999761581421,
+  "y": 0.800000011920929,
+  "z": 0.8999999761581421
+ },
+ "scaleMax": {
+  "x": 1.0,
+  "y": 1.2000000476837158,
+  "z": 1.0
+ },
+ "useDistantChunks": 0,
+ "collisionType": 0,
+ "onChopped": [],
+ "pickupRigidPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "__script__": "unknown"
+}

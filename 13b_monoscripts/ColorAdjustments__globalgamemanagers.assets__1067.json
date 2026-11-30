@@ -1,0 +1,25 @@
+{
+ "m_Name": "ColorAdjustments",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 228,
+  "bytes[1]": 183,
+  "bytes[2]": 131,
+  "bytes[3]": 31,
+  "bytes[4]": 10,
+  "bytes[5]": 158,
+  "bytes[6]": 145,
+  "bytes[7]": 240,
+  "bytes[8]": 121,
+  "bytes[9]": 235,
+  "bytes[10]": 64,
+  "bytes[11]": 234,
+  "bytes[12]": 36,
+  "bytes[13]": 66,
+  "bytes[14]": 118,
+  "bytes[15]": 49
+ },
+ "m_ClassName": "ColorAdjustments",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

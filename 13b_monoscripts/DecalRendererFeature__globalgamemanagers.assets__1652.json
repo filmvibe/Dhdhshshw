@@ -1,0 +1,25 @@
+{
+ "m_Name": "DecalRendererFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 81,
+  "bytes[1]": 96,
+  "bytes[2]": 61,
+  "bytes[3]": 37,
+  "bytes[4]": 220,
+  "bytes[5]": 140,
+  "bytes[6]": 57,
+  "bytes[7]": 144,
+  "bytes[8]": 61,
+  "bytes[9]": 249,
+  "bytes[10]": 137,
+  "bytes[11]": 1,
+  "bytes[12]": 54,
+  "bytes[13]": 31,
+  "bytes[14]": 11,
+  "bytes[15]": 115
+ },
+ "m_ClassName": "DecalRendererFeature",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

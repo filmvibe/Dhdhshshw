@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1071
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 760
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1891
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1854
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Decrement",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

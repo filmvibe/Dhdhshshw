@@ -1,0 +1,27 @@
+{
+ "scenes": [
+  "Assets/Scenes/SampleScene.unity"
+ ],
+ "preloadedPlugins": [],
+ "enabledVRDevices": [],
+ "buildTags": [],
+ "hasPROVersion": false,
+ "isNoWatermarkBuild": false,
+ "isPrototypingBuild": false,
+ "isEducationalBuild": false,
+ "isEmbedded": false,
+ "isTrial": false,
+ "hasPublishingRights": true,
+ "hasShadows": true,
+ "hasSoftShadows": true,
+ "hasLocalLightShadows": true,
+ "hasAdvancedVersion": false,
+ "enableDynamicBatching": false,
+ "usesOnMouseEvents": true,
+ "hasClusterRendering": false,
+ "m_Version": "6000.2.12f1",
+ "m_AuthToken": "284924ff79c6f102359189bcfe6b93e079012c9767b69a4bac65ee7b87b582d80e7dc012ba0433ed",
+ "m_GraphicsAPIs": [
+  2
+ ]
+}

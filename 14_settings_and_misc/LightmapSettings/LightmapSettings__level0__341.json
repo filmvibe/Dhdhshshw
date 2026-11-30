@@ -1,0 +1,28 @@
+{
+ "m_EnlightenSceneMapping": {
+  "m_Renderers": [],
+  "m_Systems": [],
+  "m_Probesets": [],
+  "m_SystemAtlases": [],
+  "m_TerrainChunks": []
+ },
+ "m_BakeOnSceneLoad": 0,
+ "m_LightProbes": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Lightmaps": [],
+ "m_LightmapsMode": 1,
+ "m_GISettings": {
+  "m_BounceScale": 1.0,
+  "m_IndirectOutputScale": 1.0,
+  "m_AlbedoBoost": 1.0,
+  "m_EnvironmentLightingMode": 0,
+  "m_EnableBakedLightmaps": true,
+  "m_EnableRealtimeLightmaps": false
+ },
+ "m_LightingSettings": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ }
+}

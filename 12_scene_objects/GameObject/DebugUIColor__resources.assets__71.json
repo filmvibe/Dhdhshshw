@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 958
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1467
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1461
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1542
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1407
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DebugUIColor",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

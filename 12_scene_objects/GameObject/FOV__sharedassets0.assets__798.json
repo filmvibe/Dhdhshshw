@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1381
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1924
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1857
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "FOV",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

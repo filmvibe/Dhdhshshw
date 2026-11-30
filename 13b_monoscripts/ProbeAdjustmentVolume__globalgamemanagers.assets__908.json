@@ -1,0 +1,25 @@
+{
+ "m_Name": "ProbeAdjustmentVolume",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 88,
+  "bytes[1]": 246,
+  "bytes[2]": 201,
+  "bytes[3]": 29,
+  "bytes[4]": 201,
+  "bytes[5]": 151,
+  "bytes[6]": 114,
+  "bytes[7]": 23,
+  "bytes[8]": 231,
+  "bytes[9]": 83,
+  "bytes[10]": 106,
+  "bytes[11]": 252,
+  "bytes[12]": 205,
+  "bytes[13]": 183,
+  "bytes[14]": 79,
+  "bytes[15]": 113
+ },
+ "m_ClassName": "ProbeAdjustmentVolume",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

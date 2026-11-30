@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1157
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1188
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1179
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1766
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "rt_bucket_water",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

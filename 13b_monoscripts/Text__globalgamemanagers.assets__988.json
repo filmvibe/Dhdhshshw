@@ -1,0 +1,25 @@
+{
+ "m_Name": "Text",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 181,
+  "bytes[1]": 0,
+  "bytes[2]": 118,
+  "bytes[3]": 115,
+  "bytes[4]": 187,
+  "bytes[5]": 189,
+  "bytes[6]": 185,
+  "bytes[7]": 209,
+  "bytes[8]": 37,
+  "bytes[9]": 151,
+  "bytes[10]": 161,
+  "bytes[11]": 216,
+  "bytes[12]": 32,
+  "bytes[13]": 19,
+  "bytes[14]": 112,
+  "bytes[15]": 245
+ },
+ "m_ClassName": "Text",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

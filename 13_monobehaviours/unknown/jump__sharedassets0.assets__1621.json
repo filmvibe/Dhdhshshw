@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "jump",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 418
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.15000000596046448,
+ "volume": 0.800000011920929,
+ "__script__": "unknown"
+}

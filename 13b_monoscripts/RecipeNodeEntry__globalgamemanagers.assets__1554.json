@@ -1,0 +1,25 @@
+{
+ "m_Name": "RecipeNodeEntry",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 253,
+  "bytes[1]": 174,
+  "bytes[2]": 98,
+  "bytes[3]": 202,
+  "bytes[4]": 15,
+  "bytes[5]": 115,
+  "bytes[6]": 70,
+  "bytes[7]": 244,
+  "bytes[8]": 0,
+  "bytes[9]": 15,
+  "bytes[10]": 239,
+  "bytes[11]": 247,
+  "bytes[12]": 250,
+  "bytes[13]": 229,
+  "bytes[14]": 245,
+  "bytes[15]": 5
+ },
+ "m_ClassName": "RecipeNodeEntry",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

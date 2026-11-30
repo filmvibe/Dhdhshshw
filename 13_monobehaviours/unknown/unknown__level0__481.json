@@ -1,0 +1,105 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10603200512
+ },
+ "m_Name": "",
+ "templates": [
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1600
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1593
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1594
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1595
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1599
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1591
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1598
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1597
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1596
+   }
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1592
+   }
+  }
+ ],
+ "lodPrepassComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 270
+ },
+ "frustumCullRadiusOffset": 5.0,
+ "repulsionComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 276
+ },
+ "smallRepulsionRange": 0.25,
+ "bigRepulsionRange": 0.5,
+ "smallToLargeRepulsionMult": 0.30000001192092896,
+ "bigToSmallRepulsionMult": 1.0,
+ "repulsionStrength": 150.0,
+ "applyNavigationBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 681
+ },
+ "setInstanceFlagsShader": {
+  "m_FileID": 2,
+  "m_PathID": 260
+ },
+ "ghostDummyTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1594
+ },
+ "buncher": {
+  "m_FileID": 0,
+  "m_PathID": 675
+ },
+ "__script__": "unknown"
+}

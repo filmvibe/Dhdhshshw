@@ -1,0 +1,25 @@
+{
+ "m_Name": "IncrementStripIndexOnStart",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 63,
+  "bytes[1]": 127,
+  "bytes[2]": 216,
+  "bytes[3]": 56,
+  "bytes[4]": 27,
+  "bytes[5]": 176,
+  "bytes[6]": 73,
+  "bytes[7]": 19,
+  "bytes[8]": 251,
+  "bytes[9]": 120,
+  "bytes[10]": 123,
+  "bytes[11]": 25,
+  "bytes[12]": 167,
+  "bytes[13]": 174,
+  "bytes[14]": 101,
+  "bytes[15]": 173
+ },
+ "m_ClassName": "IncrementStripIndexOnStart",
+ "m_Namespace": "UnityEngine.VFX",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

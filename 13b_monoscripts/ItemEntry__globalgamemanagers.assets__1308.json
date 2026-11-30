@@ -1,0 +1,25 @@
+{
+ "m_Name": "ItemEntry",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 116,
+  "bytes[1]": 47,
+  "bytes[2]": 97,
+  "bytes[3]": 232,
+  "bytes[4]": 18,
+  "bytes[5]": 39,
+  "bytes[6]": 179,
+  "bytes[7]": 215,
+  "bytes[8]": 40,
+  "bytes[9]": 94,
+  "bytes[10]": 183,
+  "bytes[11]": 204,
+  "bytes[12]": 188,
+  "bytes[13]": 225,
+  "bytes[14]": 85,
+  "bytes[15]": 241
+ },
+ "m_ClassName": "ItemEntry",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "PlayableTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 242,
+  "bytes[1]": 48,
+  "bytes[2]": 93,
+  "bytes[3]": 162,
+  "bytes[4]": 64,
+  "bytes[5]": 13,
+  "bytes[6]": 254,
+  "bytes[7]": 111,
+  "bytes[8]": 6,
+  "bytes[9]": 151,
+  "bytes[10]": 112,
+  "bytes[11]": 161,
+  "bytes[12]": 166,
+  "bytes[13]": 63,
+  "bytes[14]": 15,
+  "bytes[15]": 124
+ },
+ "m_ClassName": "PlayableTrack",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

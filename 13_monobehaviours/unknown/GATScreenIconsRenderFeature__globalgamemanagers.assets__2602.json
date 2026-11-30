@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 12415139840
+ },
+ "m_Name": "GATScreenIconsRenderFeature",
+ "m_Active": 1,
+ "settings": {
+  "renderPassEvent": 600,
+  "quadMesh": {
+   "m_FileID": 1,
+   "m_PathID": 10210
+  },
+  "material": {
+   "m_FileID": 0,
+   "m_PathID": 3
+  },
+  "worldSpaceOffset": {
+   "x": 0.0,
+   "y": 1.0,
+   "z": 0.0
+  },
+  "screenEdgeOffset": 16.0
+ },
+ "__script__": "unknown"
+}

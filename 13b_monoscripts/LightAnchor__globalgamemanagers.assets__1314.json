@@ -1,0 +1,25 @@
+{
+ "m_Name": "LightAnchor",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 44,
+  "bytes[1]": 197,
+  "bytes[2]": 175,
+  "bytes[3]": 15,
+  "bytes[4]": 23,
+  "bytes[5]": 206,
+  "bytes[6]": 249,
+  "bytes[7]": 199,
+  "bytes[8]": 23,
+  "bytes[9]": 223,
+  "bytes[10]": 136,
+  "bytes[11]": 200,
+  "bytes[12]": 199,
+  "bytes[13]": 228,
+  "bytes[14]": 201,
+  "bytes[15]": 170
+ },
+ "m_ClassName": "LightAnchor",
+ "m_Namespace": "UnityEngine",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

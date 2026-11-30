@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 41188065280
+ },
+ "m_Name": "PauseMenuBookRenderFeature",
+ "m_Active": 1,
+ "settings": {
+  "renderPassEvent": 1000
+ },
+ "__script__": "unknown"
+}

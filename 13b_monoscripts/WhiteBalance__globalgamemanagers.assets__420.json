@@ -1,0 +1,25 @@
+{
+ "m_Name": "WhiteBalance",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 169,
+  "bytes[1]": 169,
+  "bytes[2]": 152,
+  "bytes[3]": 91,
+  "bytes[4]": 198,
+  "bytes[5]": 0,
+  "bytes[6]": 171,
+  "bytes[7]": 129,
+  "bytes[8]": 88,
+  "bytes[9]": 99,
+  "bytes[10]": 85,
+  "bytes[11]": 239,
+  "bytes[12]": 197,
+  "bytes[13]": 6,
+  "bytes[14]": 238,
+  "bytes[15]": 23
+ },
+ "m_ClassName": "WhiteBalance",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

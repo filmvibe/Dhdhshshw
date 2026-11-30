@@ -1,0 +1,25 @@
+{
+ "m_Name": "BaseInput",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 207,
+  "bytes[1]": 50,
+  "bytes[2]": 217,
+  "bytes[3]": 137,
+  "bytes[4]": 84,
+  "bytes[5]": 230,
+  "bytes[6]": 59,
+  "bytes[7]": 142,
+  "bytes[8]": 48,
+  "bytes[9]": 233,
+  "bytes[10]": 51,
+  "bytes[11]": 75,
+  "bytes[12]": 21,
+  "bytes[13]": 46,
+  "bytes[14]": 155,
+  "bytes[15]": 142
+ },
+ "m_ClassName": "BaseInput",
+ "m_Namespace": "UnityEngine.EventSystems",
+ "m_AssemblyName": "UnityEngine.UI"
+}

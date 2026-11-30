@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 14
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18471714816
+ },
+ "m_Name": "",
+ "femaleTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1596
+ },
+ "maleTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1592
+ },
+ "babyTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1597
+ },
+ "preferMud": 1,
+ "moveMaleToFemale": 0,
+ "intermediaryPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "breedingAudio": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "raycastStartHeight": 2.0,
+ "raycastDistance": 4.0,
+ "__script__": "unknown"
+}

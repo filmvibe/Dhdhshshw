@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11576279040
+ },
+ "m_Name": "",
+ "flowFieldShader": {
+  "m_FileID": 2,
+  "m_PathID": 266
+ },
+ "encapsulateCheckInterval": 0.5,
+ "flowFieldRefreshInterval": 0.5,
+ "maxChunkFloodGroupResolvesPerFrame": 16,
+ "gat": {
+  "m_FileID": 0,
+  "m_PathID": 481
+ },
+ "gizmoIndex": -1,
+ "showPrevents": 0,
+ "showSearchCells": 1,
+ "showSearchChunks": 0,
+ "showChunks": 1,
+ "printSearchTime": 0,
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "GroupTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 157,
+  "bytes[1]": 213,
+  "bytes[2]": 76,
+  "bytes[3]": 227,
+  "bytes[4]": 52,
+  "bytes[5]": 64,
+  "bytes[6]": 7,
+  "bytes[7]": 45,
+  "bytes[8]": 102,
+  "bytes[9]": 146,
+  "bytes[10]": 166,
+  "bytes[11]": 126,
+  "bytes[12]": 12,
+  "bytes[13]": 56,
+  "bytes[14]": 74,
+  "bytes[15]": 209
+ },
+ "m_ClassName": "GroupTrack",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

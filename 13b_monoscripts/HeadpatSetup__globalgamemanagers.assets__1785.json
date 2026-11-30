@@ -1,0 +1,25 @@
+{
+ "m_Name": "HeadpatSetup",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 22,
+  "bytes[1]": 135,
+  "bytes[2]": 205,
+  "bytes[3]": 170,
+  "bytes[4]": 173,
+  "bytes[5]": 253,
+  "bytes[6]": 43,
+  "bytes[7]": 83,
+  "bytes[8]": 40,
+  "bytes[9]": 10,
+  "bytes[10]": 181,
+  "bytes[11]": 105,
+  "bytes[12]": 180,
+  "bytes[13]": 161,
+  "bytes[14]": 199,
+  "bytes[15]": 225
+ },
+ "m_ClassName": "HeadpatSetup",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

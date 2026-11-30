@@ -1,0 +1,50 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 939
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 563
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1515
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1414
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1400
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1440
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1387
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUIPanel",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

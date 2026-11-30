@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 622
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36154900480
+ },
+ "m_Name": "",
+ "fullscreen": {
+  "m_FileID": 0,
+  "m_PathID": 1964
+ },
+ "resolution": {
+  "m_FileID": 0,
+  "m_PathID": 1832
+ },
+ "fov": {
+  "m_FileID": 0,
+  "m_PathID": 1721
+ },
+ "fovValue": {
+  "m_FileID": 0,
+  "m_PathID": 1732
+ },
+ "viewDistance": {
+  "m_FileID": 0,
+  "m_PathID": 1831
+ },
+ "quality": {
+  "m_FileID": 0,
+  "m_PathID": 1848
+ },
+ "vsync": {
+  "m_FileID": 0,
+  "m_PathID": 1880
+ },
+ "__script__": "unknown"
+}

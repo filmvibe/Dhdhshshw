@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 992
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1187
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1173
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1833
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "rt_meadow_grass",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

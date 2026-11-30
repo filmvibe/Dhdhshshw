@@ -1,0 +1,170 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 224
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 478
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 634
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 641
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 639
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 480
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 650
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 640
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 638
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 637
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 636
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 635
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 642
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 644
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 643
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 645
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 647
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 646
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 649
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 648
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 484
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 482
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 693
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 651
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 652
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 653
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 654
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "World",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

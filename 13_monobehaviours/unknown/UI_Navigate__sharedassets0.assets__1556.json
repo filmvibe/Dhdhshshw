@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42412802048
+ },
+ "m_Name": "UI/Navigate",
+ "m_Asset": {
+  "m_FileID": 0,
+  "m_PathID": 1560
+ },
+ "m_ActionId": "c95b2375-e6d9-4b88-9c4c-c5e76515df4b",
+ "__script__": "unknown"
+}

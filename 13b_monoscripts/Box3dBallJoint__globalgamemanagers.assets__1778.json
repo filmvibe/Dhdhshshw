@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dBallJoint",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 232,
+  "bytes[1]": 231,
+  "bytes[2]": 14,
+  "bytes[3]": 146,
+  "bytes[4]": 184,
+  "bytes[5]": 82,
+  "bytes[6]": 20,
+  "bytes[7]": 128,
+  "bytes[8]": 29,
+  "bytes[9]": 162,
+  "bytes[10]": 240,
+  "bytes[11]": 161,
+  "bytes[12]": 232,
+  "bytes[13]": 5,
+  "bytes[14]": 202,
+  "bytes[15]": 40
+ },
+ "m_ClassName": "Box3dBallJoint",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

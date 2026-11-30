@@ -1,0 +1,25 @@
+{
+ "m_Name": "TrackedDeviceRaycaster",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 11,
+  "bytes[1]": 199,
+  "bytes[2]": 239,
+  "bytes[3]": 27,
+  "bytes[4]": 117,
+  "bytes[5]": 22,
+  "bytes[6]": 242,
+  "bytes[7]": 19,
+  "bytes[8]": 32,
+  "bytes[9]": 236,
+  "bytes[10]": 73,
+  "bytes[11]": 191,
+  "bytes[12]": 211,
+  "bytes[13]": 30,
+  "bytes[14]": 239,
+  "bytes[15]": 46
+ },
+ "m_ClassName": "TrackedDeviceRaycaster",
+ "m_Namespace": "UnityEngine.InputSystem.UI",
+ "m_AssemblyName": "Unity.InputSystem"
+}

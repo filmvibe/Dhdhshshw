@@ -1,0 +1,131 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36490444800
+ },
+ "m_Name": "prop_tree01",
+ "lods": [
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 198
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 16
+   },
+   "maxDistance": 30.0,
+   "enableDepthOcclusion": 0,
+   "renderShadows": 1
+  },
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 160
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 2
+   },
+   "maxDistance": 1000.0,
+   "enableDepthOcclusion": 1,
+   "renderShadows": 1
+  }
+ ],
+ "minFrustumCullDistance": 4.0,
+ "frustumCullOffset": 8.0,
+ "minOcclusionDistance": 0.0,
+ "occlusionHeightOffset": 16.0,
+ "randomness": 1.0,
+ "density": 0.6830000281333923,
+ "gridSize": 30,
+ "orientToGround": 0.9959999918937683,
+ "scaleMin": {
+  "x": 0.8999999761581421,
+  "y": 0.800000011920929,
+  "z": 0.8999999761581421
+ },
+ "scaleMax": {
+  "x": 1.0,
+  "y": 1.2000000476837158,
+  "z": 1.0
+ },
+ "useDistantChunks": 1,
+ "collisionType": 1,
+ "onChopped": [
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 930
+   },
+   "posOffset": {
+    "x": 0.0,
+    "y": 1.0499999523162842,
+    "z": 0.0
+   },
+   "eulerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 90.0
+   }
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 930
+   },
+   "posOffset": {
+    "x": 0.0,
+    "y": 3.200000047683716,
+    "z": 0.0
+   },
+   "eulerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 90.0
+   }
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 930
+   },
+   "posOffset": {
+    "x": 0.0,
+    "y": 5.400000095367432,
+    "z": 0.0
+   },
+   "eulerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 90.0
+   }
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 930
+   },
+   "posOffset": {
+    "x": 0.0,
+    "y": 7.599999904632568,
+    "z": 0.0
+   },
+   "eulerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 90.0
+   }
+  }
+ ],
+ "pickupRigidPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "__script__": "unknown"
+}

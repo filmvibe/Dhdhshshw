@@ -1,0 +1,22 @@
+{
+ "m_Name": "Hidden/VFX/vfx_hit_cloud/Simple Burst/Render Quad",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 237
+ },
+ "m_ValidKeywords": [],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": true,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [],
+ "m_SavedProperties": {
+  "m_TexEnvs": [],
+  "m_Ints": [],
+  "m_Floats": [],
+  "m_Colors": []
+ },
+ "m_BuildTextureStacks": []
+}

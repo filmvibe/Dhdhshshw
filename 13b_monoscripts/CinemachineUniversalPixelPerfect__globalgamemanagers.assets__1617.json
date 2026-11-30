@@ -1,0 +1,25 @@
+{
+ "m_Name": "CinemachineUniversalPixelPerfect",
+ "m_ExecutionOrder": -1,
+ "m_PropertiesHash": {
+  "bytes[0]": 97,
+  "bytes[1]": 49,
+  "bytes[2]": 144,
+  "bytes[3]": 149,
+  "bytes[4]": 228,
+  "bytes[5]": 12,
+  "bytes[6]": 12,
+  "bytes[7]": 191,
+  "bytes[8]": 238,
+  "bytes[9]": 184,
+  "bytes[10]": 159,
+  "bytes[11]": 153,
+  "bytes[12]": 161,
+  "bytes[13]": 205,
+  "bytes[14]": 212,
+  "bytes[15]": 251
+ },
+ "m_ClassName": "CinemachineUniversalPixelPerfect",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.2D.Runtime"
+}

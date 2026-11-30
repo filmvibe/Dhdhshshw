@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnPointerDownMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 177,
+  "bytes[1]": 78,
+  "bytes[2]": 24,
+  "bytes[3]": 104,
+  "bytes[4]": 35,
+  "bytes[5]": 69,
+  "bytes[6]": 143,
+  "bytes[7]": 84,
+  "bytes[8]": 146,
+  "bytes[9]": 137,
+  "bytes[10]": 120,
+  "bytes[11]": 156,
+  "bytes[12]": 204,
+  "bytes[13]": 187,
+  "bytes[14]": 119,
+  "bytes[15]": 206
+ },
+ "m_ClassName": "UnityOnPointerDownMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

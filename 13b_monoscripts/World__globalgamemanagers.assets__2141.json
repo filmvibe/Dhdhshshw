@@ -1,0 +1,25 @@
+{
+ "m_Name": "World",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 116,
+  "bytes[1]": 182,
+  "bytes[2]": 159,
+  "bytes[3]": 105,
+  "bytes[4]": 147,
+  "bytes[5]": 176,
+  "bytes[6]": 233,
+  "bytes[7]": 188,
+  "bytes[8]": 246,
+  "bytes[9]": 71,
+  "bytes[10]": 10,
+  "bytes[11]": 239,
+  "bytes[12]": 10,
+  "bytes[13]": 215,
+  "bytes[14]": 77,
+  "bytes[15]": 251
+ },
+ "m_ClassName": "World",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,176 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 414
+ },
+ "m_LocalRotation": {
+  "x": -0.0,
+  "y": -0.0,
+  "z": -0.0,
+  "w": 1.0
+ },
+ "m_LocalPosition": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_LocalScale": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 1.0
+ },
+ "m_Children": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1131
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1214
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1203
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1360
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1155
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1028
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1147
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1367
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1123
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1322
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1356
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1362
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1030
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1141
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1184
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1164
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1188
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1083
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1109
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1378
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1162
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1118
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1073
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1358
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1091
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1304
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1272
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1107
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1100
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1329
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1102
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1136
+  }
+ ],
+ "m_Father": {
+  "m_FileID": 0,
+  "m_PathID": 1237
+ },
+ "m_AnchorMin": {
+  "x": 0.0,
+  "y": 1.0
+ },
+ "m_AnchorMax": {
+  "x": 0.0,
+  "y": 1.0
+ },
+ "m_AnchoredPosition": {
+  "x": 288.5,
+  "y": -52.5
+ },
+ "m_SizeDelta": {
+  "x": 577.0,
+  "y": 53.0
+ },
+ "m_Pivot": {
+  "x": 0.5,
+  "y": 0.5
+ }
+}

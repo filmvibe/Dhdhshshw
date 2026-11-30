@@ -1,0 +1,89 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 14663286784
+ },
+ "m_Name": "",
+ "buildPartTemplates": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1567
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1575
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1576
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1574
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1565
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1563
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1566
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1570
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1573
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1571
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1572
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1568
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1569
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1564
+  }
+ ],
+ "logicManagers": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 655
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 656
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 657
+  }
+ ],
+ "__script__": "unknown"
+}

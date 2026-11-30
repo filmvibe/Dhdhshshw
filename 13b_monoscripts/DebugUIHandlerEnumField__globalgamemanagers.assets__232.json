@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerEnumField",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 159,
+  "bytes[1]": 53,
+  "bytes[2]": 94,
+  "bytes[3]": 33,
+  "bytes[4]": 14,
+  "bytes[5]": 121,
+  "bytes[6]": 80,
+  "bytes[7]": 228,
+  "bytes[8]": 122,
+  "bytes[9]": 209,
+  "bytes[10]": 57,
+  "bytes[11]": 28,
+  "bytes[12]": 118,
+  "bytes[13]": 129,
+  "bytes[14]": 67,
+  "bytes[15]": 91
+ },
+ "m_ClassName": "DebugUIHandlerEnumField",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

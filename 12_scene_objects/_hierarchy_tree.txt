@@ -1,0 +1,1105 @@
+rt_meadow_grass
+wolfgirl_camera_knocked_out_wake_up1
+  rig_sync
+    DEF-spine
+      DEF-spine.001
+        DEF-spine.003
+          DEF-shoulder.R
+            DEF-upper_arm.R
+              DEF-forearm.R
+                DEF-hand.R
+                  DEF-f_middle.01.R
+                    DEF-f_middle.02.R
+                  DEF-f_pinky.01.R
+                    DEF-f_pinky.01.R.001
+                  DEF-thumb.01.R
+                    DEF-thumb.02.R
+          DEF-spine.004
+            DEF-spine.006
+              ADD-ear.L
+              ADD-ear.R
+          DEF-shoulder.L
+            DEF-upper_arm.L
+              DEF-forearm.L
+                DEF-hand.L
+                  DEF-f_middle.01.L
+                    DEF-f_middle.02.L
+                  DEF-thumb.01.L
+                    DEF-thumb.02.L
+                  DEF-f_pinky.01.L
+                    DEF-f_pinky.01.L.001
+      DEF-pelvis.R
+        DEF-thigh.R
+          DEF-shin.R
+            DEF-foot.R
+      DEF-pelvis.L
+        DEF-thigh.L
+          DEF-shin.L
+            DEF-foot.L
+  wolf_girl
+rt_rock01
+rt_chicken_egg
+wood_gate_door
+  wood_gate_door
+rt_boar_tied_up
+rt_wood_plank
+hen carry_proxy
+  hen_lod0
+  rig
+    root
+      CHICKEN__Spine
+        CHICKEN_Clavicle_l
+          CHICKEN_UpperArm_l
+            CHICKEN_Forearm_l
+        CHICKEN__Tail
+        CHICKEN_Thigh_l
+          CHICKEN_Calf_l
+            CHICKEN_HorseLink_l
+        CHICKEN_Thigh_r
+          CHICKEN_Calf_r
+            CHICKEN_HorseLink_r
+        CHICKEN_Clavicle_r
+          CHICKEN_UpperArm_r
+            CHICKEN_Forearm_r
+        CHICKEN__Neck
+          CHICKEN__Neck2
+            CHICKEN__Head
+piglet carry_proxy
+  rig_sync
+    DEF-butt
+      DEF-thigh.R
+        DEF-shin.R
+          DEF-foot.R
+            DEF-foot.R.001
+              DEF-toe.R
+      DEF-spine.005
+        DEF-spine.007
+          DEF-spine.008
+            DEF-front_thigh.L
+              DEF-front_shin.L
+                DEF-front_foot.L
+                  DEF-front_foot.L.001
+                    DEF-front_toe.L
+            DEF-neck
+              DEF-head
+                DEF-ear_r
+                DEF-ear_l
+                DEF-jaw
+                DEF-nose
+            DEF-front_thigh.R
+              DEF-front_shin.R
+                DEF-front_foot.R
+                  DEF-front_foot.R.001
+                    DEF-front_toe.R
+      DEF-thigh.L
+        DEF-shin.L
+          DEF-foot.L
+            DEF-foot.L.001
+              DEF-toe.L
+      DEF-tail.001
+        DEF-tail.002
+  piglet_lod0
+wolf girl carry_proxy
+  rig_sync
+    DEF-spine
+      DEF-pelvis.L
+        DEF-thigh.L
+          DEF-shin.L
+            DEF-foot.L
+      DEF-pelvis.R
+        DEF-thigh.R
+          DEF-shin.R
+            DEF-foot.R
+      DEF-spine.001
+        DEF-spine.003
+          DEF-spine.004
+            DEF-spine.006
+              headpat sphere
+              ADD-ear.R
+                ear_end
+              ADD-ear.L
+                ear_end
+          DEF-shoulder.R
+            DEF-upper_arm.R
+              DEF-forearm.R
+                DEF-hand.R
+                  DEF-thumb.01.R
+                    DEF-thumb.02.R
+                  DEF-f_pinky.01.R
+                    DEF-f_pinky.01.R.001
+                  DEF-f_middle.01.R
+                    DEF-f_middle.02.R
+          DEF-shoulder.L
+            DEF-upper_arm.L
+              DEF-forearm.L
+                DEF-hand.L
+                  DEF-thumb.01.L
+                    DEF-thumb.02.L
+                  DEF-f_pinky.01.L
+                    DEF-f_pinky.01.L.001
+                  DEF-f_middle.01.L
+                    DEF-f_middle.02.L
+  wolf_girl
+rooster carry_proxy
+  hen_lod0
+  rig
+    root
+      CHICKEN__Spine
+        CHICKEN_Clavicle_l
+          CHICKEN_UpperArm_l
+            CHICKEN_Forearm_l
+        CHICKEN__Tail
+        CHICKEN_Thigh_l
+          CHICKEN_Calf_l
+            CHICKEN_HorseLink_l
+        CHICKEN_Thigh_r
+          CHICKEN_Calf_r
+            CHICKEN_HorseLink_r
+        CHICKEN_Clavicle_r
+          CHICKEN_UpperArm_r
+            CHICKEN_Forearm_r
+        CHICKEN__Neck
+          CHICKEN__Neck2
+            CHICKEN__Head
+baby chick carry_proxy
+  baby_chick_lod0
+  rig
+    hips
+      thigh_r
+        leg_r
+          foot_r
+      tail
+      neck
+        head
+      thigh_l
+        leg_l
+          foot_l
+rt_pig_tied_up
+rt_log01
+rt_bucket_water
+rt_bucket_no_water
+pause_book
+  book
+    book
+    book_l
+      Bone
+        book_l
+        book_r
+  Canvas
+    MainMenu
+      Left Page
+        Logo
+        Caption
+        Title
+        Controls
+          GameObject
+            Title
+      Close
+        GameObject
+          Title
+      Right Page
+        Quit Game
+          GameObject
+            Title
+        Tutorials
+          GameObject
+            Title
+        Graphics
+          GameObject
+            Title
+        Controls
+          GameObject
+            Title
+        Wishlist
+          GameObject
+            Title
+        Title
+    Controls
+      Left Page
+        art
+        art desc
+      Back
+        GameObject
+          Title
+      Right Page
+        MouseSensitivity
+          Label
+          Value
+          Slider
+            Fill Area
+              Fill
+            Handle Slide Area
+              Handle
+            Background
+        Button
+          GameObject
+            Title
+        Rebinds
+        Title
+    Graphics
+      Left Page
+        Quality
+          Label
+          Dropdown
+            Arrow
+            Label
+            Template
+              Scrollbar
+                Sliding Area
+                  Handle
+              Viewport
+                Content
+                  Item
+                    Item Background
+                    Item Checkmark
+                    Item Label
+        FOV
+          Label
+          Value
+          Slider
+            Fill Area
+              Fill
+            Handle Slide Area
+              Handle
+            Background
+        VSync
+          Label
+          Toggle
+            Background
+              Checkmark
+        Title
+        ViewDistance
+          Label
+          Dropdown
+            Arrow
+            Label
+            Template
+              Scrollbar
+                Sliding Area
+                  Handle
+              Viewport
+                Content
+                  Item
+                    Item Checkmark
+                    Item Background
+                    Item Label
+        Screen
+          Fullscreen
+            Template
+              Scrollbar
+                Sliding Area
+                  Handle
+              Viewport
+                Content
+                  Item
+                    Item Background
+                    Item Checkmark
+                    Item Label
+            Arrow
+            Label
+          Resolution
+            Arrow
+            Label
+            Template
+              Scrollbar
+                Sliding Area
+                  Handle
+              Viewport
+                Content
+                  Item
+                    Item Checkmark
+                    Item Background
+                    Item Label
+      Back
+        GameObject
+          Title
+      Right Page
+        Accept
+          GameObject
+            Title
+    Tutorials1
+      Left Page
+        Image
+        Desc
+        Title
+      Right Page
+        Section
+          Image
+          Desc
+        Section
+          Desc
+          Image
+        Title
+      Back
+        GameObject
+          Title
+      Next
+        GameObject
+          Title
+    Tutorials2
+      Prev
+        GameObject
+          Title
+      Right Page
+        Section
+          Desc
+          Image
+        Title
+        Image
+        Section
+          Image
+          Desc
+        Desc
+      Left Page
+        Section
+          Desc
+          Image
+        Title
+        Section
+          Desc
+          Image
+        Section
+          Image
+          Desc
+        Section
+          Desc
+          Image
+Name Label
+  Total Display
+    Text (TMP)
+Angry Result
+  Angry Wife
+    RagePointAnimation
+      Rage
+      Rage (1)
+      Rage (3)
+  Sad Man
+InputRebind
+  Button
+    GameObject
+      Title
+  Label
+Missing Child
+  Child
+  Not Found
+Hungry Child
+  Child (1)
+  Child
+  Not Found
+ChildGrowthAnimation
+  Container
+    Frame
+      Text
+  RawImage
+debug
+Main Camera
+ItemManager
+PostProcessing
+EventSystem
+World
+  Debug
+  Effects
+    vfx_hit_cloud
+  Player
+  Environment Meshes
+    Quad
+  Movie3DManager
+  CameraChunkChangeListeners
+    DenseDetail
+    Weather and Water Sounds
+    GATChunks
+    FarDetail
+    PropChunk
+  GAT
+    waterSourceAudioSourceTemplate
+    WeatherAudioSource
+    Rigids
+    speechAudioSourceTemplate
+    Behaviors
+      Pigs
+      Boars
+      Chickens
+      WolfGirls
+  Directional Light
+  Logic Managers
+  Canvas
+    FadeUI
+      Fade
+    Name Labels
+    PromptUI
+      WorldSerializerStatus
+      PromptContainer
+        Background
+        Frame
+          Yes No
+            Yes
+              Title
+              Frame Solid
+              Frame Outline
+            No
+              Title
+              Frame Solid
+              Frame Outline
+          Ok
+            Ok
+              Frame Solid
+              Frame Outline
+              Title
+          Text (TMP)
+    Movie2DManager
+    Crosshair
+      Counter
+      Image
+      pickup_required
+      Interact Available
+    Day Status
+      Frame
+        Glow
+        Text (TMP)
+    Naming InputField (TMP)
+      Text Area
+        Text
+        Placeholder
+    TutorialManager
+      Tutorial Container
+        Message Container
+          Message
+          Icon
+            Key Text
+            Key Hold Text
+          Mini Title
+    BuildPartIcons
+      IconEntry
+        Text (TMP)
+        Image
+    BuildPartUI
+      Background
+      ConstructionRequirementUI Prefab
+        Text (TMP)
+        Image
+      BuildPartButton Prefab
+        Icon
+        Frame Solid
+        Title
+        Frame Outline
+        Requirements
+    GATStateDisplayUI
+      GATStateDisplayEntry Prefab
+        Text (TMP)
+        Icon
+        Checkmark
+      Total Display
+        Text (TMP)
+    ToolUI
+      Layout Parent
+      Active Tool
+    ChildGrowthAnimation
+wolf_mama
+  wolf_mama
+  rig_sync
+    DEF-spine
+      DEF-spine.001
+        DEF-spine.002
+          DEF-breast.R
+            DEF-breast_end.R
+          DEF-breast.L
+            DEF-breast_end.L
+          DEF-spine.003
+            DEF-shoulder.L
+              DEF-upper_arm.L
+                DEF-upper_arm.L.001
+                  DEF-forearm.L
+                    DEF-forearm.L.001
+                      DEF-hand.L
+                        DEF-thumb.01.L
+                          DEF-thumb.02.L
+                            DEF-thumb.03.L
+                        DEF-f_pinky.01.L
+                          DEF-f_pinky.02.L
+                            DEF-f_pinky.03.L
+                        DEF-f_ring.01.L
+                          DEF-f_ring.02.L
+                            DEF-f_ring.03.L
+                        DEF-f_middle.01.L
+                          DEF-f_middle.02.L
+                            DEF-f_middle.03.L
+                        DEF-f_index.01.L
+                          DEF-f_index.02.L
+                            DEF-f_index.03.L
+            DEF-spine.004
+              DEF-spine.005
+                DEF-spine.006
+                  DEF-ear.L
+                    DEF-ear_end.L
+                  DEF-ear.R.001
+                  DEF-bang2
+                    DEF-bang2_end
+                  ADD-hair_back
+                    ADD-hair_back.001
+                      ADD-hair_back.002
+                        ADD-hair_back_end
+                  DEF-bang1.R
+                    DEF-bang1_end.R
+                  DEF-bang1.L
+                    DEF-bang1_end.L
+                  DEF-ear.R
+                    DEF-ear_end.R
+            DEF-shoulder.R
+              DEF-upper_arm.R
+                DEF-upper_arm.R.001
+                  DEF-forearm.R
+                    DEF-forearm.R.001
+                      DEF-hand.R
+                        DEF-f_index.01.R
+                          DEF-f_index.02.R
+                            DEF-f_index.03.R
+                        DEF-f_pinky.01.R
+                          DEF-f_pinky.02.R
+                            DEF-f_pinky.03.R
+                        DEF-f_middle.01.R
+                          DEF-f_middle.02.R
+                            DEF-f_middle.03.R
+                        DEF-f_ring.01.R
+                          DEF-f_ring.02.R
+                            DEF-f_ring.03.R
+                        DEF-thumb.01.R
+                          DEF-thumb.02.R
+                            DEF-thumb.03.R
+      DEF-thigh.R
+        DEF-thigh.R.001
+          DEF-shin.R
+            DEF-shin.R.001
+              DEF-foot.R
+                DEF-toe.R
+      ADD-tail
+        ADD-tail.002
+          ADD-tail.003
+            ADD-tail.004
+              ADD-tail.005
+                ADD-tail_end
+      DEF-thigh.L
+        DEF-thigh.L.001
+          DEF-shin.L
+            DEF-shin.L.001
+              DEF-foot.L
+                DEF-toe.L
+      DEF-pelvis.R
+      DEF-pelvis.L
+Logo
+Patreon Logo
+  Canvas
+    Text (TMP)
+DebugUIToggleHistory
+  Text
+  Toggle
+    Background
+      Checkmark
+DebugUIMessageBox
+  Text
+DebugUIFoldout
+  Content
+  Header
+    Text
+    Arrow Closed
+    Arrow Opened
+DebugUIRow
+  Content
+  Header
+    Text
+    Arrow Closed
+    Arrow Opened
+DebugUIVector3
+  Header
+    Arrow Opened
+    Arrow Closed
+    Text
+  Content
+    X
+      Float
+      Text
+    Y
+      Text
+      Float
+    Z
+      Float
+      Text
+DebugUIToggle
+  Toggle
+    Background
+      Checkmark
+  Text
+DebugUIVector2
+  Header
+    Arrow Closed
+    Arrow Opened
+    Text
+  Content
+    X
+      Float
+      Text
+    Y
+      Text
+      Float
+DebugUIEnumField
+  Panel
+    Value
+    Decrement
+    Increment
+  Text
+DebugUIObjectList
+  Panel
+    Value
+    Decrement
+    Increment
+  Text
+DebugUIGroup
+  Header
+    Text
+  Content
+DebugUIVector4
+  Content
+    X
+      Text
+      Float
+    W
+      Float
+      Text
+    Y
+      Text
+      Float
+    Z
+      Float
+      Text
+  Header
+    Arrow Closed
+    Text
+    Arrow Opened
+DebugUIButton
+  Text
+DebugUIPanel
+  Scroll View
+    Scrollbar Vertical
+      Sliding Area
+        Handle
+    Viewport
+      Content
+    Scrollbar Horizontal
+      Sliding Area
+        Handle
+  Header
+    Panel
+      Title
+      Previous
+        Text
+      Next
+        Text
+  Footer
+    Panel
+      Reset Button
+        Text
+DebugUIVBox
+DebugUIPersistentCanvas
+  DebugUI Persistent Panel
+DebugUIColor
+  Content
+    R
+      Float
+      Text
+    G
+      Text
+      Float
+    B
+      Float
+      Text
+    A
+      Float
+      Text
+  Header
+    Text
+    Color
+    Arrow Closed
+    Arrow Opened
+DebugUICanvas
+DebugUIHBox
+DebugUIValuePersistent
+  Text
+  Value
+DebugUIValueTuple
+  Text
+  Value
+DebugUIObject
+  Text
+  Value
+DebugUIIntField
+  Text
+  Panel
+    <<<
+    >>>
+    <
+    >
+    Int
+DebugUIProgressBar
+  Text
+  Panel
+    Value
+    Progress
+DebugUIFloatField
+  Text
+  Panel
+    Float
+    >
+    >>>
+    <<<
+    <
+DebugUIValue
+  Text
+  Value
+DebugUIUIntField
+  Text
+  Panel
+    <
+    UInt
+    <<<
+    >
+    >>>
+DebugUIObjectPopupField
+  Panel
+    Decrement
+    Value
+    Increment
+  Text
+DebugUIBitField
+  Content
+    DebugUI Toggle 5
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 12
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 22
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 17
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 24
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 28
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 30
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 27
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 18
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 21
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 8
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 0
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 31
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 13
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 6
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 4
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 20
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 15
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 14
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 16
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 2
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 1
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 26
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 25
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 9
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 29
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 10
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 23
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 3
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 11
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 7
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 19
+      Text
+      Toggle
+        Background
+          Checkmark
+  Header
+    Arrow Closed
+    Text
+    Arrow Opened
+DebugUIHandlerRenderingLayerField
+  Content
+    DebugUI Toggle 5
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 12
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 22
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 17
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 24
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 28
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 30
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 27
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 18
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 21
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 8
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 0
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 31
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 13
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 6
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 4
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 20
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 15
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 14
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 16
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 2
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 1
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 26
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 25
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 9
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 29
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 10
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 23
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 3
+      Text
+      Toggle
+        Background
+          Checkmark
+    DebugUI Toggle 11
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 7
+      Toggle
+        Background
+          Checkmark
+      Text
+    DebugUI Toggle 19
+      Text
+      Toggle
+        Background
+          Checkmark
+  Header
+    Arrow Closed
+    Text
+    Arrow Opened
+DebugUIEnumHistory
+  Text
+  Value

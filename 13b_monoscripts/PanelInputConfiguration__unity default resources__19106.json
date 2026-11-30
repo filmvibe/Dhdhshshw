@@ -1,0 +1,25 @@
+{
+ "m_Name": "PanelInputConfiguration",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 153,
+  "bytes[1]": 16,
+  "bytes[2]": 74,
+  "bytes[3]": 214,
+  "bytes[4]": 1,
+  "bytes[5]": 137,
+  "bytes[6]": 49,
+  "bytes[7]": 108,
+  "bytes[8]": 42,
+  "bytes[9]": 182,
+  "bytes[10]": 95,
+  "bytes[11]": 233,
+  "bytes[12]": 65,
+  "bytes[13]": 146,
+  "bytes[14]": 129,
+  "bytes[15]": 37
+ },
+ "m_ClassName": "PanelInputConfiguration",
+ "m_Namespace": "UnityEngine.UIElements",
+ "m_AssemblyName": "UnityEngine"
+}

@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5804916736
+ },
+ "m_Name": "",
+ "instancePositionsComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 256
+ },
+ "refreshInterval": 5.0,
+ "__script__": "unknown"
+}

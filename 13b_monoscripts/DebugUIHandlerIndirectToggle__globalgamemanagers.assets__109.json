@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerIndirectToggle",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 95,
+  "bytes[1]": 112,
+  "bytes[2]": 177,
+  "bytes[3]": 108,
+  "bytes[4]": 217,
+  "bytes[5]": 172,
+  "bytes[6]": 201,
+  "bytes[7]": 193,
+  "bytes[8]": 221,
+  "bytes[9]": 136,
+  "bytes[10]": 181,
+  "bytes[11]": 27,
+  "bytes[12]": 110,
+  "bytes[13]": 216,
+  "bytes[14]": 150,
+  "bytes[15]": 105
+ },
+ "m_ClassName": "DebugUIHandlerIndirectToggle",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

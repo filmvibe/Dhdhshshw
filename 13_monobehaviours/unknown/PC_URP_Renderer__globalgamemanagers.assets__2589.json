@@ -1,0 +1,160 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 37849399296
+ },
+ "m_Name": "PC_URP_Renderer",
+ "debugShaders": {
+  "debugReplacementPS": {
+   "m_FileID": 0,
+   "m_PathID": 85
+  },
+  "hdrDebugViewPS": {
+   "m_FileID": 0,
+   "m_PathID": 66
+  }
+ },
+ "probeVolumeResources": {
+  "probeVolumeDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeFragmentationDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeOffsetDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeSamplingDebugShader": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeSamplingDebugMesh": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeSamplingDebugTexture": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "probeVolumeBlendStatesCS": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_RendererFeatures": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 2610
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2581
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2580
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2568
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2572
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2574
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2604
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2582
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2596
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2587
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2573
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2602
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2611
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 2607
+  }
+ ],
+ "m_RendererFeatureMap": [
+  7833122117494664109,
+  -2502088865253004953,
+  -3198457126048371592,
+  -9017895027811579402,
+  -7725893565871628795,
+  -6401500235435836384,
+  4074970875634097150,
+  -2344474836465890874,
+  302005174435155183,
+  -493827164209753186,
+  2264086140610298034,
+  7301832732259248064
+ ],
+ "m_UseNativeRenderPass": 1,
+ "xrSystemData": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "postProcessData": {
+  "m_FileID": 0,
+  "m_PathID": 2594
+ },
+ "m_AssetVersion": 3,
+ "m_PrepassLayerMask": {
+  "m_Bits": 4294967295
+ },
+ "m_OpaqueLayerMask": {
+  "m_Bits": 4294967295
+ },
+ "m_TransparentLayerMask": {
+  "m_Bits": 4294967295
+ },
+ "m_DefaultStencilState": {
+  "overrideStencilState": 0,
+  "stencilReference": 0,
+  "stencilCompareFunction": 8,
+  "passOperation": 2,
+  "failOperation": 0,
+  "zFailOperation": 0
+ },
+ "m_ShadowTransparentReceive": 1,
+ "m_RenderingMode": 0,
+ "m_DepthPrimingMode": 0,
+ "m_CopyDepthMode": 1,
+ "m_DepthAttachmentFormat": 0,
+ "m_DepthTextureFormat": 0,
+ "m_AccurateGbufferNormals": 0,
+ "m_IntermediateTextureMode": 1,
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnScrollRectValueChangedMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 238,
+  "bytes[1]": 52,
+  "bytes[2]": 37,
+  "bytes[3]": 94,
+  "bytes[4]": 62,
+  "bytes[5]": 134,
+  "bytes[6]": 40,
+  "bytes[7]": 155,
+  "bytes[8]": 222,
+  "bytes[9]": 155,
+  "bytes[10]": 173,
+  "bytes[11]": 94,
+  "bytes[12]": 7,
+  "bytes[13]": 184,
+  "bytes[14]": 76,
+  "bytes[15]": 188
+ },
+ "m_ClassName": "UnityOnScrollRectValueChangedMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

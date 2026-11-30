@@ -1,0 +1,25 @@
+{
+ "m_Name": "PropChunkManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 255,
+  "bytes[1]": 60,
+  "bytes[2]": 82,
+  "bytes[3]": 150,
+  "bytes[4]": 223,
+  "bytes[5]": 195,
+  "bytes[6]": 118,
+  "bytes[7]": 0,
+  "bytes[8]": 205,
+  "bytes[9]": 166,
+  "bytes[10]": 121,
+  "bytes[11]": 104,
+  "bytes[12]": 244,
+  "bytes[13]": 112,
+  "bytes[14]": 186,
+  "bytes[15]": 19
+ },
+ "m_ClassName": "PropChunkManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

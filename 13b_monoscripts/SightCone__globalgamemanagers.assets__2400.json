@@ -1,0 +1,25 @@
+{
+ "m_Name": "SightCone",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 51,
+  "bytes[1]": 116,
+  "bytes[2]": 71,
+  "bytes[3]": 167,
+  "bytes[4]": 253,
+  "bytes[5]": 50,
+  "bytes[6]": 108,
+  "bytes[7]": 5,
+  "bytes[8]": 218,
+  "bytes[9]": 241,
+  "bytes[10]": 189,
+  "bytes[11]": 1,
+  "bytes[12]": 75,
+  "bytes[13]": 203,
+  "bytes[14]": 219,
+  "bytes[15]": 207
+ },
+ "m_ClassName": "SightCone",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

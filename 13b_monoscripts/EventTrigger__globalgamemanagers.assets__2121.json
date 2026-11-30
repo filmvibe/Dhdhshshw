@@ -1,0 +1,25 @@
+{
+ "m_Name": "EventTrigger",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 208,
+  "bytes[1]": 205,
+  "bytes[2]": 215,
+  "bytes[3]": 19,
+  "bytes[4]": 249,
+  "bytes[5]": 191,
+  "bytes[6]": 78,
+  "bytes[7]": 106,
+  "bytes[8]": 98,
+  "bytes[9]": 93,
+  "bytes[10]": 158,
+  "bytes[11]": 120,
+  "bytes[12]": 4,
+  "bytes[13]": 222,
+  "bytes[14]": 202,
+  "bytes[15]": 66
+ },
+ "m_ClassName": "EventTrigger",
+ "m_Namespace": "UnityEngine.EventSystems",
+ "m_AssemblyName": "UnityEngine.UI"
+}

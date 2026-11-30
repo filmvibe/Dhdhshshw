@@ -1,0 +1,25 @@
+{
+ "m_Name": "RemoteInputPlayerConnection",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 144,
+  "bytes[1]": 207,
+  "bytes[2]": 48,
+  "bytes[3]": 134,
+  "bytes[4]": 0,
+  "bytes[5]": 251,
+  "bytes[6]": 74,
+  "bytes[7]": 235,
+  "bytes[8]": 103,
+  "bytes[9]": 119,
+  "bytes[10]": 134,
+  "bytes[11]": 132,
+  "bytes[12]": 52,
+  "bytes[13]": 83,
+  "bytes[14]": 236,
+  "bytes[15]": 85
+ },
+ "m_ClassName": "RemoteInputPlayerConnection",
+ "m_Namespace": "UnityEngine.InputSystem",
+ "m_AssemblyName": "Unity.InputSystem"
+}

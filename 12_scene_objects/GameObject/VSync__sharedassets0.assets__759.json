@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1427
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1797
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1870
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "VSync",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

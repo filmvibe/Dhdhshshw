@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerValueTuple",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 16,
+  "bytes[1]": 255,
+  "bytes[2]": 213,
+  "bytes[3]": 87,
+  "bytes[4]": 159,
+  "bytes[5]": 148,
+  "bytes[6]": 30,
+  "bytes[7]": 15,
+  "bytes[8]": 73,
+  "bytes[9]": 70,
+  "bytes[10]": 117,
+  "bytes[11]": 109,
+  "bytes[12]": 24,
+  "bytes[13]": 241,
+  "bytes[14]": 169,
+  "bytes[15]": 223
+ },
+ "m_ClassName": "DebugUIHandlerValueTuple",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

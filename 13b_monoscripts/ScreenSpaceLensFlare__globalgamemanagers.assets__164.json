@@ -1,0 +1,25 @@
+{
+ "m_Name": "ScreenSpaceLensFlare",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 188,
+  "bytes[1]": 140,
+  "bytes[2]": 82,
+  "bytes[3]": 94,
+  "bytes[4]": 57,
+  "bytes[5]": 182,
+  "bytes[6]": 253,
+  "bytes[7]": 218,
+  "bytes[8]": 177,
+  "bytes[9]": 161,
+  "bytes[10]": 92,
+  "bytes[11]": 91,
+  "bytes[12]": 71,
+  "bytes[13]": 69,
+  "bytes[14]": 86,
+  "bytes[15]": 105
+ },
+ "m_ClassName": "ScreenSpaceLensFlare",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

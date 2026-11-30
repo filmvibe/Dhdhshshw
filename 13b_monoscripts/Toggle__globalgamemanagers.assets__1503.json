@@ -1,0 +1,25 @@
+{
+ "m_Name": "Toggle",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 16,
+  "bytes[1]": 193,
+  "bytes[2]": 123,
+  "bytes[3]": 48,
+  "bytes[4]": 155,
+  "bytes[5]": 220,
+  "bytes[6]": 166,
+  "bytes[7]": 43,
+  "bytes[8]": 77,
+  "bytes[9]": 127,
+  "bytes[10]": 186,
+  "bytes[11]": 241,
+  "bytes[12]": 19,
+  "bytes[13]": 237,
+  "bytes[14]": 76,
+  "bytes[15]": 160
+ },
+ "m_ClassName": "Toggle",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

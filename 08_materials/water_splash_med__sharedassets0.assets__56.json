@@ -1,0 +1,371 @@
+{
+ "m_Name": "water_splash_med",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 231
+ },
+ "m_ValidKeywords": [
+  "WATER_SPLASH_INSTANCED"
+ ],
+ "m_InvalidKeywords": [
+  "INTERPOLATE_FLOW_FIELDS",
+  "WATER_TESSELLATION"
+ ],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": false,
+ "m_DoubleSidedGI": true,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [
+  "MOTIONVECTORS"
+ ],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_BaseMap",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 95
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AddPrecomputedVelocity",
+    0.0
+   ],
+   [
+    "_AlphaClip",
+    0.0
+   ],
+   [
+    "_AlphaCutoff",
+    0.5
+   ],
+   [
+    "_AlphaToMask",
+    0.0
+   ],
+   [
+    "_Blend",
+    0.0
+   ],
+   [
+    "_BlendModePreserveSpecular",
+    1.0
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_CameraDepthOffset",
+    10.0
+   ],
+   [
+    "_ClearCoatMask",
+    0.0
+   ],
+   [
+    "_ClearCoatSmoothness",
+    0.0
+   ],
+   [
+    "_ClipUVYMax",
+    1.0
+   ],
+   [
+    "_ClipUVYMin",
+    0.0
+   ],
+   [
+    "_Cull",
+    2.0
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DetailAlbedoMapScale",
+    1.0
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DryWaterOffset",
+    0.05000000074505806
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_DstBlendAlpha",
+    0.0
+   ],
+   [
+    "_EnableTessellation",
+    1.0
+   ],
+   [
+    "_EnvironmentReflections",
+    1.0
+   ],
+   [
+    "_FlowBite",
+    0.009999999776482582
+   ],
+   [
+    "_FlowNormalStrength",
+    1.0
+   ],
+   [
+    "_FlowRotateOffset",
+    0.0
+   ],
+   [
+    "_FlowSpeed",
+    1.25
+   ],
+   [
+    "_FlowStrength",
+    2.0
+   ],
+   [
+    "_FresnelPower",
+    8.0
+   ],
+   [
+    "_FresnelStrength",
+    1.0
+   ],
+   [
+    "_GlossMapScale",
+    0.0
+   ],
+   [
+    "_Glossiness",
+    0.0
+   ],
+   [
+    "_GlossyReflections",
+    0.0
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_NormalSmoothing",
+    0.7760000228881836
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Parallax",
+    0.004999999888241291
+   ],
+   [
+    "_PreviewAnimation",
+    1.0
+   ],
+   [
+    "_QueueOffset",
+    0.0
+   ],
+   [
+    "_ReceiveShadows",
+    1.0
+   ],
+   [
+    "_ScrollYAdd",
+    -1.899999976158142
+   ],
+   [
+    "_ScrollYStart",
+    -0.10000000149011612
+   ],
+   [
+    "_ShallowFadeDepth",
+    0.1340000033378601
+   ],
+   [
+    "_ShoreFadeDepth",
+    0.052000001072883606
+   ],
+   [
+    "_Smoothness",
+    0.5
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_SrcBlendAlpha",
+    1.0
+   ],
+   [
+    "_Surface",
+    0.0
+   ],
+   [
+    "_TessellationDistance",
+    70.9000015258789
+   ],
+   [
+    "_TessellationFactor",
+    3.4600000381469727
+   ],
+   [
+    "_WaterAlpha",
+    0.949999988079071
+   ],
+   [
+    "_WaterBlendPower",
+    1.0
+   ],
+   [
+    "_WaterFresnelPower",
+    5.0
+   ],
+   [
+    "_WaterFresnelStrength",
+    0.6499999761581421
+   ],
+   [
+    "_WaterSplashInstanced",
+    1.0
+   ],
+   [
+    "_WorkflowMode",
+    1.0
+   ],
+   [
+    "_XRMotionVectorsPass",
+    1.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_BaseColor",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_DeepWaterColor",
+    {
+     "r": 0.019999999552965164,
+     "g": 0.15999996662139893,
+     "b": 0.34999996423721313,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FlowColor1",
+    {
+     "r": 0.8726415038108826,
+     "g": 0.9575471878051758,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FlowColor2",
+    {
+     "r": 0.0,
+     "g": 0.7837134599685669,
+     "b": 1.4980392456054688,
+     "a": 1.0
+    }
+   ],
+   [
+    "_FresnelColor",
+    {
+     "r": 0.34999996423721313,
+     "g": 0.75,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SpecColor",
+    {
+     "r": 0.19999995827674866,
+     "g": 0.19999995827674866,
+     "b": 0.19999995827674866,
+     "a": 1.0
+    }
+   ],
+   [
+    "_WaterColor",
+    {
+     "r": 0.0,
+     "g": 0.33515506982803345,
+     "b": 0.6039215922355652,
+     "a": 1.0
+    }
+   ],
+   [
+    "_WaterFresnelColor",
+    {
+     "r": 0.44999998807907104,
+     "g": 0.8500000238418579,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

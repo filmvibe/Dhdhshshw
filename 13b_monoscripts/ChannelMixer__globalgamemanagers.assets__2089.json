@@ -1,0 +1,25 @@
+{
+ "m_Name": "ChannelMixer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 62,
+  "bytes[1]": 33,
+  "bytes[2]": 196,
+  "bytes[3]": 252,
+  "bytes[4]": 23,
+  "bytes[5]": 144,
+  "bytes[6]": 83,
+  "bytes[7]": 154,
+  "bytes[8]": 26,
+  "bytes[9]": 94,
+  "bytes[10]": 83,
+  "bytes[11]": 198,
+  "bytes[12]": 218,
+  "bytes[13]": 232,
+  "bytes[14]": 9,
+  "bytes[15]": 154
+ },
+ "m_ClassName": "ChannelMixer",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

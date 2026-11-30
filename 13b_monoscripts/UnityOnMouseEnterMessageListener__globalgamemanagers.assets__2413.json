@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnMouseEnterMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 139,
+  "bytes[1]": 248,
+  "bytes[2]": 0,
+  "bytes[3]": 167,
+  "bytes[4]": 100,
+  "bytes[5]": 102,
+  "bytes[6]": 91,
+  "bytes[7]": 8,
+  "bytes[8]": 95,
+  "bytes[9]": 228,
+  "bytes[10]": 105,
+  "bytes[11]": 232,
+  "bytes[12]": 174,
+  "bytes[13]": 167,
+  "bytes[14]": 241,
+  "bytes[15]": 103
+ },
+ "m_ClassName": "UnityOnMouseEnterMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

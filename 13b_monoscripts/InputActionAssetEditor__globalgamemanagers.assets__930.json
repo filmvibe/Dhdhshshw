@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputActionAssetEditor",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 48,
+  "bytes[1]": 116,
+  "bytes[2]": 175,
+  "bytes[3]": 225,
+  "bytes[4]": 176,
+  "bytes[5]": 58,
+  "bytes[6]": 15,
+  "bytes[7]": 176,
+  "bytes[8]": 129,
+  "bytes[9]": 225,
+  "bytes[10]": 118,
+  "bytes[11]": 164,
+  "bytes[12]": 239,
+  "bytes[13]": 27,
+  "bytes[14]": 157,
+  "bytes[15]": 9
+ },
+ "m_ClassName": "InputActionAssetEditor",
+ "m_Namespace": "UnityEngine.InputSystem.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

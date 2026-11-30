@@ -1,0 +1,25 @@
+{
+ "m_Name": "Scrollbar",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 169,
+  "bytes[1]": 15,
+  "bytes[2]": 106,
+  "bytes[3]": 0,
+  "bytes[4]": 178,
+  "bytes[5]": 53,
+  "bytes[6]": 32,
+  "bytes[7]": 120,
+  "bytes[8]": 139,
+  "bytes[9]": 231,
+  "bytes[10]": 216,
+  "bytes[11]": 158,
+  "bytes[12]": 227,
+  "bytes[13]": 176,
+  "bytes[14]": 119,
+  "bytes[15]": 61
+ },
+ "m_ClassName": "Scrollbar",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

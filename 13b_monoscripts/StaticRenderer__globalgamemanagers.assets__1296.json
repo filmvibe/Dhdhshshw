@@ -1,0 +1,25 @@
+{
+ "m_Name": "StaticRenderer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 217,
+  "bytes[1]": 60,
+  "bytes[2]": 67,
+  "bytes[3]": 195,
+  "bytes[4]": 160,
+  "bytes[5]": 16,
+  "bytes[6]": 238,
+  "bytes[7]": 181,
+  "bytes[8]": 93,
+  "bytes[9]": 177,
+  "bytes[10]": 46,
+  "bytes[11]": 103,
+  "bytes[12]": 96,
+  "bytes[13]": 17,
+  "bytes[14]": 11,
+  "bytes[15]": 102
+ },
+ "m_ClassName": "StaticRenderer",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

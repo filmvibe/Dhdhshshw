@@ -1,0 +1,25 @@
+{
+ "m_Name": "ThemeStyleSheet",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 186,
+  "bytes[1]": 103,
+  "bytes[2]": 191,
+  "bytes[3]": 254,
+  "bytes[4]": 197,
+  "bytes[5]": 90,
+  "bytes[6]": 103,
+  "bytes[7]": 92,
+  "bytes[8]": 250,
+  "bytes[9]": 77,
+  "bytes[10]": 102,
+  "bytes[11]": 233,
+  "bytes[12]": 178,
+  "bytes[13]": 157,
+  "bytes[14]": 5,
+  "bytes[15]": 128
+ },
+ "m_ClassName": "ThemeStyleSheet",
+ "m_Namespace": "UnityEngine.UIElements",
+ "m_AssemblyName": "UnityEngine"
+}

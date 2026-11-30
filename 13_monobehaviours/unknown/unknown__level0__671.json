@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 119
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 16777216000
+ },
+ "m_Name": "",
+ "scanFrequency": 4.0,
+ "defendRadius": 12.0,
+ "defendScareAwayRadius": 6.0,
+ "protectionShader": {
+  "m_FileID": 2,
+  "m_PathID": 278
+ },
+ "rotationSpeed": 8.0,
+ "rootRotationSpeedMultiplier": 1.0,
+ "scareRunAwayDuration": 5.0,
+ "roarCooldown": 3.0,
+ "roarAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1655
+ },
+ "__script__": "unknown"
+}

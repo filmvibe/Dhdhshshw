@@ -1,0 +1,25 @@
+{
+ "m_Name": "CloudManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 136,
+  "bytes[1]": 101,
+  "bytes[2]": 237,
+  "bytes[3]": 139,
+  "bytes[4]": 248,
+  "bytes[5]": 123,
+  "bytes[6]": 228,
+  "bytes[7]": 202,
+  "bytes[8]": 147,
+  "bytes[9]": 229,
+  "bytes[10]": 193,
+  "bytes[11]": 166,
+  "bytes[12]": 197,
+  "bytes[13]": 32,
+  "bytes[14]": 185,
+  "bytes[15]": 102
+ },
+ "m_ClassName": "CloudManager",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

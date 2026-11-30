@@ -1,0 +1,25 @@
+{
+ "m_Name": "SceneVariables",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 228,
+  "bytes[1]": 2,
+  "bytes[2]": 163,
+  "bytes[3]": 130,
+  "bytes[4]": 242,
+  "bytes[5]": 19,
+  "bytes[6]": 37,
+  "bytes[7]": 92,
+  "bytes[8]": 34,
+  "bytes[9]": 189,
+  "bytes[10]": 169,
+  "bytes[11]": 37,
+  "bytes[12]": 77,
+  "bytes[13]": 216,
+  "bytes[14]": 49,
+  "bytes[15]": 179
+ },
+ "m_ClassName": "SceneVariables",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "Movie3D",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 248,
+  "bytes[1]": 225,
+  "bytes[2]": 60,
+  "bytes[3]": 29,
+  "bytes[4]": 254,
+  "bytes[5]": 182,
+  "bytes[6]": 36,
+  "bytes[7]": 176,
+  "bytes[8]": 169,
+  "bytes[9]": 224,
+  "bytes[10]": 206,
+  "bytes[11]": 10,
+  "bytes[12]": 169,
+  "bytes[13]": 148,
+  "bytes[14]": 245,
+  "bytes[15]": 249
+ },
+ "m_ClassName": "Movie3D",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,473 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 127
+ },
+ "m_Enabled": true,
+ "m_CastShadows": 1,
+ "m_ReceiveShadows": 1,
+ "m_DynamicOccludee": 1,
+ "m_StaticShadowCaster": 0,
+ "m_MotionVectors": 1,
+ "m_LightProbeUsage": 1,
+ "m_ReflectionProbeUsage": 1,
+ "m_RayTracingMode": 3,
+ "m_RayTraceProcedural": 0,
+ "m_RayTracingAccelStructBuildFlagsOverride": 0,
+ "m_RayTracingAccelStructBuildFlags": 1,
+ "m_SmallMeshCulling": 1,
+ "m_ForceMeshLod": -1,
+ "m_MeshLodSelectionBias": 0.0,
+ "m_RenderingLayerMask": 1,
+ "m_RendererPriority": 0,
+ "m_LightmapIndex": 65535,
+ "m_LightmapIndexDynamic": 65535,
+ "m_LightmapTilingOffset": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_LightmapTilingOffsetDynamic": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 43
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 44
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 45
+  }
+ ],
+ "m_StaticBatchInfo": {
+  "firstSubMesh": 0,
+  "subMeshCount": 0
+ },
+ "m_StaticBatchRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ProbeAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_LightProbeVolumeOverride": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_SortingLayerID": 0,
+ "m_SortingLayer": 0,
+ "m_SortingOrder": 0,
+ "m_Quality": 0,
+ "m_UpdateWhenOffscreen": false,
+ "m_SkinnedMotionVectors": true,
+ "m_Mesh": {
+  "m_FileID": 2,
+  "m_PathID": 206
+ },
+ "m_Bones": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 293
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 235
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 230
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 312
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 257
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 305
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 251
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 303
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 270
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 242
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 274
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 246
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 276
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 319
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 282
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 313
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 281
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 273
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 311
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 263
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 299
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 285
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 238
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 250
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 288
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 289
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 280
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 307
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 294
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 287
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 300
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 268
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 295
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 272
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 243
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 284
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 298
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 253
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 317
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 310
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 233
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 239
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 261
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 267
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 229
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 308
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 240
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 234
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 244
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 249
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 258
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 309
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 296
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 269
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 277
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 279
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 264
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 271
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 302
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 252
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 275
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 314
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 237
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 318
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 247
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 278
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 231
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 316
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 286
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 260
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 259
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 266
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 306
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 262
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 297
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 254
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 255
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 232
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 283
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 292
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 265
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 256
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 248
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 245
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 301
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 320
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 315
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 304
+  }
+ ],
+ "m_BlendShapeWeights": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "m_RootBone": {
+  "m_FileID": 0,
+  "m_PathID": 293
+ },
+ "m_AABB": {
+  "m_Center": {
+   "x": 0.000682370737195015,
+   "y": 4.137493669986725e-05,
+   "z": -0.0003741688560694456
+  },
+  "m_Extent": {
+   "x": 0.003701421432197094,
+   "y": 0.005086858756840229,
+   "z": 0.0045018382370471954
+  }
+ },
+ "m_DirtyAABB": false
+}

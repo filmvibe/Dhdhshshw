@@ -1,0 +1,25 @@
+{
+ "m_Name": "UniversalAdditionalCameraData",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 27,
+  "bytes[1]": 50,
+  "bytes[2]": 197,
+  "bytes[3]": 85,
+  "bytes[4]": 18,
+  "bytes[5]": 152,
+  "bytes[6]": 225,
+  "bytes[7]": 123,
+  "bytes[8]": 43,
+  "bytes[9]": 50,
+  "bytes[10]": 55,
+  "bytes[11]": 209,
+  "bytes[12]": 32,
+  "bytes[13]": 185,
+  "bytes[14]": 83,
+  "bytes[15]": 123
+ },
+ "m_ClassName": "UniversalAdditionalCameraData",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

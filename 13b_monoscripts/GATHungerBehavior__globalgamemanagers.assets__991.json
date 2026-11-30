@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATHungerBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 118,
+  "bytes[1]": 11,
+  "bytes[2]": 140,
+  "bytes[3]": 21,
+  "bytes[4]": 68,
+  "bytes[5]": 81,
+  "bytes[6]": 170,
+  "bytes[7]": 118,
+  "bytes[8]": 111,
+  "bytes[9]": 7,
+  "bytes[10]": 240,
+  "bytes[11]": 193,
+  "bytes[12]": 215,
+  "bytes[13]": 126,
+  "bytes[14]": 170,
+  "bytes[15]": 134
+ },
+ "m_ClassName": "GATHungerBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

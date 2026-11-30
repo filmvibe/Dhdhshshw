@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 460
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 387
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 621
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 620
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Frame Outline",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

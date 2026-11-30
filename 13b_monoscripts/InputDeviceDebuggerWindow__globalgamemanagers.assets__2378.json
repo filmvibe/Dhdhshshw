@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputDeviceDebuggerWindow",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 0,
+  "bytes[1]": 84,
+  "bytes[2]": 251,
+  "bytes[3]": 240,
+  "bytes[4]": 2,
+  "bytes[5]": 28,
+  "bytes[6]": 165,
+  "bytes[7]": 97,
+  "bytes[8]": 33,
+  "bytes[9]": 98,
+  "bytes[10]": 163,
+  "bytes[11]": 119,
+  "bytes[12]": 76,
+  "bytes[13]": 108,
+  "bytes[14]": 104,
+  "bytes[15]": 54
+ },
+ "m_ClassName": "InputDeviceDebuggerWindow",
+ "m_Namespace": "UnityEngine.InputSystem.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

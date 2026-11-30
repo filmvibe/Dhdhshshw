@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnCollisionStayMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 247,
+  "bytes[1]": 120,
+  "bytes[2]": 226,
+  "bytes[3]": 59,
+  "bytes[4]": 111,
+  "bytes[5]": 242,
+  "bytes[6]": 107,
+  "bytes[7]": 141,
+  "bytes[8]": 228,
+  "bytes[9]": 114,
+  "bytes[10]": 27,
+  "bytes[11]": 224,
+  "bytes[12]": 235,
+  "bytes[13]": 31,
+  "bytes[14]": 162,
+  "bytes[15]": 64
+ },
+ "m_ClassName": "UnityOnCollisionStayMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

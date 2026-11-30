@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerProgressBar",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 37,
+  "bytes[1]": 65,
+  "bytes[2]": 192,
+  "bytes[3]": 61,
+  "bytes[4]": 17,
+  "bytes[5]": 115,
+  "bytes[6]": 130,
+  "bytes[7]": 212,
+  "bytes[8]": 235,
+  "bytes[9]": 190,
+  "bytes[10]": 11,
+  "bytes[11]": 176,
+  "bytes[12]": 119,
+  "bytes[13]": 93,
+  "bytes[14]": 210,
+  "bytes[15]": 220
+ },
+ "m_ClassName": "DebugUIHandlerProgressBar",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

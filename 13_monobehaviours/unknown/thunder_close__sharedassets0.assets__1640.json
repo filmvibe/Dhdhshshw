@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "thunder_close",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 470
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 505
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 422
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 447
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 306
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 0.6000000238418579,
+ "__script__": "unknown"
+}

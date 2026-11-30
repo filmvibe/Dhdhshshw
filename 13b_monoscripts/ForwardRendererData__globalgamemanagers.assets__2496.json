@@ -1,0 +1,25 @@
+{
+ "m_Name": "ForwardRendererData",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 253,
+  "bytes[1]": 76,
+  "bytes[2]": 201,
+  "bytes[3]": 3,
+  "bytes[4]": 125,
+  "bytes[5]": 102,
+  "bytes[6]": 160,
+  "bytes[7]": 181,
+  "bytes[8]": 100,
+  "bytes[9]": 165,
+  "bytes[10]": 191,
+  "bytes[11]": 35,
+  "bytes[12]": 103,
+  "bytes[13]": 26,
+  "bytes[14]": 136,
+  "bytes[15]": 231
+ },
+ "m_ClassName": "ForwardRendererData",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

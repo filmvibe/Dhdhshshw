@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42412802048
+ },
+ "m_Name": "UI/TrackedDevicePosition",
+ "m_Asset": {
+  "m_FileID": 0,
+  "m_PathID": 1560
+ },
+ "m_ActionId": "24908448-c609-4bc3-a128-ea258674378a",
+ "__script__": "unknown"
+}

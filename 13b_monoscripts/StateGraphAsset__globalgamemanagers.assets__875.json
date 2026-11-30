@@ -1,0 +1,25 @@
+{
+ "m_Name": "StateGraphAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 28,
+  "bytes[1]": 230,
+  "bytes[2]": 61,
+  "bytes[3]": 151,
+  "bytes[4]": 209,
+  "bytes[5]": 202,
+  "bytes[6]": 37,
+  "bytes[7]": 203,
+  "bytes[8]": 162,
+  "bytes[9]": 217,
+  "bytes[10]": 29,
+  "bytes[11]": 95,
+  "bytes[12]": 50,
+  "bytes[13]": 253,
+  "bytes[14]": 95,
+  "bytes[15]": 121
+ },
+ "m_ClassName": "StateGraphAsset",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.State"
+}

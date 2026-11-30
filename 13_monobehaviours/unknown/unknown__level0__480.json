@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8791261184
+ },
+ "m_Name": "",
+ "collisionComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 251
+ },
+ "capsuleRadius": 0.25,
+ "capsuleHeight": 1.0,
+ "collisionMargin": 0.0,
+ "maxStepHeight": 0.20000000298023224,
+ "steepFriction": 0.9959999918937683,
+ "groundFriction": 0.8999999761581421,
+ "generateBoxColliders": 1,
+ "blockLayer": 0,
+ "showCubes": 0,
+ "showCells": 0,
+ "debugPlayerCollisions": 0,
+ "__script__": "unknown"
+}

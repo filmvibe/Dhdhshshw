@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerButton",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 36,
+  "bytes[1]": 175,
+  "bytes[2]": 66,
+  "bytes[3]": 74,
+  "bytes[4]": 67,
+  "bytes[5]": 119,
+  "bytes[6]": 98,
+  "bytes[7]": 176,
+  "bytes[8]": 201,
+  "bytes[9]": 138,
+  "bytes[10]": 34,
+  "bytes[11]": 56,
+  "bytes[12]": 164,
+  "bytes[13]": 27,
+  "bytes[14]": 40,
+  "bytes[15]": 37
+ },
+ "m_ClassName": "DebugUIHandlerButton",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

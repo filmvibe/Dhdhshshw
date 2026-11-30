@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 993
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1814
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1202
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1744
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "wolfgirl_camera_knocked_out_wake_up1",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

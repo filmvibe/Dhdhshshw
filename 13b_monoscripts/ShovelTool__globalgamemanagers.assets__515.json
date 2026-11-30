@@ -1,0 +1,25 @@
+{
+ "m_Name": "ShovelTool",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 15,
+  "bytes[1]": 68,
+  "bytes[2]": 44,
+  "bytes[3]": 127,
+  "bytes[4]": 181,
+  "bytes[5]": 71,
+  "bytes[6]": 77,
+  "bytes[7]": 60,
+  "bytes[8]": 117,
+  "bytes[9]": 242,
+  "bytes[10]": 71,
+  "bytes[11]": 235,
+  "bytes[12]": 72,
+  "bytes[13]": 223,
+  "bytes[14]": 236,
+  "bytes[15]": 210
+ },
+ "m_ClassName": "ShovelTool",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

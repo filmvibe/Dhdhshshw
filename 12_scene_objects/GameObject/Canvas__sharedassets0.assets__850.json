@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1351
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1347
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1716
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1725
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Canvas",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

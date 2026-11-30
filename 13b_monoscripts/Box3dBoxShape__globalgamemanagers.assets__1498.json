@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dBoxShape",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 247,
+  "bytes[1]": 0,
+  "bytes[2]": 224,
+  "bytes[3]": 103,
+  "bytes[4]": 6,
+  "bytes[5]": 9,
+  "bytes[6]": 5,
+  "bytes[7]": 216,
+  "bytes[8]": 41,
+  "bytes[9]": 216,
+  "bytes[10]": 180,
+  "bytes[11]": 25,
+  "bytes[12]": 28,
+  "bytes[13]": 74,
+  "bytes[14]": 110,
+  "bytes[15]": 151
+ },
+ "m_ClassName": "Box3dBoxShape",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

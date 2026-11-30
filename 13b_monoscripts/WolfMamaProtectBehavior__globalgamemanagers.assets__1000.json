@@ -1,0 +1,25 @@
+{
+ "m_Name": "WolfMamaProtectBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 33,
+  "bytes[1]": 87,
+  "bytes[2]": 131,
+  "bytes[3]": 195,
+  "bytes[4]": 34,
+  "bytes[5]": 14,
+  "bytes[6]": 220,
+  "bytes[7]": 198,
+  "bytes[8]": 76,
+  "bytes[9]": 102,
+  "bytes[10]": 248,
+  "bytes[11]": 164,
+  "bytes[12]": 230,
+  "bytes[13]": 155,
+  "bytes[14]": 192,
+  "bytes[15]": 29
+ },
+ "m_ClassName": "WolfMamaProtectBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

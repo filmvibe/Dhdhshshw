@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerBitField",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 203,
+  "bytes[1]": 73,
+  "bytes[2]": 206,
+  "bytes[3]": 128,
+  "bytes[4]": 212,
+  "bytes[5]": 182,
+  "bytes[6]": 156,
+  "bytes[7]": 178,
+  "bytes[8]": 237,
+  "bytes[9]": 48,
+  "bytes[10]": 216,
+  "bytes[11]": 59,
+  "bytes[12]": 252,
+  "bytes[13]": 177,
+  "bytes[14]": 70,
+  "bytes[15]": 174
+ },
+ "m_ClassName": "DebugUIHandlerBitField",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

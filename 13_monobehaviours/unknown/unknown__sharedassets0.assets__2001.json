@@ -1,0 +1,124 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 727
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41926262784
+ },
+ "m_Name": "",
+ "m_Root": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Roots": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1002
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 997
+  }
+ ],
+ "m_QueueIndex": 0,
+ "m_Damping": 0.10000000149011612,
+ "m_DampingDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Elasticity": 0.15000000596046448,
+ "m_ElasticityDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Stiffness": 0.050999999046325684,
+ "m_StiffnessDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Inert": 0.0,
+ "m_InertDistrib": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 1.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Friction": 0.0,
+ "m_FrictionDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Radius": 0.0,
+ "m_RadiusDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_EndLength": 0.0,
+ "m_EndOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_Gravity": {
+  "x": 0.0,
+  "y": -1.9999999494757503e-05,
+  "z": 0.0
+ },
+ "m_Force": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_BlendWeight": 0.8999999761581421,
+ "m_Colliders": [],
+ "m_Exclusions": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ ],
+ "m_FreezeAxis": 0,
+ "m_DistantDisable": 0,
+ "m_ReferenceObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_DistanceToObject": 20.0,
+ "__script__": "unknown"
+}

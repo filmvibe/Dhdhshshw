@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXLightBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 54,
+  "bytes[1]": 69,
+  "bytes[2]": 185,
+  "bytes[3]": 125,
+  "bytes[4]": 166,
+  "bytes[5]": 185,
+  "bytes[6]": 213,
+  "bytes[7]": 95,
+  "bytes[8]": 36,
+  "bytes[9]": 106,
+  "bytes[10]": 87,
+  "bytes[11]": 176,
+  "bytes[12]": 165,
+  "bytes[13]": 226,
+  "bytes[14]": 232,
+  "bytes[15]": 183
+ },
+ "m_ClassName": "VFXLightBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

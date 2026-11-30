@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATCommandManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 72,
+  "bytes[1]": 114,
+  "bytes[2]": 34,
+  "bytes[3]": 147,
+  "bytes[4]": 59,
+  "bytes[5]": 129,
+  "bytes[6]": 255,
+  "bytes[7]": 220,
+  "bytes[8]": 40,
+  "bytes[9]": 128,
+  "bytes[10]": 224,
+  "bytes[11]": 136,
+  "bytes[12]": 86,
+  "bytes[13]": 210,
+  "bytes[14]": 69,
+  "bytes[15]": 33
+ },
+ "m_ClassName": "GATCommandManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "ExportEmptyFbx",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 43,
+  "bytes[1]": 220,
+  "bytes[2]": 33,
+  "bytes[3]": 88,
+  "bytes[4]": 229,
+  "bytes[5]": 204,
+  "bytes[6]": 27,
+  "bytes[7]": 156,
+  "bytes[8]": 177,
+  "bytes[9]": 62,
+  "bytes[10]": 252,
+  "bytes[11]": 59,
+  "bytes[12]": 41,
+  "bytes[13]": 112,
+  "bytes[14]": 185,
+  "bytes[15]": 5
+ },
+ "m_ClassName": "ExportEmptyFbx",
+ "m_Namespace": "Autodesk.Fbx.BuildTests",
+ "m_AssemblyName": "Autodesk.Fbx.BuildTestAssets"
+}

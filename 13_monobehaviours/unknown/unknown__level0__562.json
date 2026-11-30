@@ -1,0 +1,68 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 42
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 35248930816
+ },
+ "m_Name": "",
+ "propMeshes": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1684
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1683
+  }
+ ],
+ "cameraChunkListener": {
+  "m_FileID": 0,
+  "m_PathID": 665
+ },
+ "mapComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 271
+ },
+ "collisionComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 272
+ },
+ "renderComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 252
+ },
+ "mainLight": {
+  "m_FileID": 0,
+  "m_PathID": 223
+ },
+ "maxShadowCasterDistance": 50.0,
+ "shadowOBBDilate": 10.0,
+ "frustumHeightOffset": 10.0,
+ "collisionDefinitions": [
+  {
+   "radius": 0.0,
+   "height": 0.0,
+   "baseOffset": 0.0
+  },
+  {
+   "radius": 0.30000001192092896,
+   "height": 3.0,
+   "baseOffset": 0.0
+  },
+  {
+   "radius": 0.5,
+   "height": 8.0,
+   "baseOffset": 0.0
+  },
+  {
+   "radius": 0.5,
+   "height": 12.0,
+   "baseOffset": 0.0
+  }
+ ],
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "DepthOfField",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 149,
+  "bytes[1]": 200,
+  "bytes[2]": 168,
+  "bytes[3]": 198,
+  "bytes[4]": 142,
+  "bytes[5]": 102,
+  "bytes[6]": 77,
+  "bytes[7]": 72,
+  "bytes[8]": 104,
+  "bytes[9]": 117,
+  "bytes[10]": 95,
+  "bytes[11]": 6,
+  "bytes[12]": 231,
+  "bytes[13]": 197,
+  "bytes[14]": 89,
+  "bytes[15]": 151
+ },
+ "m_ClassName": "DepthOfField",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

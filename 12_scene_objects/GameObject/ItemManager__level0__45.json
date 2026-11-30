@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 214
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 566
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "ItemManager",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

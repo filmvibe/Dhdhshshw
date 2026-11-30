@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "squeak",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 369
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 362
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 335
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 488
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 346
+  }
+ ],
+ "phonemes": "a",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 0.30000001192092896,
+ "__script__": "unknown"
+}

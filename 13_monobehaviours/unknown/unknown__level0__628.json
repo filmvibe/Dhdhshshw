@@ -1,0 +1,34 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 27212644352
+ },
+ "m_Name": "",
+ "gat": {
+  "m_FileID": 0,
+  "m_PathID": 481
+ },
+ "footprintComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 255
+ },
+ "textureResolution": 100,
+ "worldSize": 50,
+ "footstepUpdateFrequency": 60,
+ "clearFootstepFrequency": 10,
+ "footstepClearAlpha": 0.00800000037997961,
+ "trackCamera": {
+  "m_FileID": 0,
+  "m_PathID": 208
+ },
+ "debugQuad": {
+  "m_FileID": 0,
+  "m_PathID": 322
+ },
+ "__script__": "unknown"
+}

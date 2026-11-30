@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnCollisionEnter2DMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 25,
+  "bytes[1]": 28,
+  "bytes[2]": 213,
+  "bytes[3]": 0,
+  "bytes[4]": 198,
+  "bytes[5]": 39,
+  "bytes[6]": 205,
+  "bytes[7]": 102,
+  "bytes[8]": 130,
+  "bytes[9]": 239,
+  "bytes[10]": 111,
+  "bytes[11]": 112,
+  "bytes[12]": 184,
+  "bytes[13]": 228,
+  "bytes[14]": 127,
+  "bytes[15]": 44
+ },
+ "m_ClassName": "UnityOnCollisionEnter2DMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerToggle",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 184,
+  "bytes[1]": 142,
+  "bytes[2]": 120,
+  "bytes[3]": 182,
+  "bytes[4]": 134,
+  "bytes[5]": 11,
+  "bytes[6]": 96,
+  "bytes[7]": 97,
+  "bytes[8]": 178,
+  "bytes[9]": 198,
+  "bytes[10]": 129,
+  "bytes[11]": 234,
+  "bytes[12]": 155,
+  "bytes[13]": 128,
+  "bytes[14]": 182,
+  "bytes[15]": 191
+ },
+ "m_ClassName": "DebugUIHandlerToggle",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

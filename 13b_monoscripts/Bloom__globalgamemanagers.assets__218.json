@@ -1,0 +1,25 @@
+{
+ "m_Name": "Bloom",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 159,
+  "bytes[1]": 39,
+  "bytes[2]": 185,
+  "bytes[3]": 76,
+  "bytes[4]": 60,
+  "bytes[5]": 23,
+  "bytes[6]": 176,
+  "bytes[7]": 218,
+  "bytes[8]": 13,
+  "bytes[9]": 57,
+  "bytes[10]": 99,
+  "bytes[11]": 43,
+  "bytes[12]": 97,
+  "bytes[13]": 164,
+  "bytes[14]": 183,
+  "bytes[15]": 17
+ },
+ "m_ClassName": "Bloom",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

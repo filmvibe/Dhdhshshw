@@ -1,0 +1,25 @@
+{
+ "m_Name": "SignalTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 71,
+  "bytes[1]": 40,
+  "bytes[2]": 227,
+  "bytes[3]": 210,
+  "bytes[4]": 28,
+  "bytes[5]": 194,
+  "bytes[6]": 161,
+  "bytes[7]": 46,
+  "bytes[8]": 57,
+  "bytes[9]": 30,
+  "bytes[10]": 113,
+  "bytes[11]": 236,
+  "bytes[12]": 155,
+  "bytes[13]": 126,
+  "bytes[14]": 237,
+  "bytes[15]": 11
+ },
+ "m_ClassName": "SignalTrack",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 18371051520
+ },
+ "m_Name": "",
+ "globalWindPeriod1": 0.09099999815225601,
+ "globalWindPeriod2": 0.21299999952316284,
+ "globalWindSpeed1": 6.730000019073486,
+ "globalWindSpeed2": 16.100000381469727,
+ "globalWindStrength1": 0.10000000149011612,
+ "globalWindStrength2": 0.05000000074505806,
+ "__script__": "unknown"
+}

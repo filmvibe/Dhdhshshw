@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dCapsuleShape",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 142,
+  "bytes[1]": 33,
+  "bytes[2]": 30,
+  "bytes[3]": 250,
+  "bytes[4]": 9,
+  "bytes[5]": 197,
+  "bytes[6]": 188,
+  "bytes[7]": 222,
+  "bytes[8]": 53,
+  "bytes[9]": 146,
+  "bytes[10]": 50,
+  "bytes[11]": 252,
+  "bytes[12]": 2,
+  "bytes[13]": 206,
+  "bytes[14]": 19,
+  "bytes[15]": 241
+ },
+ "m_ClassName": "Box3dCapsuleShape",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

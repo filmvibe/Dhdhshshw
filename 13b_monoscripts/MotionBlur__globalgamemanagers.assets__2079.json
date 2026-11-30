@@ -1,0 +1,25 @@
+{
+ "m_Name": "MotionBlur",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 145,
+  "bytes[1]": 157,
+  "bytes[2]": 199,
+  "bytes[3]": 236,
+  "bytes[4]": 8,
+  "bytes[5]": 247,
+  "bytes[6]": 115,
+  "bytes[7]": 252,
+  "bytes[8]": 174,
+  "bytes[9]": 45,
+  "bytes[10]": 33,
+  "bytes[11]": 161,
+  "bytes[12]": 224,
+  "bytes[13]": 24,
+  "bytes[14]": 189,
+  "bytes[15]": 153
+ },
+ "m_ClassName": "MotionBlur",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

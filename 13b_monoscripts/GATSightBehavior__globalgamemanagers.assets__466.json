@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATSightBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 223,
+  "bytes[1]": 64,
+  "bytes[2]": 23,
+  "bytes[3]": 32,
+  "bytes[4]": 68,
+  "bytes[5]": 119,
+  "bytes[6]": 121,
+  "bytes[7]": 19,
+  "bytes[8]": 228,
+  "bytes[9]": 187,
+  "bytes[10]": 166,
+  "bytes[11]": 29,
+  "bytes[12]": 60,
+  "bytes[13]": 206,
+  "bytes[14]": 170,
+  "bytes[15]": 80
+ },
+ "m_ClassName": "GATSightBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "OutlineManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 229,
+  "bytes[1]": 64,
+  "bytes[2]": 78,
+  "bytes[3]": 186,
+  "bytes[4]": 45,
+  "bytes[5]": 15,
+  "bytes[6]": 219,
+  "bytes[7]": 63,
+  "bytes[8]": 121,
+  "bytes[9]": 131,
+  "bytes[10]": 173,
+  "bytes[11]": 72,
+  "bytes[12]": 108,
+  "bytes[13]": 212,
+  "bytes[14]": 82,
+  "bytes[15]": 254
+ },
+ "m_ClassName": "OutlineManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

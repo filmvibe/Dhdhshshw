@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 715
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 42429579264
+ },
+ "m_Name": "",
+ "label": {
+  "m_FileID": 0,
+  "m_PathID": 1703
+ },
+ "currentBinding": {
+  "m_FileID": 0,
+  "m_PathID": 1861
+ },
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 1757
+ },
+ "__script__": "unknown"
+}

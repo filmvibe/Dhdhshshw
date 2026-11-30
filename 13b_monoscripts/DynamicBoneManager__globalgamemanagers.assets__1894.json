@@ -1,0 +1,25 @@
+{
+ "m_Name": "DynamicBoneManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 22,
+  "bytes[1]": 50,
+  "bytes[2]": 125,
+  "bytes[3]": 65,
+  "bytes[4]": 67,
+  "bytes[5]": 155,
+  "bytes[6]": 249,
+  "bytes[7]": 119,
+  "bytes[8]": 106,
+  "bytes[9]": 185,
+  "bytes[10]": 102,
+  "bytes[11]": 172,
+  "bytes[12]": 28,
+  "bytes[13]": 42,
+  "bytes[14]": 207,
+  "bytes[15]": 250
+ },
+ "m_ClassName": "DynamicBoneManager",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

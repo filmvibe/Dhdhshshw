@@ -1,0 +1,25 @@
+{
+ "m_Name": "HeightfieldMeshes",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 185,
+  "bytes[1]": 129,
+  "bytes[2]": 134,
+  "bytes[3]": 47,
+  "bytes[4]": 242,
+  "bytes[5]": 182,
+  "bytes[6]": 58,
+  "bytes[7]": 56,
+  "bytes[8]": 239,
+  "bytes[9]": 187,
+  "bytes[10]": 23,
+  "bytes[11]": 155,
+  "bytes[12]": 216,
+  "bytes[13]": 6,
+  "bytes[14]": 72,
+  "bytes[15]": 131
+ },
+ "m_ClassName": "HeightfieldMeshes",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

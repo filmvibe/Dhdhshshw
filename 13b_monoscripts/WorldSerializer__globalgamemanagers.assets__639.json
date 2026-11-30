@@ -1,0 +1,25 @@
+{
+ "m_Name": "WorldSerializer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 26,
+  "bytes[1]": 220,
+  "bytes[2]": 49,
+  "bytes[3]": 214,
+  "bytes[4]": 43,
+  "bytes[5]": 45,
+  "bytes[6]": 233,
+  "bytes[7]": 210,
+  "bytes[8]": 141,
+  "bytes[9]": 152,
+  "bytes[10]": 0,
+  "bytes[11]": 132,
+  "bytes[12]": 116,
+  "bytes[13]": 130,
+  "bytes[14]": 247,
+  "bytes[15]": 185
+ },
+ "m_ClassName": "WorldSerializer",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

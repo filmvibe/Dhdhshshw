@@ -1,0 +1,129 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 828
+ },
+ "m_Enabled": true,
+ "m_CastShadows": 1,
+ "m_ReceiveShadows": 1,
+ "m_DynamicOccludee": 1,
+ "m_StaticShadowCaster": 0,
+ "m_MotionVectors": 1,
+ "m_LightProbeUsage": 1,
+ "m_ReflectionProbeUsage": 1,
+ "m_RayTracingMode": 3,
+ "m_RayTraceProcedural": 0,
+ "m_RayTracingAccelStructBuildFlagsOverride": 0,
+ "m_RayTracingAccelStructBuildFlags": 1,
+ "m_SmallMeshCulling": 1,
+ "m_ForceMeshLod": -1,
+ "m_MeshLodSelectionBias": 0.0,
+ "m_RenderingLayerMask": 1,
+ "m_RendererPriority": 0,
+ "m_LightmapIndex": 65535,
+ "m_LightmapIndexDynamic": 65535,
+ "m_LightmapTilingOffset": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_LightmapTilingOffsetDynamic": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_Materials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 35
+  }
+ ],
+ "m_StaticBatchInfo": {
+  "firstSubMesh": 0,
+  "subMeshCount": 0
+ },
+ "m_StaticBatchRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ProbeAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_LightProbeVolumeOverride": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_SortingLayerID": 0,
+ "m_SortingLayer": 0,
+ "m_SortingOrder": 0,
+ "m_Quality": 0,
+ "m_UpdateWhenOffscreen": false,
+ "m_SkinnedMotionVectors": true,
+ "m_Mesh": {
+  "m_FileID": 0,
+  "m_PathID": 159
+ },
+ "m_Bones": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 1005
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1152
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1051
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1172
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1010
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1054
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1135
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1091
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1015
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1139
+  }
+ ],
+ "m_BlendShapeWeights": [],
+ "m_RootBone": {
+  "m_FileID": 0,
+  "m_PathID": 1005
+ },
+ "m_AABB": {
+  "m_Center": {
+   "x": -3.4924596548080444e-10,
+   "y": 0.000793882180005312,
+   "z": -5.130685167387128e-05
+  },
+  "m_Extent": {
+   "x": 0.0007940310752019286,
+   "y": 0.0015885995235294104,
+   "z": 0.0011518963146954775
+  }
+ },
+ "m_DirtyAABB": false
+}

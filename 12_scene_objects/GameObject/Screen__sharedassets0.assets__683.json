@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1546
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1843
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1845
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Screen",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

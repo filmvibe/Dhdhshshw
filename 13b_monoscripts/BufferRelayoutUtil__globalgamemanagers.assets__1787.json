@@ -1,0 +1,25 @@
+{
+ "m_Name": "BufferRelayoutUtil",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 50,
+  "bytes[1]": 178,
+  "bytes[2]": 34,
+  "bytes[3]": 80,
+  "bytes[4]": 234,
+  "bytes[5]": 183,
+  "bytes[6]": 84,
+  "bytes[7]": 210,
+  "bytes[8]": 53,
+  "bytes[9]": 49,
+  "bytes[10]": 90,
+  "bytes[11]": 195,
+  "bytes[12]": 242,
+  "bytes[13]": 184,
+  "bytes[14]": 111,
+  "bytes[15]": 235
+ },
+ "m_ClassName": "BufferRelayoutUtil",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

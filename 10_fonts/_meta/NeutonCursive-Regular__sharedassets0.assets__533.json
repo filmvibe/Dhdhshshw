@@ -1,0 +1,31 @@
+{
+ "m_Name": "NeutonCursive-Regular",
+ "m_LineSpacing": 20.2421875,
+ "m_DefaultMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 59
+ },
+ "m_FontSize": 16.0,
+ "m_Texture": {
+  "m_FileID": 0,
+  "m_PathID": 72
+ },
+ "m_AsciiStartOffset": 0,
+ "m_Tracking": 1.0,
+ "m_CharacterSpacing": 0,
+ "m_CharacterPadding": 1,
+ "m_ConvertCase": -2,
+ "m_CharacterRects": [],
+ "m_KerningValues": [],
+ "m_PixelScale": 0.10000000149011612,
+ "m_Ascent": 16.453125,
+ "m_Descent": -3.7890625,
+ "m_DefaultStyle": 0,
+ "m_FontNames": [
+  "Neuton Cursive"
+ ],
+ "m_FallbackFonts": [],
+ "m_FontRenderingMode": 0,
+ "m_UseLegacyBoundsCalculation": false,
+ "m_ShouldRoundAdvanceValue": true
+}

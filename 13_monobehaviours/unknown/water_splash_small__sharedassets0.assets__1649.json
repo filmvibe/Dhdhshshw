@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "water_splash_small",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 337
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 500
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 347
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 498
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 399
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.15000000596046448,
+ "volume": 0.25,
+ "__script__": "unknown"
+}

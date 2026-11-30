@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 104
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20719861760
+ },
+ "m_Name": "",
+ "entriesContainer": {
+  "m_FileID": 0,
+  "m_PathID": 470
+ },
+ "entryPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 570
+ },
+ "sleepingThumbnail": {
+  "m_FileID": 2,
+  "m_PathID": 558
+ },
+ "hungerVictoryAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1643
+ },
+ "sleepingVictorAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1644
+ },
+ "hungerBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 679
+ },
+ "totalCountText": {
+  "m_FileID": 0,
+  "m_PathID": 495
+ },
+ "__script__": "unknown"
+}

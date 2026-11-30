@@ -1,0 +1,25 @@
+{
+ "m_Name": "LiftGammaGain",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 215,
+  "bytes[1]": 113,
+  "bytes[2]": 202,
+  "bytes[3]": 190,
+  "bytes[4]": 170,
+  "bytes[5]": 54,
+  "bytes[6]": 55,
+  "bytes[7]": 113,
+  "bytes[8]": 197,
+  "bytes[9]": 79,
+  "bytes[10]": 108,
+  "bytes[11]": 65,
+  "bytes[12]": 130,
+  "bytes[13]": 79,
+  "bytes[14]": 122,
+  "bytes[15]": 187
+ },
+ "m_ClassName": "LiftGammaGain",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

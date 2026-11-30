@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnBeginDragMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 109,
+  "bytes[1]": 148,
+  "bytes[2]": 19,
+  "bytes[3]": 139,
+  "bytes[4]": 96,
+  "bytes[5]": 169,
+  "bytes[6]": 41,
+  "bytes[7]": 151,
+  "bytes[8]": 152,
+  "bytes[9]": 221,
+  "bytes[10]": 169,
+  "bytes[11]": 108,
+  "bytes[12]": 30,
+  "bytes[13]": 230,
+  "bytes[14]": 114,
+  "bytes[15]": 95
+ },
+ "m_ClassName": "UnityOnBeginDragMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

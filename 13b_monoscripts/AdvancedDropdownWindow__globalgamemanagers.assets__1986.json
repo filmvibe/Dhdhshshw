@@ -1,0 +1,25 @@
+{
+ "m_Name": "AdvancedDropdownWindow",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 25,
+  "bytes[1]": 28,
+  "bytes[2]": 52,
+  "bytes[3]": 2,
+  "bytes[4]": 205,
+  "bytes[5]": 67,
+  "bytes[6]": 238,
+  "bytes[7]": 8,
+  "bytes[8]": 240,
+  "bytes[9]": 169,
+  "bytes[10]": 103,
+  "bytes[11]": 149,
+  "bytes[12]": 68,
+  "bytes[13]": 12,
+  "bytes[14]": 41,
+  "bytes[15]": 78
+ },
+ "m_ClassName": "AdvancedDropdownWindow",
+ "m_Namespace": "UnityEngine.InputSystem.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

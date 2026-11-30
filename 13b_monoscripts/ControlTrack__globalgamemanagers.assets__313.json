@@ -1,0 +1,25 @@
+{
+ "m_Name": "ControlTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 208,
+  "bytes[1]": 57,
+  "bytes[2]": 43,
+  "bytes[3]": 127,
+  "bytes[4]": 63,
+  "bytes[5]": 82,
+  "bytes[6]": 213,
+  "bytes[7]": 175,
+  "bytes[8]": 83,
+  "bytes[9]": 122,
+  "bytes[10]": 222,
+  "bytes[11]": 24,
+  "bytes[12]": 107,
+  "bytes[13]": 79,
+  "bytes[14]": 81,
+  "bytes[15]": 241
+ },
+ "m_ClassName": "ControlTrack",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

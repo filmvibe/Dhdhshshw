@@ -1,0 +1,223 @@
+{
+ "m_Name": "",
+ "m_ParsedForm": {
+  "m_PropInfo": {
+   "m_Props": [
+    {
+     "m_Name": "_LitStencilRef",
+     "m_Description": "LitStencilRef",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_LitStencilReadMask",
+     "m_Description": "LitStencilReadMask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_LitStencilWriteMask",
+     "m_Description": "LitStencilWriteMask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_SimpleLitStencilRef",
+     "m_Description": "SimpleLitStencilRef",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_SimpleLitStencilReadMask",
+     "m_Description": "SimpleLitStencilReadMask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    },
+    {
+     "m_Name": "_SimpleLitStencilWriteMask",
+     "m_Description": "SimpleLitStencilWriteMask",
+     "m_Attributes": [],
+     "m_Type": 2,
+     "m_Flags": 0,
+     "m_DefValue[0]": 0.0,
+     "m_DefValue[1]": 0.0,
+     "m_DefValue[2]": 0.0,
+     "m_DefValue[3]": 0.0,
+     "m_DefTexture": {
+      "m_DefaultName": "",
+      "m_TexDim": 1
+     }
+    }
+   ]
+  },
+  "m_SubShaders": [
+   {
+    "m_Passes": [],
+    "m_Tags": {
+     "tags": [
+      [
+       "RenderPipeline",
+       "UniversalPipeline"
+      ],
+      [
+       "RenderType",
+       "Opaque"
+      ]
+     ]
+    },
+    "m_LOD": 0
+   }
+  ],
+  "m_KeywordNames": [
+   "STEREO_INSTANCING_ON",
+   "UNITY_SINGLE_PASS_STEREO",
+   "STEREO_MULTIVIEW_ON",
+   "STEREO_CUBEMAP_RENDER_ON",
+   "_LIGHT_LAYERS",
+   "_FOVEATED_RENDERING_NON_UNIFORM_RASTER",
+   "_MAIN_LIGHT_SHADOWS",
+   "_MAIN_LIGHT_SHADOWS_CASCADE",
+   "_MAIN_LIGHT_SHADOWS_SCREEN",
+   "_ADDITIONAL_LIGHT_SHADOWS",
+   "_SHADOWS_SOFT",
+   "_SHADOWS_SOFT_LOW",
+   "_SHADOWS_SOFT_MEDIUM",
+   "_SHADOWS_SOFT_HIGH",
+   "LIGHTMAP_SHADOW_MIXING",
+   "SHADOWS_SHADOWMASK",
+   "_GBUFFER_NORMALS_OCT",
+   "_DEFERRED_MIXED_LIGHTING",
+   "_SCREEN_SPACE_OCCLUSION",
+   "_RENDER_PASS_ENABLED",
+   "_LIGHT_COOKIES",
+   "FOG_LINEAR",
+   "FOG_EXP",
+   "FOG_EXP2",
+   "DOTS_INSTANCING_ON"
+  ],
+  "m_KeywordFlags": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "m_Name": "Hidden/Universal Render Pipeline/ClusterDeferred",
+  "m_CustomEditorName": "",
+  "m_FallbackName": "Hidden/Universal Render Pipeline/FallbackError",
+  "m_Dependencies": [],
+  "m_CustomEditorForRenderPipelines": [],
+  "m_DisableNoSubshadersMessage": false
+ },
+ "platforms": [
+  4
+ ],
+ "offsets": [
+  [
+   0
+  ]
+ ],
+ "compressedLengths": [
+  [
+   5
+  ]
+ ],
+ "decompressedLengths": [
+  [
+   4
+  ]
+ ],
+ "compressedBlob": [
+  64,
+  0,
+  0,
+  0,
+  0
+ ],
+ "stageCounts": [
+  1
+ ],
+ "m_Dependencies": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 90
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 62
+  }
+ ],
+ "m_NonModifiableTextures": [],
+ "m_ShaderIsBaked": true,
+ "m_AssetGUID": {
+  "data[0]": 653050402,
+  "data[1]": 977576803,
+  "data[2]": 263601160,
+  "data[3]": 2153943987
+ }
+}

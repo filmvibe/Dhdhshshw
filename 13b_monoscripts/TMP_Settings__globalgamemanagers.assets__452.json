@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_Settings",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 191,
+  "bytes[1]": 169,
+  "bytes[2]": 214,
+  "bytes[3]": 223,
+  "bytes[4]": 188,
+  "bytes[5]": 60,
+  "bytes[6]": 116,
+  "bytes[7]": 168,
+  "bytes[8]": 67,
+  "bytes[9]": 163,
+  "bytes[10]": 177,
+  "bytes[11]": 151,
+  "bytes[12]": 189,
+  "bytes[13]": 204,
+  "bytes[14]": 102,
+  "bytes[15]": 57
+ },
+ "m_ClassName": "TMP_Settings",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

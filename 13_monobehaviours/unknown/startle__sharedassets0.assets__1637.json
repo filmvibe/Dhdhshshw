@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "startle",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 379
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 463
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 310
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 456
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 331
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 0.800000011920929,
+ "__script__": "unknown"
+}

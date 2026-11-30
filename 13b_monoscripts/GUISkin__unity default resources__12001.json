@@ -1,0 +1,25 @@
+{
+ "m_Name": "GUISkin",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 33,
+  "bytes[1]": 223,
+  "bytes[2]": 52,
+  "bytes[3]": 22,
+  "bytes[4]": 194,
+  "bytes[5]": 74,
+  "bytes[6]": 193,
+  "bytes[7]": 185,
+  "bytes[8]": 132,
+  "bytes[9]": 147,
+  "bytes[10]": 139,
+  "bytes[11]": 53,
+  "bytes[12]": 91,
+  "bytes[13]": 189,
+  "bytes[14]": 79,
+  "bytes[15]": 237
+ },
+ "m_ClassName": "GUISkin",
+ "m_Namespace": "UnityEngine",
+ "m_AssemblyName": "UnityEngine"
+}

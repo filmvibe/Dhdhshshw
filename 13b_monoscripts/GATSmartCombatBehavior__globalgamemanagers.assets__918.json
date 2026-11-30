@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATSmartCombatBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 76,
+  "bytes[1]": 76,
+  "bytes[2]": 97,
+  "bytes[3]": 230,
+  "bytes[4]": 201,
+  "bytes[5]": 231,
+  "bytes[6]": 199,
+  "bytes[7]": 249,
+  "bytes[8]": 112,
+  "bytes[9]": 27,
+  "bytes[10]": 63,
+  "bytes[11]": 252,
+  "bytes[12]": 227,
+  "bytes[13]": 96,
+  "bytes[14]": 158,
+  "bytes[15]": 218
+ },
+ "m_ClassName": "GATSmartCombatBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

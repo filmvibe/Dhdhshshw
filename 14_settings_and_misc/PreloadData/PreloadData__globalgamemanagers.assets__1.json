@@ -1,0 +1,87 @@
+{
+ "m_Name": "",
+ "m_Assets": [
+  {
+   "m_FileID": 1,
+   "m_PathID": 10210
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 11993
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 11995
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 11998
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 12001
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 13312
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 13313
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19000
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19001
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19002
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19003
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19004
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19100
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19101
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19102
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19103
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19104
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19105
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19106
+  },
+  {
+   "m_FileID": 1,
+   "m_PathID": 19202
+  }
+ ],
+ "m_Dependencies": [],
+ "m_ExplicitDataLayout": false
+}

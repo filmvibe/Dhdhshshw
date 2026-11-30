@@ -1,0 +1,25 @@
+{
+ "m_Name": "DepthOcclusionRenderFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 53,
+  "bytes[1]": 156,
+  "bytes[2]": 14,
+  "bytes[3]": 102,
+  "bytes[4]": 118,
+  "bytes[5]": 189,
+  "bytes[6]": 202,
+  "bytes[7]": 177,
+  "bytes[8]": 65,
+  "bytes[9]": 128,
+  "bytes[10]": 192,
+  "bytes[11]": 171,
+  "bytes[12]": 194,
+  "bytes[13]": 152,
+  "bytes[14]": 54,
+  "bytes[15]": 6
+ },
+ "m_ClassName": "DepthOcclusionRenderFeature",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

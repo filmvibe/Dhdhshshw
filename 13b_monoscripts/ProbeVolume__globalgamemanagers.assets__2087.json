@@ -1,0 +1,25 @@
+{
+ "m_Name": "ProbeVolume",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 224,
+  "bytes[1]": 207,
+  "bytes[2]": 6,
+  "bytes[3]": 13,
+  "bytes[4]": 58,
+  "bytes[5]": 13,
+  "bytes[6]": 26,
+  "bytes[7]": 250,
+  "bytes[8]": 224,
+  "bytes[9]": 198,
+  "bytes[10]": 97,
+  "bytes[11]": 172,
+  "bytes[12]": 66,
+  "bytes[13]": 96,
+  "bytes[14]": 106,
+  "bytes[15]": 184
+ },
+ "m_ClassName": "ProbeVolume",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

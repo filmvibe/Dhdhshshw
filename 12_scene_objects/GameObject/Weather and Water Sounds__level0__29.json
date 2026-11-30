@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 210
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 536
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "Weather and Water Sounds",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

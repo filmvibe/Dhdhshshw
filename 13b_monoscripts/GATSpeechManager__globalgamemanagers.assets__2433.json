@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATSpeechManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 96,
+  "bytes[1]": 128,
+  "bytes[2]": 164,
+  "bytes[3]": 101,
+  "bytes[4]": 206,
+  "bytes[5]": 221,
+  "bytes[6]": 168,
+  "bytes[7]": 173,
+  "bytes[8]": 56,
+  "bytes[9]": 31,
+  "bytes[10]": 124,
+  "bytes[11]": 154,
+  "bytes[12]": 80,
+  "bytes[13]": 120,
+  "bytes[14]": 29,
+  "bytes[15]": 105
+ },
+ "m_ClassName": "GATSpeechManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

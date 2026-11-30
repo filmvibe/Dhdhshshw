@@ -1,0 +1,25 @@
+{
+ "m_Name": "PlayerInputManagerEditor",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 108,
+  "bytes[1]": 246,
+  "bytes[2]": 62,
+  "bytes[3]": 157,
+  "bytes[4]": 200,
+  "bytes[5]": 136,
+  "bytes[6]": 249,
+  "bytes[7]": 42,
+  "bytes[8]": 54,
+  "bytes[9]": 114,
+  "bytes[10]": 210,
+  "bytes[11]": 228,
+  "bytes[12]": 219,
+  "bytes[13]": 99,
+  "bytes[14]": 28,
+  "bytes[15]": 142
+ },
+ "m_ClassName": "PlayerInputManagerEditor",
+ "m_Namespace": "UnityEngine.InputSystem.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

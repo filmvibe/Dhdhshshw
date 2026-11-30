@@ -1,0 +1,25 @@
+{
+ "m_Name": "SpawnOverDistance",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 166,
+  "bytes[1]": 212,
+  "bytes[2]": 118,
+  "bytes[3]": 12,
+  "bytes[4]": 26,
+  "bytes[5]": 170,
+  "bytes[6]": 243,
+  "bytes[7]": 252,
+  "bytes[8]": 110,
+  "bytes[9]": 97,
+  "bytes[10]": 141,
+  "bytes[11]": 18,
+  "bytes[12]": 2,
+  "bytes[13]": 52,
+  "bytes[14]": 171,
+  "bytes[15]": 208
+ },
+ "m_ClassName": "SpawnOverDistance",
+ "m_Namespace": "UnityEngine.VFX",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

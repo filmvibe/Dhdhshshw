@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXHierarchyAttributeMapBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 166,
+  "bytes[1]": 36,
+  "bytes[2]": 232,
+  "bytes[3]": 146,
+  "bytes[4]": 103,
+  "bytes[5]": 98,
+  "bytes[6]": 229,
+  "bytes[7]": 136,
+  "bytes[8]": 197,
+  "bytes[9]": 228,
+  "bytes[10]": 189,
+  "bytes[11]": 199,
+  "bytes[12]": 237,
+  "bytes[13]": 119,
+  "bytes[14]": 8,
+  "bytes[15]": 15
+ },
+ "m_ClassName": "VFXHierarchyAttributeMapBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

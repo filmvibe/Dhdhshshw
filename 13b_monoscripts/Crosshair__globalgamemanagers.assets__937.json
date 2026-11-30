@@ -1,0 +1,25 @@
+{
+ "m_Name": "Crosshair",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 60,
+  "bytes[1]": 50,
+  "bytes[2]": 190,
+  "bytes[3]": 28,
+  "bytes[4]": 38,
+  "bytes[5]": 184,
+  "bytes[6]": 29,
+  "bytes[7]": 65,
+  "bytes[8]": 60,
+  "bytes[9]": 151,
+  "bytes[10]": 198,
+  "bytes[11]": 203,
+  "bytes[12]": 46,
+  "bytes[13]": 56,
+  "bytes[14]": 127,
+  "bytes[15]": 164
+ },
+ "m_ClassName": "Crosshair",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerEnumHistory",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 15,
+  "bytes[1]": 107,
+  "bytes[2]": 97,
+  "bytes[3]": 7,
+  "bytes[4]": 22,
+  "bytes[5]": 142,
+  "bytes[6]": 52,
+  "bytes[7]": 126,
+  "bytes[8]": 133,
+  "bytes[9]": 76,
+  "bytes[10]": 1,
+  "bytes[11]": 7,
+  "bytes[12]": 170,
+  "bytes[13]": 140,
+  "bytes[14]": 185,
+  "bytes[15]": 251
+ },
+ "m_ClassName": "DebugUIHandlerEnumHistory",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

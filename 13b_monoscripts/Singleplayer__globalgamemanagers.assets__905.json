@@ -1,0 +1,25 @@
+{
+ "m_Name": "Singleplayer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 247,
+  "bytes[1]": 121,
+  "bytes[2]": 175,
+  "bytes[3]": 175,
+  "bytes[4]": 100,
+  "bytes[5]": 112,
+  "bytes[6]": 70,
+  "bytes[7]": 220,
+  "bytes[8]": 219,
+  "bytes[9]": 23,
+  "bytes[10]": 186,
+  "bytes[11]": 48,
+  "bytes[12]": 211,
+  "bytes[13]": 33,
+  "bytes[14]": 95,
+  "bytes[15]": 92
+ },
+ "m_ClassName": "Singleplayer",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

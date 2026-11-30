@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATAnimationManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 129,
+  "bytes[1]": 3,
+  "bytes[2]": 84,
+  "bytes[3]": 114,
+  "bytes[4]": 118,
+  "bytes[5]": 86,
+  "bytes[6]": 59,
+  "bytes[7]": 62,
+  "bytes[8]": 57,
+  "bytes[9]": 222,
+  "bytes[10]": 176,
+  "bytes[11]": 90,
+  "bytes[12]": 40,
+  "bytes[13]": 112,
+  "bytes[14]": 24,
+  "bytes[15]": 56
+ },
+ "m_ClassName": "GATAnimationManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

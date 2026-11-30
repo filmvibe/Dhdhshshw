@@ -1,0 +1,25 @@
+{
+ "m_Name": "RigidTransform",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 106,
+  "bytes[1]": 232,
+  "bytes[2]": 200,
+  "bytes[3]": 76,
+  "bytes[4]": 89,
+  "bytes[5]": 241,
+  "bytes[6]": 109,
+  "bytes[7]": 122,
+  "bytes[8]": 120,
+  "bytes[9]": 90,
+  "bytes[10]": 117,
+  "bytes[11]": 90,
+  "bytes[12]": 13,
+  "bytes[13]": 3,
+  "bytes[14]": 155,
+  "bytes[15]": 11
+ },
+ "m_ClassName": "RigidTransform",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

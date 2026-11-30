@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 911
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1514
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1466
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1437
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1455
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DebugUIGroup",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

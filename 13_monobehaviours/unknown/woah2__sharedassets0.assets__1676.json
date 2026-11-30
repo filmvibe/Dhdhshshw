@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36725325824
+ },
+ "m_Name": "woah2",
+ "line": {
+  "m_FileID": 0,
+  "m_PathID": 517
+ },
+ "volume": 0.6000000238418579,
+ "pitchRandom": 0.0,
+ "phonemes": "aaaa  oaaaaAAA",
+ "__script__": "unknown"
+}

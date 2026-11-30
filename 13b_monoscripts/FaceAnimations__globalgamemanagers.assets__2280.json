@@ -1,0 +1,25 @@
+{
+ "m_Name": "FaceAnimations",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 111,
+  "bytes[1]": 196,
+  "bytes[2]": 22,
+  "bytes[3]": 38,
+  "bytes[4]": 128,
+  "bytes[5]": 54,
+  "bytes[6]": 199,
+  "bytes[7]": 211,
+  "bytes[8]": 94,
+  "bytes[9]": 143,
+  "bytes[10]": 144,
+  "bytes[11]": 206,
+  "bytes[12]": 59,
+  "bytes[13]": 91,
+  "bytes[14]": 116,
+  "bytes[15]": 120
+ },
+ "m_ClassName": "FaceAnimations",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

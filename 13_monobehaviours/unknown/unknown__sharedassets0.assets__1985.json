@@ -1,0 +1,111 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 670
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8187281408
+ },
+ "m_Name": "",
+ "m_Navigation": {
+  "m_Mode": 3,
+  "m_WrapAround": 0,
+  "m_SelectOnUp": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnDown": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnLeft": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectOnRight": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_Transition": 1,
+ "m_Colors": {
+  "m_NormalColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "m_HighlightedColor": {
+   "r": 0.6600000262260437,
+   "g": 0.6600000262260437,
+   "b": 0.6600000262260437,
+   "a": 1.0
+  },
+  "m_PressedColor": {
+   "r": 1.0,
+   "g": 1.0,
+   "b": 1.0,
+   "a": 1.0
+  },
+  "m_SelectedColor": {
+   "r": 0.9607843160629272,
+   "g": 0.9607843160629272,
+   "b": 0.9607843160629272,
+   "a": 1.0
+  },
+  "m_DisabledColor": {
+   "r": 0.7843137383460999,
+   "g": 0.7843137383460999,
+   "b": 0.7843137383460999,
+   "a": 0.501960813999176
+  },
+  "m_ColorMultiplier": 1.0,
+  "m_FadeDuration": 0.0
+ },
+ "m_SpriteState": {
+  "m_HighlightedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_PressedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_SelectedSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "m_DisabledSprite": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ },
+ "m_AnimationTriggers": {
+  "m_NormalTrigger": "Normal",
+  "m_HighlightedTrigger": "Highlighted",
+  "m_PressedTrigger": "Pressed",
+  "m_SelectedTrigger": "Selected",
+  "m_DisabledTrigger": "Disabled"
+ },
+ "m_Interactable": 1,
+ "m_TargetGraphic": {
+  "m_FileID": 0,
+  "m_PathID": 1904
+ },
+ "m_HandleRect": {
+  "m_FileID": 0,
+  "m_PathID": 1532
+ },
+ "m_Direction": 2,
+ "m_Value": 0.0,
+ "m_Size": 1.0,
+ "m_NumberOfSteps": 0,
+ "m_OnValueChanged": {
+  "m_PersistentCalls": {
+   "m_Calls": []
+  }
+ },
+ "__script__": "unknown"
+}

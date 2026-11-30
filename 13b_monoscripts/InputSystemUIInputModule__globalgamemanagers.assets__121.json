@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputSystemUIInputModule",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 218,
+  "bytes[1]": 234,
+  "bytes[2]": 193,
+  "bytes[3]": 52,
+  "bytes[4]": 127,
+  "bytes[5]": 128,
+  "bytes[6]": 57,
+  "bytes[7]": 246,
+  "bytes[8]": 28,
+  "bytes[9]": 212,
+  "bytes[10]": 1,
+  "bytes[11]": 127,
+  "bytes[12]": 243,
+  "bytes[13]": 59,
+  "bytes[14]": 211,
+  "bytes[15]": 198
+ },
+ "m_ClassName": "InputSystemUIInputModule",
+ "m_Namespace": "UnityEngine.InputSystem.UI",
+ "m_AssemblyName": "Unity.InputSystem"
+}

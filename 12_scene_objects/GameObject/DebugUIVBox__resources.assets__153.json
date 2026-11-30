@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 940
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1566
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1413
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1452
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1526
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUIVBox",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

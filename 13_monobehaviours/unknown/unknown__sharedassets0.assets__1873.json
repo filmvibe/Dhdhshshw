@@ -1,0 +1,38 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 954
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11140071424
+ },
+ "m_Name": "",
+ "childTexture": {
+  "m_FileID": 0,
+  "m_PathID": 125
+ },
+ "childImage": {
+  "m_FileID": 0,
+  "m_PathID": 1983
+ },
+ "currentCountText": {
+  "m_FileID": 0,
+  "m_PathID": 1724
+ },
+ "canvasGroup": {
+  "m_FileID": 0,
+  "m_PathID": 1554
+ },
+ "growthAudioClip": {
+  "m_FileID": 0,
+  "m_PathID": 434
+ },
+ "resolution": 1024,
+ "growthInterval": 0.10000000149011612,
+ "fadeInTime": 1.0,
+ "fadeOutTime": 1.0,
+ "plotRadius": 32.0,
+ "__script__": "unknown"
+}

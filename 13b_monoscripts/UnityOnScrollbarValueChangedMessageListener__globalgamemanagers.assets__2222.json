@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnScrollbarValueChangedMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 244,
+  "bytes[1]": 86,
+  "bytes[2]": 0,
+  "bytes[3]": 188,
+  "bytes[4]": 200,
+  "bytes[5]": 134,
+  "bytes[6]": 32,
+  "bytes[7]": 109,
+  "bytes[8]": 213,
+  "bytes[9]": 90,
+  "bytes[10]": 50,
+  "bytes[11]": 8,
+  "bytes[12]": 71,
+  "bytes[13]": 74,
+  "bytes[14]": 173,
+  "bytes[15]": 97
+ },
+ "m_ClassName": "UnityOnScrollbarValueChangedMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

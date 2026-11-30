@@ -1,0 +1,25 @@
+{
+ "m_Name": "ImpostorOctahedral",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 10,
+  "bytes[1]": 120,
+  "bytes[2]": 129,
+  "bytes[3]": 156,
+  "bytes[4]": 236,
+  "bytes[5]": 183,
+  "bytes[6]": 110,
+  "bytes[7]": 66,
+  "bytes[8]": 40,
+  "bytes[9]": 190,
+  "bytes[10]": 11,
+  "bytes[11]": 145,
+  "bytes[12]": 141,
+  "bytes[13]": 67,
+  "bytes[14]": 92,
+  "bytes[15]": 197
+ },
+ "m_ClassName": "ImpostorOctahedral",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

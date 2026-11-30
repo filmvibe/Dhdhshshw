@@ -1,0 +1,240 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 817
+ },
+ "m_Enabled": true,
+ "m_CastShadows": 0,
+ "m_ReceiveShadows": 1,
+ "m_DynamicOccludee": 1,
+ "m_StaticShadowCaster": 0,
+ "m_MotionVectors": 1,
+ "m_LightProbeUsage": 1,
+ "m_ReflectionProbeUsage": 1,
+ "m_RayTracingMode": 3,
+ "m_RayTraceProcedural": 0,
+ "m_RayTracingAccelStructBuildFlagsOverride": 0,
+ "m_RayTracingAccelStructBuildFlags": 1,
+ "m_SmallMeshCulling": 1,
+ "m_ForceMeshLod": -1,
+ "m_MeshLodSelectionBias": 0.0,
+ "m_RenderingLayerMask": 1,
+ "m_RendererPriority": 0,
+ "m_LightmapIndex": 65535,
+ "m_LightmapIndexDynamic": 65535,
+ "m_LightmapTilingOffset": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_LightmapTilingOffsetDynamic": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_Materials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 42
+  }
+ ],
+ "m_StaticBatchInfo": {
+  "firstSubMesh": 0,
+  "subMeshCount": 0
+ },
+ "m_StaticBatchRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ProbeAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_LightProbeVolumeOverride": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_SortingLayerID": 0,
+ "m_SortingLayer": 0,
+ "m_SortingOrder": 0,
+ "m_Quality": 0,
+ "m_UpdateWhenOffscreen": false,
+ "m_SkinnedMotionVectors": true,
+ "m_Mesh": {
+  "m_FileID": 0,
+  "m_PathID": 182
+ },
+ "m_Bones": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 989
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1114
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1145
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1097
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1118
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1155
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1056
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1141
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1121
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 996
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1136
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1079
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1086
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1069
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1083
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1004
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1147
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1122
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1025
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1119
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1072
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1160
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1154
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1070
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1156
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1053
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1031
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1045
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1170
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1142
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1084
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1052
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1099
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 1028
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 991
+  }
+ ],
+ "m_BlendShapeWeights": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "m_RootBone": {
+  "m_FileID": 0,
+  "m_PathID": 989
+ },
+ "m_AABB": {
+  "m_Center": {
+   "x": 3.31890769302845e-05,
+   "y": 0.003178928978741169,
+   "z": -0.0005277079762890935
+  },
+  "m_Extent": {
+   "x": 0.004385828506201506,
+   "y": 0.005794498138129711,
+   "z": 0.003651019185781479
+  }
+ },
+ "m_DirtyAABB": false
+}

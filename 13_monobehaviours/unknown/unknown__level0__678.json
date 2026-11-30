@@ -1,0 +1,17 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28336717824
+ },
+ "m_Name": "",
+ "stationPlacementShader": {
+  "m_FileID": 2,
+  "m_PathID": 248
+ },
+ "__script__": "unknown"
+}

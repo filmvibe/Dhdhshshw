@@ -1,0 +1,25 @@
+{
+ "m_Name": "NavMeshLink",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 164,
+  "bytes[1]": 186,
+  "bytes[2]": 36,
+  "bytes[3]": 42,
+  "bytes[4]": 215,
+  "bytes[5]": 193,
+  "bytes[6]": 158,
+  "bytes[7]": 215,
+  "bytes[8]": 124,
+  "bytes[9]": 119,
+  "bytes[10]": 91,
+  "bytes[11]": 56,
+  "bytes[12]": 131,
+  "bytes[13]": 99,
+  "bytes[14]": 231,
+  "bytes[15]": 92
+ },
+ "m_ClassName": "NavMeshLink",
+ "m_Namespace": "Unity.AI.Navigation",
+ "m_AssemblyName": "Unity.AI.Navigation"
+}

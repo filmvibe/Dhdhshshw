@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 968
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 864
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1555
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1517
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1485
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUICanvas",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

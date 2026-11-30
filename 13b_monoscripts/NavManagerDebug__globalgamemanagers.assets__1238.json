@@ -1,0 +1,25 @@
+{
+ "m_Name": "NavManagerDebug",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 147,
+  "bytes[1]": 233,
+  "bytes[2]": 185,
+  "bytes[3]": 200,
+  "bytes[4]": 113,
+  "bytes[5]": 44,
+  "bytes[6]": 185,
+  "bytes[7]": 246,
+  "bytes[8]": 145,
+  "bytes[9]": 81,
+  "bytes[10]": 139,
+  "bytes[11]": 114,
+  "bytes[12]": 50,
+  "bytes[13]": 51,
+  "bytes[14]": 18,
+  "bytes[15]": 177
+ },
+ "m_ClassName": "NavManagerDebug",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

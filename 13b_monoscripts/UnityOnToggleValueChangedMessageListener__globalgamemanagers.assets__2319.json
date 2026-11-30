@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnToggleValueChangedMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 2,
+  "bytes[1]": 164,
+  "bytes[2]": 115,
+  "bytes[3]": 64,
+  "bytes[4]": 102,
+  "bytes[5]": 29,
+  "bytes[6]": 46,
+  "bytes[7]": 167,
+  "bytes[8]": 198,
+  "bytes[9]": 211,
+  "bytes[10]": 14,
+  "bytes[11]": 41,
+  "bytes[12]": 44,
+  "bytes[13]": 254,
+  "bytes[14]": 244,
+  "bytes[15]": 3
+ },
+ "m_ClassName": "UnityOnToggleValueChangedMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

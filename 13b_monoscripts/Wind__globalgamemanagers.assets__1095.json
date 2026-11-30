@@ -1,0 +1,25 @@
+{
+ "m_Name": "Wind",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 182,
+  "bytes[1]": 50,
+  "bytes[2]": 57,
+  "bytes[3]": 30,
+  "bytes[4]": 79,
+  "bytes[5]": 90,
+  "bytes[6]": 71,
+  "bytes[7]": 208,
+  "bytes[8]": 227,
+  "bytes[9]": 115,
+  "bytes[10]": 194,
+  "bytes[11]": 102,
+  "bytes[12]": 234,
+  "bytes[13]": 148,
+  "bytes[14]": 94,
+  "bytes[15]": 202
+ },
+ "m_ClassName": "Wind",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "ProbeVolumeAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 222,
+  "bytes[1]": 142,
+  "bytes[2]": 52,
+  "bytes[3]": 255,
+  "bytes[4]": 254,
+  "bytes[5]": 98,
+  "bytes[6]": 183,
+  "bytes[7]": 124,
+  "bytes[8]": 164,
+  "bytes[9]": 123,
+  "bytes[10]": 174,
+  "bytes[11]": 39,
+  "bytes[12]": 61,
+  "bytes[13]": 4,
+  "bytes[14]": 20,
+  "bytes[15]": 186
+ },
+ "m_ClassName": "ObsoleteProbeVolumeAsset",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

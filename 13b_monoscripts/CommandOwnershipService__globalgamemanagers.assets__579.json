@@ -1,0 +1,25 @@
+{
+ "m_Name": "CommandOwnershipService",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 167,
+  "bytes[1]": 178,
+  "bytes[2]": 250,
+  "bytes[3]": 151,
+  "bytes[4]": 177,
+  "bytes[5]": 18,
+  "bytes[6]": 215,
+  "bytes[7]": 220,
+  "bytes[8]": 76,
+  "bytes[9]": 128,
+  "bytes[10]": 208,
+  "bytes[11]": 198,
+  "bytes[12]": 17,
+  "bytes[13]": 62,
+  "bytes[14]": 6,
+  "bytes[15]": 25
+ },
+ "m_ClassName": "CommandOwnershipService",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

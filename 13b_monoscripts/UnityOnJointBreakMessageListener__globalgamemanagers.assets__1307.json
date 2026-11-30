@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnJointBreakMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 131,
+  "bytes[1]": 207,
+  "bytes[2]": 218,
+  "bytes[3]": 130,
+  "bytes[4]": 8,
+  "bytes[5]": 44,
+  "bytes[6]": 35,
+  "bytes[7]": 61,
+  "bytes[8]": 150,
+  "bytes[9]": 204,
+  "bytes[10]": 103,
+  "bytes[11]": 124,
+  "bytes[12]": 25,
+  "bytes[13]": 245,
+  "bytes[14]": 126,
+  "bytes[15]": 7
+ },
+ "m_ClassName": "UnityOnJointBreakMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

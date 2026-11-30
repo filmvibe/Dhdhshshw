@@ -1,0 +1,82 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 61
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5888802816
+ },
+ "m_Name": "",
+ "title": {
+  "m_FileID": 0,
+  "m_PathID": 497
+ },
+ "glow": {
+  "m_FileID": 0,
+  "m_PathID": 519
+ },
+ "glowDuration": 1.0,
+ "glowAnimationCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 6.870441436767578,
+    "outSlope": 6.870441436767578,
+    "weightedMode": 3,
+    "inWeight": 0.0,
+    "outWeight": 0.12022678554058075
+   },
+   {
+    "time": 0.16106030344963074,
+    "value": 1.0,
+    "inSlope": 4.0740690110396827e-07,
+    "outSlope": 4.0740690110396827e-07,
+    "weightedMode": 3,
+    "inWeight": 1.0,
+    "outWeight": 0.3487795293331146
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -0.326948344707489,
+    "outSlope": -0.326948344707489,
+    "weightedMode": 3,
+    "inWeight": 0.25059622526168823,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "daySections": [
+  {
+   "name": "Morning",
+   "audioClip": {
+    "m_FileID": 2,
+    "m_PathID": 408
+   },
+   "timeOfDay": 6.0
+  },
+  {
+   "name": "Evening",
+   "audioClip": {
+    "m_FileID": 2,
+    "m_PathID": 508
+   },
+   "timeOfDay": 12.0
+  },
+  {
+   "name": "Night",
+   "audioClip": {
+    "m_FileID": 2,
+    "m_PathID": 455
+   },
+   "timeOfDay": 17.899999618530273
+  }
+ ],
+ "__script__": "unknown"
+}

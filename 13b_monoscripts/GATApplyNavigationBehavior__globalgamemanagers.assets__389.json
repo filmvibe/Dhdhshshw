@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATApplyNavigationBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 236,
+  "bytes[1]": 37,
+  "bytes[2]": 8,
+  "bytes[3]": 204,
+  "bytes[4]": 199,
+  "bytes[5]": 220,
+  "bytes[6]": 84,
+  "bytes[7]": 86,
+  "bytes[8]": 156,
+  "bytes[9]": 87,
+  "bytes[10]": 62,
+  "bytes[11]": 247,
+  "bytes[12]": 125,
+  "bytes[13]": 154,
+  "bytes[14]": 175,
+  "bytes[15]": 1
+ },
+ "m_ClassName": "GATApplyNavigationBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

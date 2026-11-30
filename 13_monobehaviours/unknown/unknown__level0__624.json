@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 40818966528
+ },
+ "m_Name": "",
+ "idleAudioGroupFrequency": 0.0020000000949949026,
+ "minGATInstanceSqDistanceForSound": 400.0,
+ "speechFilterShader": {
+  "m_FileID": 2,
+  "m_PathID": 261
+ },
+ "processSpeechShader": {
+  "m_FileID": 2,
+  "m_PathID": 250
+ },
+ "__script__": "unknown"
+}

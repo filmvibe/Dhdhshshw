@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 83
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39845888000
+ },
+ "m_Name": "",
+ "requirementPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 427
+ },
+ "materialSprites": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 582
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 578
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 586
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 583
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 566
+  }
+ ],
+ "spriteSizeMultiplier": 0.5,
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_SubMeshUI",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 231,
+  "bytes[1]": 233,
+  "bytes[2]": 89,
+  "bytes[3]": 3,
+  "bytes[4]": 202,
+  "bytes[5]": 102,
+  "bytes[6]": 213,
+  "bytes[7]": 142,
+  "bytes[8]": 26,
+  "bytes[9]": 124,
+  "bytes[10]": 189,
+  "bytes[11]": 113,
+  "bytes[12]": 248,
+  "bytes[13]": 36,
+  "bytes[14]": 225,
+  "bytes[15]": 109
+ },
+ "m_ClassName": "TMP_SubMeshUI",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

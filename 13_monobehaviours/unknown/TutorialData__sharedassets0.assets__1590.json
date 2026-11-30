@@ -1,0 +1,201 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21760049152
+ },
+ "m_Name": "TutorialData",
+ "inputSprites": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 548
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 556
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 570
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 590
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 550
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 538
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 560
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 540
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 585
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 0
+  }
+ ],
+ "tutorialDisplayed": {
+  "m_FileID": 0,
+  "m_PathID": 434
+ },
+ "tutorialSteps": [
+  {
+   "miniTitle": "General",
+   "message": "Press F to Follow",
+   "key": "F",
+   "sprite": 0,
+   "optional": 0
+  },
+  {
+   "miniTitle": "General",
+   "message": "Press F to Unfollow",
+   "key": "F",
+   "sprite": 0,
+   "optional": 0
+  },
+  {
+   "miniTitle": "General",
+   "message": "HOLD F on floor to command go to",
+   "key": "F",
+   "sprite": 1,
+   "optional": 0
+  },
+  {
+   "miniTitle": "General",
+   "message": "Grab with LEFT",
+   "key": "",
+   "sprite": 2,
+   "optional": 0
+  },
+  {
+   "miniTitle": "General",
+   "message": "HOLD LEFT to throw",
+   "key": "",
+   "sprite": 2,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Grabbing",
+   "message": "Holster with RIGHT",
+   "key": "",
+   "sprite": 4,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Grabbing",
+   "message": "Unholster with RIGHT",
+   "key": "",
+   "sprite": 4,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Tools",
+   "message": "SCROLL to change tool",
+   "key": "",
+   "sprite": 3,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Axe Tool",
+   "message": "Cut a log into planks, then press E on a plank to command pick up",
+   "key": "E",
+   "sprite": 0,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Axe Tool",
+   "message": "Press E to command drop off",
+   "key": "E",
+   "sprite": 1,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Blueprint Tool",
+   "message": "HOLD RIGHT to open build menu",
+   "key": "",
+   "sprite": 4,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Blueprint Tool",
+   "message": "LEFT to mark a build plan",
+   "key": "",
+   "sprite": 2,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Blueprint Tool",
+   "message": "RIGHT to delete a build plan",
+   "key": "",
+   "sprite": 4,
+   "optional": 1
+  },
+  {
+   "miniTitle": "Mallet Tool",
+   "message": "Cut a log into planks to complete a build plan",
+   "key": "",
+   "sprite": 7,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Mallet Tool",
+   "message": "Scroll to Mallet tool while carrying a plank",
+   "key": "",
+   "sprite": 3,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Mallet Tool",
+   "message": "LEFT click on a build plan with a plank to construct it",
+   "key": "",
+   "sprite": 2,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Advanced Commands",
+   "message": "Now press E on a blue build plan to command build",
+   "key": "E",
+   "sprite": 9,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Attacking",
+   "message": "E on chickens to manually command attack",
+   "key": "E",
+   "sprite": 9,
+   "optional": 0
+  },
+  {
+   "miniTitle": "Blueprint Tool",
+   "message": "R to rotate a part.",
+   "key": "R",
+   "sprite": 0,
+   "optional": 0
+  },
+  {
+   "miniTitle": "General",
+   "message": "Press ESC to open pause menu",
+   "key": "ESC",
+   "sprite": 0,
+   "optional": 0
+  }
+ ],
+ "__script__": "unknown"
+}

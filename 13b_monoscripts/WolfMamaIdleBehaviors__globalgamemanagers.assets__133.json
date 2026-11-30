@@ -1,0 +1,25 @@
+{
+ "m_Name": "WolfMamaIdleBehaviors",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 128,
+  "bytes[1]": 226,
+  "bytes[2]": 150,
+  "bytes[3]": 49,
+  "bytes[4]": 90,
+  "bytes[5]": 0,
+  "bytes[6]": 52,
+  "bytes[7]": 46,
+  "bytes[8]": 120,
+  "bytes[9]": 200,
+  "bytes[10]": 86,
+  "bytes[11]": 172,
+  "bytes[12]": 196,
+  "bytes[13]": 89,
+  "bytes[14]": 62,
+  "bytes[15]": 128
+ },
+ "m_ClassName": "WolfMamaIdleBehaviors",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

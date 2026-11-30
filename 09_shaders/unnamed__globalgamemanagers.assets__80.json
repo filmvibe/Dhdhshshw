@@ -1,0 +1,87 @@
+{
+ "m_Name": "",
+ "m_ParsedForm": {
+  "m_PropInfo": {
+   "m_Props": []
+  },
+  "m_SubShaders": [
+   {
+    "m_Passes": [],
+    "m_Tags": {
+     "tags": [
+      [
+       "RenderPipeline",
+       "UniversalPipeline"
+      ]
+     ]
+    },
+    "m_LOD": 0
+   }
+  ],
+  "m_KeywordNames": [
+   "STEREO_INSTANCING_ON",
+   "UNITY_SINGLE_PASS_STEREO",
+   "STEREO_MULTIVIEW_ON",
+   "STEREO_CUBEMAP_RENDER_ON",
+   "DEBUG_DISPLAY",
+   "HDR_COLORSPACE_CONVERSION",
+   "HDR_ENCODING",
+   "HDR_COLORSPACE_CONVERSION_AND_ENCODING",
+   "_HDR_OVERLAY"
+  ],
+  "m_KeywordFlags": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   1,
+   1,
+   3
+  ],
+  "m_Name": "Hidden/Universal/BlitHDROverlay",
+  "m_CustomEditorName": "",
+  "m_FallbackName": "",
+  "m_Dependencies": [],
+  "m_CustomEditorForRenderPipelines": [],
+  "m_DisableNoSubshadersMessage": true
+ },
+ "platforms": [
+  4
+ ],
+ "offsets": [
+  [
+   0
+  ]
+ ],
+ "compressedLengths": [
+  [
+   5
+  ]
+ ],
+ "decompressedLengths": [
+  [
+   4
+  ]
+ ],
+ "compressedBlob": [
+  64,
+  0,
+  0,
+  0,
+  0
+ ],
+ "stageCounts": [
+  1
+ ],
+ "m_Dependencies": [],
+ "m_NonModifiableTextures": [],
+ "m_ShaderIsBaked": true,
+ "m_AssetGUID": {
+  "data[0]": 2465118602,
+  "data[1]": 1096396796,
+  "data[2]": 3538014081,
+  "data[3]": 2509362330
+ }
+}

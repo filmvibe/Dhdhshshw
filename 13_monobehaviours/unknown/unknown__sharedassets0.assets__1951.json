@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 919
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26038239232
+ },
+ "m_Name": "",
+ "rebindPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 1826
+ },
+ "rebindContainer": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "mouseSensitivity": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "mouseSensitivityCurrentValue": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "__script__": "unknown"
+}

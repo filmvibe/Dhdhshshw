@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXSphereBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 242,
+  "bytes[1]": 87,
+  "bytes[2]": 59,
+  "bytes[3]": 209,
+  "bytes[4]": 171,
+  "bytes[5]": 64,
+  "bytes[6]": 234,
+  "bytes[7]": 141,
+  "bytes[8]": 187,
+  "bytes[9]": 39,
+  "bytes[10]": 186,
+  "bytes[11]": 91,
+  "bytes[12]": 219,
+  "bytes[13]": 235,
+  "bytes[14]": 182,
+  "bytes[15]": 176
+ },
+ "m_ClassName": "VFXSphereBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

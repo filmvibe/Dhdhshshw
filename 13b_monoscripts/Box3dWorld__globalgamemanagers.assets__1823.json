@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dWorld",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 162,
+  "bytes[1]": 193,
+  "bytes[2]": 235,
+  "bytes[3]": 191,
+  "bytes[4]": 54,
+  "bytes[5]": 83,
+  "bytes[6]": 4,
+  "bytes[7]": 80,
+  "bytes[8]": 15,
+  "bytes[9]": 197,
+  "bytes[10]": 22,
+  "bytes[11]": 164,
+  "bytes[12]": 1,
+  "bytes[13]": 66,
+  "bytes[14]": 85,
+  "bytes[15]": 38
+ },
+ "m_ClassName": "Box3dWorld",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATDumbFleeHuddleBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 34,
+  "bytes[1]": 184,
+  "bytes[2]": 244,
+  "bytes[3]": 61,
+  "bytes[4]": 49,
+  "bytes[5]": 119,
+  "bytes[6]": 212,
+  "bytes[7]": 1,
+  "bytes[8]": 174,
+  "bytes[9]": 25,
+  "bytes[10]": 17,
+  "bytes[11]": 154,
+  "bytes[12]": 51,
+  "bytes[13]": 9,
+  "bytes[14]": 91,
+  "bytes[15]": 212
+ },
+ "m_ClassName": "GATDumbFleeHuddleBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

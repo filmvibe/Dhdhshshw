@@ -1,0 +1,25 @@
+{
+ "m_Name": "NavMeshModifierVolume",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 70,
+  "bytes[1]": 99,
+  "bytes[2]": 206,
+  "bytes[3]": 39,
+  "bytes[4]": 139,
+  "bytes[5]": 243,
+  "bytes[6]": 52,
+  "bytes[7]": 188,
+  "bytes[8]": 124,
+  "bytes[9]": 179,
+  "bytes[10]": 52,
+  "bytes[11]": 234,
+  "bytes[12]": 128,
+  "bytes[13]": 97,
+  "bytes[14]": 18,
+  "bytes[15]": 158
+ },
+ "m_ClassName": "NavMeshModifierVolume",
+ "m_Namespace": "Unity.AI.Navigation",
+ "m_AssemblyName": "Unity.AI.Navigation"
+}

@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36725325824
+ },
+ "m_Name": "giggle2",
+ "line": {
+  "m_FileID": 0,
+  "m_PathID": 421
+ },
+ "volume": 0.800000011920929,
+ "pitchRandom": 0.10000000149011612,
+ "phonemes": "eaeaa",
+ "__script__": "unknown"
+}

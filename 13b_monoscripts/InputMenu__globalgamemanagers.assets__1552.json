@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputMenu",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 64,
+  "bytes[1]": 46,
+  "bytes[2]": 78,
+  "bytes[3]": 190,
+  "bytes[4]": 89,
+  "bytes[5]": 240,
+  "bytes[6]": 243,
+  "bytes[7]": 104,
+  "bytes[8]": 110,
+  "bytes[9]": 142,
+  "bytes[10]": 116,
+  "bytes[11]": 112,
+  "bytes[12]": 122,
+  "bytes[13]": 62,
+  "bytes[14]": 149,
+  "bytes[15]": 28
+ },
+ "m_ClassName": "InputMenu",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

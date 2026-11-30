@@ -1,0 +1,25 @@
+{
+ "m_Name": "RectMask2D",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 26,
+  "bytes[1]": 104,
+  "bytes[2]": 13,
+  "bytes[3]": 154,
+  "bytes[4]": 8,
+  "bytes[5]": 222,
+  "bytes[6]": 121,
+  "bytes[7]": 176,
+  "bytes[8]": 210,
+  "bytes[9]": 199,
+  "bytes[10]": 121,
+  "bytes[11]": 231,
+  "bytes[12]": 140,
+  "bytes[13]": 152,
+  "bytes[14]": 67,
+  "bytes[15]": 180
+ },
+ "m_ClassName": "RectMask2D",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

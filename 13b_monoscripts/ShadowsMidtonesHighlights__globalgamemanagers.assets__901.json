@@ -1,0 +1,25 @@
+{
+ "m_Name": "ShadowsMidtonesHighlights",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 157,
+  "bytes[1]": 194,
+  "bytes[2]": 116,
+  "bytes[3]": 234,
+  "bytes[4]": 183,
+  "bytes[5]": 34,
+  "bytes[6]": 134,
+  "bytes[7]": 49,
+  "bytes[8]": 233,
+  "bytes[9]": 13,
+  "bytes[10]": 71,
+  "bytes[11]": 87,
+  "bytes[12]": 177,
+  "bytes[13]": 59,
+  "bytes[14]": 118,
+  "bytes[15]": 138
+ },
+ "m_ClassName": "ShadowsMidtonesHighlights",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

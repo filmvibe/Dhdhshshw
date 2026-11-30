@@ -1,0 +1,25 @@
+{
+ "m_Name": "UIDropdownSound",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 41,
+  "bytes[1]": 25,
+  "bytes[2]": 15,
+  "bytes[3]": 237,
+  "bytes[4]": 197,
+  "bytes[5]": 182,
+  "bytes[6]": 163,
+  "bytes[7]": 35,
+  "bytes[8]": 58,
+  "bytes[9]": 169,
+  "bytes[10]": 170,
+  "bytes[11]": 20,
+  "bytes[12]": 44,
+  "bytes[13]": 118,
+  "bytes[14]": 212,
+  "bytes[15]": 47
+ },
+ "m_ClassName": "UIDropdownSound",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

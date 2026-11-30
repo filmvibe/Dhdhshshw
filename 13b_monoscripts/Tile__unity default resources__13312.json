@@ -1,0 +1,25 @@
+{
+ "m_Name": "Tile",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 82,
+  "bytes[1]": 20,
+  "bytes[2]": 141,
+  "bytes[3]": 171,
+  "bytes[4]": 157,
+  "bytes[5]": 11,
+  "bytes[6]": 107,
+  "bytes[7]": 245,
+  "bytes[8]": 234,
+  "bytes[9]": 194,
+  "bytes[10]": 45,
+  "bytes[11]": 7,
+  "bytes[12]": 174,
+  "bytes[13]": 214,
+  "bytes[14]": 81,
+  "bytes[15]": 124
+ },
+ "m_ClassName": "Tile",
+ "m_Namespace": "UnityEngine.Tilemaps",
+ "m_AssemblyName": "UnityEngine"
+}

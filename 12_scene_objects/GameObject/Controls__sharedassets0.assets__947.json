@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1408
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1896
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Controls",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 251
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 701
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 335
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 694
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 334
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DEF-spine.006",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

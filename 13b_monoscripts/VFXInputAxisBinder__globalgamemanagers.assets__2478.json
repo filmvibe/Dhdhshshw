@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXInputAxisBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 75,
+  "bytes[1]": 184,
+  "bytes[2]": 221,
+  "bytes[3]": 227,
+  "bytes[4]": 122,
+  "bytes[5]": 104,
+  "bytes[6]": 101,
+  "bytes[7]": 192,
+  "bytes[8]": 249,
+  "bytes[9]": 162,
+  "bytes[10]": 41,
+  "bytes[11]": 201,
+  "bytes[12]": 235,
+  "bytes[13]": 154,
+  "bytes[14]": 108,
+  "bytes[15]": 201
+ },
+ "m_ClassName": "VFXInputAxisBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

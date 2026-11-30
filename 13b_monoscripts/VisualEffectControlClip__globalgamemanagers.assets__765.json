@@ -1,0 +1,25 @@
+{
+ "m_Name": "VisualEffectControlClip",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 2,
+  "bytes[1]": 106,
+  "bytes[2]": 87,
+  "bytes[3]": 123,
+  "bytes[4]": 139,
+  "bytes[5]": 170,
+  "bytes[6]": 17,
+  "bytes[7]": 230,
+  "bytes[8]": 32,
+  "bytes[9]": 37,
+  "bytes[10]": 36,
+  "bytes[11]": 213,
+  "bytes[12]": 193,
+  "bytes[13]": 118,
+  "bytes[14]": 209,
+  "bytes[15]": 72
+ },
+ "m_ClassName": "VisualEffectControlClip",
+ "m_Namespace": "UnityEngine.VFX",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

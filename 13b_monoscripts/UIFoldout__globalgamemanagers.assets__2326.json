@@ -1,0 +1,25 @@
+{
+ "m_Name": "UIFoldout",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 4,
+  "bytes[1]": 159,
+  "bytes[2]": 106,
+  "bytes[3]": 168,
+  "bytes[4]": 79,
+  "bytes[5]": 225,
+  "bytes[6]": 203,
+  "bytes[7]": 83,
+  "bytes[8]": 89,
+  "bytes[9]": 201,
+  "bytes[10]": 51,
+  "bytes[11]": 142,
+  "bytes[12]": 150,
+  "bytes[13]": 208,
+  "bytes[14]": 176,
+  "bytes[15]": 126
+ },
+ "m_ClassName": "UIFoldout",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

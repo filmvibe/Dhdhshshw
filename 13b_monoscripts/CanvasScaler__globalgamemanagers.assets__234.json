@@ -1,0 +1,25 @@
+{
+ "m_Name": "CanvasScaler",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 84,
+  "bytes[1]": 8,
+  "bytes[2]": 130,
+  "bytes[3]": 118,
+  "bytes[4]": 37,
+  "bytes[5]": 68,
+  "bytes[6]": 64,
+  "bytes[7]": 156,
+  "bytes[8]": 196,
+  "bytes[9]": 83,
+  "bytes[10]": 14,
+  "bytes[11]": 96,
+  "bytes[12]": 219,
+  "bytes[13]": 0,
+  "bytes[14]": 233,
+  "bytes[15]": 81
+ },
+ "m_ClassName": "CanvasScaler",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

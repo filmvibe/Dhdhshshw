@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1237
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1840
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1836
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1846
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1761
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DebugUIHandlerRenderingLayerField",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

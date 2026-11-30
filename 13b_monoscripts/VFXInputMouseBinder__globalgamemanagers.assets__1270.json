@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXInputMouseBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 54,
+  "bytes[1]": 175,
+  "bytes[2]": 210,
+  "bytes[3]": 179,
+  "bytes[4]": 56,
+  "bytes[5]": 60,
+  "bytes[6]": 97,
+  "bytes[7]": 221,
+  "bytes[8]": 246,
+  "bytes[9]": 113,
+  "bytes[10]": 231,
+  "bytes[11]": 194,
+  "bytes[12]": 156,
+  "bytes[13]": 105,
+  "bytes[14]": 195,
+  "bytes[15]": 136
+ },
+ "m_ClassName": "VFXInputMouseBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1127
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1192
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1176
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1786
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "rt_pig_tied_up",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

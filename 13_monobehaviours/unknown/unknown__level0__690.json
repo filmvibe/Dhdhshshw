@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 105
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21793603584
+ },
+ "m_Name": "",
+ "viewport": {
+  "m_FileID": 0,
+  "m_PathID": 471
+ },
+ "layoutParent": {
+  "m_FileID": 0,
+  "m_PathID": 406
+ },
+ "toolSprites": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 561
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 535
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 560
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 536
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 585
+  }
+ ],
+ "spriteSize": 42.0,
+ "inactiveAlpha": 0.5,
+ "activeToolResize": 1.5,
+ "toolChangeDuration": 0.15000000596046448,
+ "__script__": "unknown"
+}

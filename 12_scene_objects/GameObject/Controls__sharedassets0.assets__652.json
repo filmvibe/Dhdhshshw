@@ -1,0 +1,44 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1516
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1244
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1965
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1976
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1910
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1773
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Controls",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

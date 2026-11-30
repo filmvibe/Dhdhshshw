@@ -1,0 +1,25 @@
+{
+ "m_Name": "HeadpatTool",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 197,
+  "bytes[1]": 164,
+  "bytes[2]": 235,
+  "bytes[3]": 101,
+  "bytes[4]": 217,
+  "bytes[5]": 177,
+  "bytes[6]": 3,
+  "bytes[7]": 6,
+  "bytes[8]": 221,
+  "bytes[9]": 9,
+  "bytes[10]": 27,
+  "bytes[11]": 108,
+  "bytes[12]": 250,
+  "bytes[13]": 249,
+  "bytes[14]": 98,
+  "bytes[15]": 240
+ },
+ "m_ClassName": "HeadpatTool",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

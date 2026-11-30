@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 937
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 615
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1411
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1465
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1433
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUIButton",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

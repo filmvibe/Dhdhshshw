@@ -1,0 +1,25 @@
+{
+ "m_Name": "BedManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 158,
+  "bytes[1]": 179,
+  "bytes[2]": 92,
+  "bytes[3]": 1,
+  "bytes[4]": 225,
+  "bytes[5]": 163,
+  "bytes[6]": 64,
+  "bytes[7]": 76,
+  "bytes[8]": 224,
+  "bytes[9]": 102,
+  "bytes[10]": 3,
+  "bytes[11]": 29,
+  "bytes[12]": 207,
+  "bytes[13]": 67,
+  "bytes[14]": 152,
+  "bytes[15]": 44
+ },
+ "m_ClassName": "BedManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

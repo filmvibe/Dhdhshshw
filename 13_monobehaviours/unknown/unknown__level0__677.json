@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 8103395328
+ },
+ "m_Name": "",
+ "combatShader": {
+  "m_FileID": 2,
+  "m_PathID": 263
+ },
+ "combatYHeight": 0.5,
+ "attackInterval": 3.0,
+ "__script__": "unknown"
+}

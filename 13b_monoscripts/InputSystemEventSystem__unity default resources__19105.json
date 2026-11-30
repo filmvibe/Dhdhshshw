@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputSystemEventSystem",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 113,
+  "bytes[1]": 211,
+  "bytes[2]": 163,
+  "bytes[3]": 72,
+  "bytes[4]": 96,
+  "bytes[5]": 188,
+  "bytes[6]": 121,
+  "bytes[7]": 31,
+  "bytes[8]": 155,
+  "bytes[9]": 246,
+  "bytes[10]": 175,
+  "bytes[11]": 198,
+  "bytes[12]": 15,
+  "bytes[13]": 143,
+  "bytes[14]": 252,
+  "bytes[15]": 40
+ },
+ "m_ClassName": "InputSystemEventSystem",
+ "m_Namespace": "UnityEngine.UIElements.InputSystem",
+ "m_AssemblyName": "UnityEngine"
+}

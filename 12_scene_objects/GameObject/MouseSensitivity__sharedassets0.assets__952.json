@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1402
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1934
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1997
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "MouseSensitivity",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

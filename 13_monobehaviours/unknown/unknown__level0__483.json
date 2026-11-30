@@ -1,0 +1,85 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10519314432
+ },
+ "m_Name": "",
+ "chunkChangeListener": {
+  "m_FileID": 0,
+  "m_PathID": 543
+ },
+ "dayManager": {
+  "m_FileID": 0,
+  "m_PathID": 647
+ },
+ "chunkCullComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 265
+ },
+ "debugCullingAndRestores": 1,
+ "templateSpawnInfos": [
+  {
+   "enable": 1,
+   "spawnProbability": 0.6499999761581421,
+   "templates": [
+    {
+     "template": {
+      "m_FileID": 2,
+      "m_PathID": 1595
+     },
+     "weight": 1.0
+    },
+    {
+     "template": {
+      "m_FileID": 2,
+      "m_PathID": 1599
+     },
+     "weight": 0.5
+    }
+   ],
+   "minSpawnClusters": 2,
+   "maxSpawnClusters": 3,
+   "maxSpawnClusterCount": 5,
+   "spawnClusterRadius": 5,
+   "minBeforeSpawningMore": 5
+  },
+  {
+   "enable": 1,
+   "spawnProbability": 0.6499999761581421,
+   "templates": [
+    {
+     "template": {
+      "m_FileID": 2,
+      "m_PathID": 1596
+     },
+     "weight": 1.0
+    },
+    {
+     "template": {
+      "m_FileID": 2,
+      "m_PathID": 1597
+     },
+     "weight": 0.5
+    },
+    {
+     "template": {
+      "m_FileID": 2,
+      "m_PathID": 1592
+     },
+     "weight": 0.30000001192092896
+    }
+   ],
+   "minSpawnClusters": 1,
+   "maxSpawnClusters": 3,
+   "maxSpawnClusterCount": 5,
+   "spawnClusterRadius": 5,
+   "minBeforeSpawningMore": 5
+  }
+ ],
+ "__script__": "unknown"
+}

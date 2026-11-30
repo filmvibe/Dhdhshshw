@@ -1,0 +1,25 @@
+{
+ "m_Name": "SignalEmitter",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 255,
+  "bytes[1]": 118,
+  "bytes[2]": 207,
+  "bytes[3]": 108,
+  "bytes[4]": 245,
+  "bytes[5]": 43,
+  "bytes[6]": 77,
+  "bytes[7]": 183,
+  "bytes[8]": 185,
+  "bytes[9]": 90,
+  "bytes[10]": 246,
+  "bytes[11]": 255,
+  "bytes[12]": 173,
+  "bytes[13]": 202,
+  "bytes[14]": 146,
+  "bytes[15]": 136
+ },
+ "m_ClassName": "SignalEmitter",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

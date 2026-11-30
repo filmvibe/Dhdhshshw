@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 990
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 573
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1487
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Arrow Opened",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

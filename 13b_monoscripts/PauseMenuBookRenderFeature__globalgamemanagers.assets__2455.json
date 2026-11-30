@@ -1,0 +1,25 @@
+{
+ "m_Name": "PauseMenuBookRenderFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 167,
+  "bytes[1]": 93,
+  "bytes[2]": 54,
+  "bytes[3]": 184,
+  "bytes[4]": 237,
+  "bytes[5]": 242,
+  "bytes[6]": 208,
+  "bytes[7]": 251,
+  "bytes[8]": 64,
+  "bytes[9]": 41,
+  "bytes[10]": 197,
+  "bytes[11]": 105,
+  "bytes[12]": 110,
+  "bytes[13]": 62,
+  "bytes[14]": 213,
+  "bytes[15]": 23
+ },
+ "m_ClassName": "PauseMenuBookRenderFeature",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

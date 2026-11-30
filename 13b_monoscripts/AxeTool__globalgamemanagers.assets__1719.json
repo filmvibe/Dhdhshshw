@@ -1,0 +1,25 @@
+{
+ "m_Name": "AxeTool",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 109,
+  "bytes[1]": 242,
+  "bytes[2]": 144,
+  "bytes[3]": 132,
+  "bytes[4]": 90,
+  "bytes[5]": 87,
+  "bytes[6]": 83,
+  "bytes[7]": 43,
+  "bytes[8]": 71,
+  "bytes[9]": 82,
+  "bytes[10]": 161,
+  "bytes[11]": 15,
+  "bytes[12]": 89,
+  "bytes[13]": 111,
+  "bytes[14]": 249,
+  "bytes[15]": 196
+ },
+ "m_ClassName": "AxeTool",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

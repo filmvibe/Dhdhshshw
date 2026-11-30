@@ -1,0 +1,25 @@
+{
+ "m_Name": "FontAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 221,
+  "bytes[1]": 197,
+  "bytes[2]": 181,
+  "bytes[3]": 84,
+  "bytes[4]": 143,
+  "bytes[5]": 50,
+  "bytes[6]": 103,
+  "bytes[7]": 62,
+  "bytes[8]": 218,
+  "bytes[9]": 170,
+  "bytes[10]": 9,
+  "bytes[11]": 74,
+  "bytes[12]": 235,
+  "bytes[13]": 14,
+  "bytes[14]": 158,
+  "bytes[15]": 170
+ },
+ "m_ClassName": "FontAsset",
+ "m_Namespace": "UnityEngine.TextCore.Text",
+ "m_AssemblyName": "UnityEngine"
+}

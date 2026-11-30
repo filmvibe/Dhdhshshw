@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1422
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1782
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1242
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 2004
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Viewport",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

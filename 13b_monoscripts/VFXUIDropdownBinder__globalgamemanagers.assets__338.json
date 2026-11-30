@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXUIDropdownBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 116,
+  "bytes[1]": 92,
+  "bytes[2]": 35,
+  "bytes[3]": 78,
+  "bytes[4]": 39,
+  "bytes[5]": 70,
+  "bytes[6]": 6,
+  "bytes[7]": 5,
+  "bytes[8]": 62,
+  "bytes[9]": 202,
+  "bytes[10]": 195,
+  "bytes[11]": 148,
+  "bytes[12]": 187,
+  "bytes[13]": 206,
+  "bytes[14]": 43,
+  "bytes[15]": 230
+ },
+ "m_ClassName": "VFXUIDropdownBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

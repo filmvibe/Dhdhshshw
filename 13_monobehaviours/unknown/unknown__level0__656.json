@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 92
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33000783872
+ },
+ "m_Name": "",
+ "pairs": [
+  {
+   "closedState": {
+    "m_FileID": 2,
+    "m_PathID": 1571
+   },
+   "openState": {
+    "m_FileID": 2,
+    "m_PathID": 1573
+   },
+   "noDoorState": {
+    "m_FileID": 2,
+    "m_PathID": 1572
+   },
+   "animationPrefab": {
+    "m_FileID": 2,
+    "m_PathID": 1898
+   },
+   "openAudioGroup": {
+    "m_FileID": 2,
+    "m_PathID": 1658
+   },
+   "closeAudioGroup": {
+    "m_FileID": 2,
+    "m_PathID": 1657
+   }
+  }
+ ],
+ "__script__": "unknown"
+}

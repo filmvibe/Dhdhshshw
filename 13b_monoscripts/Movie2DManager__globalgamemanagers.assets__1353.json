@@ -1,0 +1,25 @@
+{
+ "m_Name": "Movie2DManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 142,
+  "bytes[1]": 31,
+  "bytes[2]": 240,
+  "bytes[3]": 199,
+  "bytes[4]": 49,
+  "bytes[5]": 50,
+  "bytes[6]": 151,
+  "bytes[7]": 168,
+  "bytes[8]": 110,
+  "bytes[9]": 133,
+  "bytes[10]": 166,
+  "bytes[11]": 38,
+  "bytes[12]": 130,
+  "bytes[13]": 252,
+  "bytes[14]": 145,
+  "bytes[15]": 232
+ },
+ "m_ClassName": "Movie2DManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

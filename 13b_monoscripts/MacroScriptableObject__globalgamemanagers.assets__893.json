@@ -1,0 +1,25 @@
+{
+ "m_Name": "MacroScriptableObject",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 232,
+  "bytes[1]": 141,
+  "bytes[2]": 113,
+  "bytes[3]": 239,
+  "bytes[4]": 147,
+  "bytes[5]": 171,
+  "bytes[6]": 164,
+  "bytes[7]": 231,
+  "bytes[8]": 250,
+  "bytes[9]": 242,
+  "bytes[10]": 67,
+  "bytes[11]": 67,
+  "bytes[12]": 15,
+  "bytes[13]": 106,
+  "bytes[14]": 16,
+  "bytes[15]": 206
+ },
+ "m_ClassName": "MacroScriptableObject",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 942
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 557
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1484
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1449
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1432
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUI Persistent Panel",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

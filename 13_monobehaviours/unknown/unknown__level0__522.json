@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 14
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5301600256
+ },
+ "m_Name": "",
+ "combatBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 677
+ },
+ "templates": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1596
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1597
+  }
+ ],
+ "templatesItShouldAttackIfHungry": [],
+ "templatesItShouldAttackIfNotHungry": [],
+ "templatesItShouldEatIfHungry": [],
+ "templatesItShouldFleeFrom": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1600
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1594
+  }
+ ],
+ "templatesItShouldHuddleTo": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1596
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1597
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1592
+  }
+ ],
+ "eatAudioGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "animationEventAudioGroups": [],
+ "alertRadius": 10.0,
+ "alertMotionSetFilter": 0,
+ "minFleeHuddleInterval": 4.0,
+ "fleeTime": 2.0,
+ "huddleTime": 1.5,
+ "fleeSoundChance": 0.699999988079071,
+ "__script__": "unknown"
+}

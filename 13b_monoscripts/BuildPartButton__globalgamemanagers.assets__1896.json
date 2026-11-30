@@ -1,0 +1,25 @@
+{
+ "m_Name": "BuildPartButton",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 164,
+  "bytes[1]": 194,
+  "bytes[2]": 154,
+  "bytes[3]": 224,
+  "bytes[4]": 204,
+  "bytes[5]": 177,
+  "bytes[6]": 77,
+  "bytes[7]": 187,
+  "bytes[8]": 163,
+  "bytes[9]": 58,
+  "bytes[10]": 192,
+  "bytes[11]": 88,
+  "bytes[12]": 55,
+  "bytes[13]": 209,
+  "bytes[14]": 52,
+  "bytes[15]": 109
+ },
+ "m_ClassName": "BuildPartButton",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "DayStatusUI",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 69,
+  "bytes[1]": 123,
+  "bytes[2]": 143,
+  "bytes[3]": 129,
+  "bytes[4]": 17,
+  "bytes[5]": 121,
+  "bytes[6]": 139,
+  "bytes[7]": 59,
+  "bytes[8]": 172,
+  "bytes[9]": 215,
+  "bytes[10]": 236,
+  "bytes[11]": 199,
+  "bytes[12]": 36,
+  "bytes[13]": 252,
+  "bytes[14]": 251,
+  "bytes[15]": 23
+ },
+ "m_ClassName": "DayStatusUI",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

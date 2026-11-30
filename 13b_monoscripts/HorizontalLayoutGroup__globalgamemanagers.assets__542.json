@@ -1,0 +1,25 @@
+{
+ "m_Name": "HorizontalLayoutGroup",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 51,
+  "bytes[1]": 241,
+  "bytes[2]": 96,
+  "bytes[3]": 165,
+  "bytes[4]": 192,
+  "bytes[5]": 126,
+  "bytes[6]": 88,
+  "bytes[7]": 12,
+  "bytes[8]": 41,
+  "bytes[9]": 171,
+  "bytes[10]": 162,
+  "bytes[11]": 189,
+  "bytes[12]": 30,
+  "bytes[13]": 77,
+  "bytes[14]": 184,
+  "bytes[15]": 17
+ },
+ "m_ClassName": "HorizontalLayoutGroup",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

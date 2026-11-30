@@ -1,0 +1,25 @@
+{
+ "m_Name": "AnimationSound",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 96,
+  "bytes[1]": 70,
+  "bytes[2]": 223,
+  "bytes[3]": 229,
+  "bytes[4]": 203,
+  "bytes[5]": 141,
+  "bytes[6]": 181,
+  "bytes[7]": 145,
+  "bytes[8]": 60,
+  "bytes[9]": 140,
+  "bytes[10]": 69,
+  "bytes[11]": 214,
+  "bytes[12]": 61,
+  "bytes[13]": 200,
+  "bytes[14]": 0,
+  "bytes[15]": 164
+ },
+ "m_ClassName": "AnimationSound",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "nom",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 390
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 368
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 457
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 461
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 471
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 5,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 0.699999988079071,
+ "__script__": "unknown"
+}

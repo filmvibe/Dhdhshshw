@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_InputField_AutoResize",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 75,
+  "bytes[1]": 81,
+  "bytes[2]": 105,
+  "bytes[3]": 55,
+  "bytes[4]": 134,
+  "bytes[5]": 205,
+  "bytes[6]": 87,
+  "bytes[7]": 106,
+  "bytes[8]": 86,
+  "bytes[9]": 192,
+  "bytes[10]": 164,
+  "bytes[11]": 198,
+  "bytes[12]": 8,
+  "bytes[13]": 69,
+  "bytes[14]": 16,
+  "bytes[15]": 141
+ },
+ "m_ClassName": "TMP_InputField_AutoResize",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

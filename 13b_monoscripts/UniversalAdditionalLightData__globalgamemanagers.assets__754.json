@@ -1,0 +1,25 @@
+{
+ "m_Name": "UniversalAdditionalLightData",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 90,
+  "bytes[1]": 74,
+  "bytes[2]": 48,
+  "bytes[3]": 175,
+  "bytes[4]": 202,
+  "bytes[5]": 6,
+  "bytes[6]": 111,
+  "bytes[7]": 108,
+  "bytes[8]": 22,
+  "bytes[9]": 207,
+  "bytes[10]": 99,
+  "bytes[11]": 195,
+  "bytes[12]": 174,
+  "bytes[13]": 2,
+  "bytes[14]": 201,
+  "bytes[15]": 119
+ },
+ "m_ClassName": "UniversalAdditionalLightData",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

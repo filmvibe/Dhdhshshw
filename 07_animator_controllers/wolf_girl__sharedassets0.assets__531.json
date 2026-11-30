@@ -1,0 +1,451 @@
+{
+ "m_Name": "wolf_girl",
+ "m_ControllerSize": 1757,
+ "m_Controller": {
+  "m_LayerArray": [
+   {
+    "data": {
+     "m_StateMachineIndex": 0,
+     "m_StateMachineSynchronizedLayerIndex": 0,
+     "m_BodyMask": {
+      "word0": 4294967295,
+      "word1": 4294967295,
+      "word2": 524287
+     },
+     "m_SkeletonMask": {
+      "data": {
+       "m_Data": []
+      }
+     },
+     "m_Binding": 756556552,
+     "(int&)m_LayerBlendingMode": 0,
+     "m_DefaultWeight": 0.0,
+     "m_IKPass": false,
+     "m_SyncedLayerAffectsTiming": false
+    }
+   }
+  ],
+  "m_StateMachineArray": [
+   {
+    "data": {
+     "m_StateConstantArray": [
+      {
+       "data": {
+        "m_TransitionConstantArray": [
+         {
+          "data": {
+           "m_ConditionConstantArray": [
+            {
+             "data": {
+              "m_ConditionMode": 1,
+              "m_EventID": 2630438737,
+              "m_EventThreshold": 0.0,
+              "m_ExitTime": 0.0
+             }
+            }
+           ],
+           "m_DestinationState": 1,
+           "m_FullPathID": 807807917,
+           "m_ID": 39105949,
+           "m_UserID": 0,
+           "m_TransitionDuration": 0.1471395492553711,
+           "m_TransitionOffset": 0.0,
+           "m_ExitTime": 0.9495797753334045,
+           "m_HasExitTime": false,
+           "m_HasFixedDuration": true,
+           "m_InterruptionSource": 0,
+           "m_OrderedInterruption": true,
+           "m_CanTransitionToSelf": true
+          }
+         }
+        ],
+        "m_BlendTreeConstantIndexArray": [
+         0
+        ],
+        "m_BlendTreeConstantArray": [
+         {
+          "data": {
+           "m_NodeArray": [
+            {
+             "data": {
+              "m_BlendType": 0,
+              "m_BlendEventID": 4294967295,
+              "m_BlendEventYID": 4294967295,
+              "m_ChildIndices": [],
+              "m_Blend1dData": {
+               "data": {
+                "m_ChildThresholdArray": []
+               }
+              },
+              "m_Blend2dData": {
+               "data": {
+                "m_ChildPositionArray": [],
+                "m_ChildMagnitudeArray": [],
+                "m_ChildPairVectorArray": [],
+                "m_ChildPairAvgMagInvArray": [],
+                "m_ChildNeighborListArray": []
+               }
+              },
+              "m_BlendDirectData": {
+               "data": {
+                "m_ChildBlendEventIDArray": [],
+                "m_NormalizedBlendValues": false
+               }
+              },
+              "m_ClipID": 0,
+              "m_Duration": 1.0,
+              "m_CycleOffset": 0.0,
+              "m_Mirror": false
+             }
+            }
+           ]
+          }
+         }
+        ],
+        "m_NameID": 3600648984,
+        "m_PathID": 2740316662,
+        "m_FullPathID": 2740316662,
+        "m_TagID": 0,
+        "m_SpeedParamID": 0,
+        "m_MirrorParamID": 0,
+        "m_CycleOffsetParamID": 0,
+        "m_TimeParamID": 0,
+        "m_Speed": 1.0,
+        "m_CycleOffset": 0.0,
+        "m_IKOnFeet": false,
+        "m_WriteDefaultValues": true,
+        "m_Loop": true,
+        "m_Mirror": false
+       }
+      },
+      {
+       "data": {
+        "m_TransitionConstantArray": [
+         {
+          "data": {
+           "m_ConditionConstantArray": [
+            {
+             "data": {
+              "m_ConditionMode": 2,
+              "m_EventID": 2630438737,
+              "m_EventThreshold": 0.0,
+              "m_ExitTime": 0.0
+             }
+            }
+           ],
+           "m_DestinationState": 0,
+           "m_FullPathID": 3825266783,
+           "m_ID": 3370340290,
+           "m_UserID": 0,
+           "m_TransitionDuration": 0.25,
+           "m_TransitionOffset": 0.0,
+           "m_ExitTime": 0.949999988079071,
+           "m_HasExitTime": false,
+           "m_HasFixedDuration": true,
+           "m_InterruptionSource": 0,
+           "m_OrderedInterruption": true,
+           "m_CanTransitionToSelf": true
+          }
+         }
+        ],
+        "m_BlendTreeConstantIndexArray": [
+         0
+        ],
+        "m_BlendTreeConstantArray": [
+         {
+          "data": {
+           "m_NodeArray": [
+            {
+             "data": {
+              "m_BlendType": 0,
+              "m_BlendEventID": 1518735782,
+              "m_BlendEventYID": 4294967295,
+              "m_ChildIndices": [
+               1,
+               2
+              ],
+              "m_Blend1dData": {
+               "data": {
+                "m_ChildThresholdArray": [
+                 0.0,
+                 1.0
+                ]
+               }
+              },
+              "m_Blend2dData": {
+               "data": {
+                "m_ChildPositionArray": [],
+                "m_ChildMagnitudeArray": [],
+                "m_ChildPairVectorArray": [],
+                "m_ChildPairAvgMagInvArray": [],
+                "m_ChildNeighborListArray": []
+               }
+              },
+              "m_BlendDirectData": {
+               "data": {
+                "m_ChildBlendEventIDArray": [],
+                "m_NormalizedBlendValues": false
+               }
+              },
+              "m_ClipID": 4294967295,
+              "m_Duration": 0.0,
+              "m_CycleOffset": 0.0,
+              "m_Mirror": false
+             }
+            },
+            {
+             "data": {
+              "m_BlendType": 0,
+              "m_BlendEventID": 4294967295,
+              "m_BlendEventYID": 4294967295,
+              "m_ChildIndices": [],
+              "m_Blend1dData": {
+               "data": {
+                "m_ChildThresholdArray": []
+               }
+              },
+              "m_Blend2dData": {
+               "data": {
+                "m_ChildPositionArray": [],
+                "m_ChildMagnitudeArray": [],
+                "m_ChildPairVectorArray": [],
+                "m_ChildPairAvgMagInvArray": [],
+                "m_ChildNeighborListArray": []
+               }
+              },
+              "m_BlendDirectData": {
+               "data": {
+                "m_ChildBlendEventIDArray": [],
+                "m_NormalizedBlendValues": false
+               }
+              },
+              "m_ClipID": 1,
+              "m_Duration": 1.0,
+              "m_CycleOffset": 0.0,
+              "m_Mirror": false
+             }
+            },
+            {
+             "data": {
+              "m_BlendType": 0,
+              "m_BlendEventID": 4294967295,
+              "m_BlendEventYID": 4294967295,
+              "m_ChildIndices": [],
+              "m_Blend1dData": {
+               "data": {
+                "m_ChildThresholdArray": []
+               }
+              },
+              "m_Blend2dData": {
+               "data": {
+                "m_ChildPositionArray": [],
+                "m_ChildMagnitudeArray": [],
+                "m_ChildPairVectorArray": [],
+                "m_ChildPairAvgMagInvArray": [],
+                "m_ChildNeighborListArray": []
+               }
+              },
+              "m_BlendDirectData": {
+               "data": {
+                "m_ChildBlendEventIDArray": [],
+                "m_NormalizedBlendValues": false
+               }
+              },
+              "m_ClipID": 2,
+              "m_Duration": 1.0,
+              "m_CycleOffset": 0.0,
+              "m_Mirror": false
+             }
+            }
+           ]
+          }
+         }
+        ],
+        "m_NameID": 2966263720,
+        "m_PathID": 1526138546,
+        "m_FullPathID": 1526138546,
+        "m_TagID": 0,
+        "m_SpeedParamID": 2093310096,
+        "m_MirrorParamID": 0,
+        "m_CycleOffsetParamID": 0,
+        "m_TimeParamID": 0,
+        "m_Speed": 1.0,
+        "m_CycleOffset": 0.0,
+        "m_IKOnFeet": false,
+        "m_WriteDefaultValues": true,
+        "m_Loop": true,
+        "m_Mirror": false
+       }
+      }
+     ],
+     "m_AnyStateTransitionConstantArray": [],
+     "m_SelectorStateConstantArray": [
+      {
+       "data": {
+        "m_TransitionConstantArray": [
+         {
+          "data": {
+           "m_Destination": 0,
+           "m_ConditionConstantArray": []
+          }
+         }
+        ],
+        "m_FullPathID": 756556552,
+        "m_IsEntry": true
+       }
+      },
+      {
+       "data": {
+        "m_TransitionConstantArray": [
+         {
+          "data": {
+           "m_Destination": 30000,
+           "m_ConditionConstantArray": []
+          }
+         }
+        ],
+        "m_FullPathID": 756556552,
+        "m_IsEntry": false
+       }
+      }
+     ],
+     "m_DefaultState": 0,
+     "m_SynchronizedLayerCount": 1
+    }
+   }
+  ],
+  "m_Values": {
+   "data": {
+    "m_ValueArray": [
+     {
+      "m_ID": 1784438316,
+      "m_Type": 1,
+      "m_Index": 0
+     },
+     {
+      "m_ID": 2630438737,
+      "m_Type": 4,
+      "m_Index": 0
+     },
+     {
+      "m_ID": 2093310096,
+      "m_Type": 1,
+      "m_Index": 1
+     },
+     {
+      "m_ID": 1518735782,
+      "m_Type": 1,
+      "m_Index": 2
+     }
+    ]
+   }
+  },
+  "m_DefaultValues": {
+   "data": {
+    "m_PositionValues": [],
+    "m_QuaternionValues": [],
+    "m_ScaleValues": [],
+    "m_FloatValues": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "m_IntValues": [],
+    "m_BoolValues": [
+     false
+    ],
+    "m_EntityIdValues": []
+   }
+  }
+ },
+ "m_TOS": [
+  [
+   2630438737,
+   "headpatMode"
+  ],
+  [
+   2105523844,
+   "GravityWeight"
+  ],
+  [
+   2966263720,
+   "headpats"
+  ],
+  [
+   1518735782,
+   "activeChinpat"
+  ],
+  [
+   3825266783,
+   "Base Layer.headpats -> Base Layer.picked_up_idle"
+  ],
+  [
+   2093310096,
+   "patSpeed"
+  ],
+  [
+   3370340290,
+   "headpats -> picked_up_idle"
+  ],
+  [
+   1784438316,
+   "Blend"
+  ],
+  [
+   1526138546,
+   "Base Layer.headpats"
+  ],
+  [
+   807807917,
+   "Base Layer.picked_up_idle -> Base Layer.headpats"
+  ],
+  [
+   756556552,
+   "Base Layer"
+  ],
+  [
+   0,
+   ""
+  ],
+  [
+   3241031537,
+   "Assets/Animations/wolf_girl/wolf_girl_chinpat_idle.fbxwolf_girl_chinpat_idle"
+  ],
+  [
+   2740316662,
+   "Base Layer.picked_up_idle"
+  ],
+  [
+   39105949,
+   "picked_up_idle -> headpats"
+  ],
+  [
+   3600648984,
+   "picked_up_idle"
+  ],
+  [
+   463455796,
+   "Assets/Animations/wolf_girl/wolf_girl_headpats_idle.fbxwolf_girl_headpats_idle"
+  ]
+ ],
+ "m_AnimationClips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 294
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 289
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 302
+  }
+ ],
+ "m_StateMachineBehaviourVectorDescription": {
+  "m_StateMachineBehaviourRanges": [],
+  "m_StateMachineBehaviourIndices": []
+ },
+ "m_StateMachineBehaviours": [],
+ "m_MultiThreadedStateMachine": true
+}

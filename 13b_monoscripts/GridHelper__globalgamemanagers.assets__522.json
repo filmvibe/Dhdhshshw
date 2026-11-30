@@ -1,0 +1,25 @@
+{
+ "m_Name": "GridHelper",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 80,
+  "bytes[1]": 96,
+  "bytes[2]": 169,
+  "bytes[3]": 219,
+  "bytes[4]": 220,
+  "bytes[5]": 233,
+  "bytes[6]": 185,
+  "bytes[7]": 114,
+  "bytes[8]": 36,
+  "bytes[9]": 255,
+  "bytes[10]": 183,
+  "bytes[11]": 207,
+  "bytes[12]": 197,
+  "bytes[13]": 252,
+  "bytes[14]": 71,
+  "bytes[15]": 184
+ },
+ "m_ClassName": "GridHelper",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

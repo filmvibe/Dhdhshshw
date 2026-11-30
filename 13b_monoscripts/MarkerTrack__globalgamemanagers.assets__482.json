@@ -1,0 +1,25 @@
+{
+ "m_Name": "MarkerTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 254,
+  "bytes[1]": 188,
+  "bytes[2]": 251,
+  "bytes[3]": 240,
+  "bytes[4]": 160,
+  "bytes[5]": 216,
+  "bytes[6]": 94,
+  "bytes[7]": 55,
+  "bytes[8]": 128,
+  "bytes[9]": 138,
+  "bytes[10]": 55,
+  "bytes[11]": 64,
+  "bytes[12]": 227,
+  "bytes[13]": 194,
+  "bytes[14]": 198,
+  "bytes[15]": 250
+ },
+ "m_ClassName": "MarkerTrack",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

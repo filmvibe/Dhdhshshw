@@ -1,0 +1,25 @@
+{
+ "m_Name": "OutlineFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 80,
+  "bytes[1]": 236,
+  "bytes[2]": 242,
+  "bytes[3]": 35,
+  "bytes[4]": 140,
+  "bytes[5]": 121,
+  "bytes[6]": 248,
+  "bytes[7]": 120,
+  "bytes[8]": 155,
+  "bytes[9]": 13,
+  "bytes[10]": 232,
+  "bytes[11]": 52,
+  "bytes[12]": 117,
+  "bytes[13]": 99,
+  "bytes[14]": 121,
+  "bytes[15]": 40
+ },
+ "m_ClassName": "OutlineFeature",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

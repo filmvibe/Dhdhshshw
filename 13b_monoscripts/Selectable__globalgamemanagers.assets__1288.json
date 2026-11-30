@@ -1,0 +1,25 @@
+{
+ "m_Name": "Selectable",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 0,
+  "bytes[1]": 187,
+  "bytes[2]": 217,
+  "bytes[3]": 219,
+  "bytes[4]": 134,
+  "bytes[5]": 52,
+  "bytes[6]": 73,
+  "bytes[7]": 109,
+  "bytes[8]": 7,
+  "bytes[9]": 157,
+  "bytes[10]": 23,
+  "bytes[11]": 113,
+  "bytes[12]": 27,
+  "bytes[13]": 47,
+  "bytes[14]": 247,
+  "bytes[15]": 196
+ },
+ "m_ClassName": "Selectable",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

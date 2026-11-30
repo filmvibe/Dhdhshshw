@@ -1,0 +1,25 @@
+{
+ "m_Name": "OnScreenButton",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 184,
+  "bytes[1]": 56,
+  "bytes[2]": 203,
+  "bytes[3]": 173,
+  "bytes[4]": 160,
+  "bytes[5]": 176,
+  "bytes[6]": 63,
+  "bytes[7]": 28,
+  "bytes[8]": 251,
+  "bytes[9]": 174,
+  "bytes[10]": 188,
+  "bytes[11]": 142,
+  "bytes[12]": 18,
+  "bytes[13]": 79,
+  "bytes[14]": 79,
+  "bytes[15]": 57
+ },
+ "m_ClassName": "OnScreenButton",
+ "m_Namespace": "UnityEngine.InputSystem.OnScreen",
+ "m_AssemblyName": "Unity.InputSystem"
+}

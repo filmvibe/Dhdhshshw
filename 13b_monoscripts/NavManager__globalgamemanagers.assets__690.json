@@ -1,0 +1,25 @@
+{
+ "m_Name": "NavManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 189,
+  "bytes[1]": 216,
+  "bytes[2]": 7,
+  "bytes[3]": 23,
+  "bytes[4]": 13,
+  "bytes[5]": 206,
+  "bytes[6]": 22,
+  "bytes[7]": 13,
+  "bytes[8]": 49,
+  "bytes[9]": 3,
+  "bytes[10]": 117,
+  "bytes[11]": 165,
+  "bytes[12]": 45,
+  "bytes[13]": 165,
+  "bytes[14]": 5,
+  "bytes[15]": 131
+ },
+ "m_ClassName": "NavManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

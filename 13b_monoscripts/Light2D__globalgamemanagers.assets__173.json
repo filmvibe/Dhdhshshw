@@ -1,0 +1,25 @@
+{
+ "m_Name": "Light2D",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 254,
+  "bytes[1]": 166,
+  "bytes[2]": 96,
+  "bytes[3]": 36,
+  "bytes[4]": 13,
+  "bytes[5]": 222,
+  "bytes[6]": 82,
+  "bytes[7]": 224,
+  "bytes[8]": 139,
+  "bytes[9]": 215,
+  "bytes[10]": 157,
+  "bytes[11]": 21,
+  "bytes[12]": 78,
+  "bytes[13]": 16,
+  "bytes[14]": 78,
+  "bytes[15]": 21
+ },
+ "m_ClassName": "Light2D",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.2D.Runtime"
+}

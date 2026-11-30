@@ -1,0 +1,25 @@
+{
+ "m_Name": "StandaloneInputModuleEditor",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 149,
+  "bytes[1]": 66,
+  "bytes[2]": 109,
+  "bytes[3]": 70,
+  "bytes[4]": 48,
+  "bytes[5]": 116,
+  "bytes[6]": 148,
+  "bytes[7]": 125,
+  "bytes[8]": 203,
+  "bytes[9]": 255,
+  "bytes[10]": 199,
+  "bytes[11]": 151,
+  "bytes[12]": 196,
+  "bytes[13]": 78,
+  "bytes[14]": 119,
+  "bytes[15]": 156
+ },
+ "m_ClassName": "StandaloneInputModuleModuleEditor",
+ "m_Namespace": "UnityEngine.InputSystem.UI.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

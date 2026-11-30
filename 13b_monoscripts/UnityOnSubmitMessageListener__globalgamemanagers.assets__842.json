@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnSubmitMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 168,
+  "bytes[1]": 155,
+  "bytes[2]": 4,
+  "bytes[3]": 72,
+  "bytes[4]": 175,
+  "bytes[5]": 78,
+  "bytes[6]": 28,
+  "bytes[7]": 209,
+  "bytes[8]": 3,
+  "bytes[9]": 167,
+  "bytes[10]": 127,
+  "bytes[11]": 159,
+  "bytes[12]": 236,
+  "bytes[13]": 10,
+  "bytes[14]": 150,
+  "bytes[15]": 31
+ },
+ "m_ClassName": "UnityOnSubmitMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

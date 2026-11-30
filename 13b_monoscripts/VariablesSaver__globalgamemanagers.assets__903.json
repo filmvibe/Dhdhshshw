@@ -1,0 +1,25 @@
+{
+ "m_Name": "VariablesSaver",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 199,
+  "bytes[1]": 142,
+  "bytes[2]": 209,
+  "bytes[3]": 63,
+  "bytes[4]": 107,
+  "bytes[5]": 90,
+  "bytes[6]": 99,
+  "bytes[7]": 45,
+  "bytes[8]": 112,
+  "bytes[9]": 212,
+  "bytes[10]": 247,
+  "bytes[11]": 63,
+  "bytes[12]": 86,
+  "bytes[13]": 173,
+  "bytes[14]": 129,
+  "bytes[15]": 242
+ },
+ "m_ClassName": "VariablesSaver",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

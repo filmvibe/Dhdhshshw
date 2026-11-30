@@ -1,0 +1,11 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 67
+ },
+ "m_Enabled": 1,
+ "m_Alpha": 0.0,
+ "m_Interactable": true,
+ "m_BlocksRaycasts": true,
+ "m_IgnoreParentGroups": false
+}

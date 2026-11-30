@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 92
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11307843584
+ },
+ "m_Name": "",
+ "fullWellState": {
+  "m_FileID": 2,
+  "m_PathID": 1569
+ },
+ "emptyWellState": {
+  "m_FileID": 2,
+  "m_PathID": 1568
+ },
+ "emptyBucketPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 1767
+ },
+ "fullBucketPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 1766
+ },
+ "fillBucketAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1645
+ },
+ "dumpBucketAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1646
+ },
+ "maxExtractionsPerDay": 10,
+ "waterBucketCapacity": 350,
+ "bucketReachDistance": 3.5,
+ "__script__": "unknown"
+}

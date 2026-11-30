@@ -1,0 +1,40 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15636365312
+ },
+ "m_Name": "",
+ "skyMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 28
+ },
+ "sunLight": {
+  "m_FileID": 0,
+  "m_PathID": 338
+ },
+ "skySettings": {
+  "m_FileID": 2,
+  "m_PathID": 1601
+ },
+ "cloudDensity": 0.25,
+ "cloudVolumetric": 200.0,
+ "cloudColor1": {
+  "r": 1.0,
+  "g": 1.0,
+  "b": 1.0,
+  "a": 0.0
+ },
+ "cloudColor2": {
+  "r": 2.9960784912109375,
+  "g": 2.9960784912109375,
+  "b": 2.9960784912109375,
+  "a": 0.250980406999588
+ },
+ "timeOfDay": 6.0,
+ "__script__": "unknown"
+}

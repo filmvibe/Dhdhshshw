@@ -1,0 +1,25 @@
+{
+ "m_Name": "ProbeVolumeBakingSet",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 102,
+  "bytes[1]": 73,
+  "bytes[2]": 107,
+  "bytes[3]": 145,
+  "bytes[4]": 116,
+  "bytes[5]": 4,
+  "bytes[6]": 188,
+  "bytes[7]": 178,
+  "bytes[8]": 15,
+  "bytes[9]": 107,
+  "bytes[10]": 245,
+  "bytes[11]": 8,
+  "bytes[12]": 97,
+  "bytes[13]": 193,
+  "bytes[14]": 173,
+  "bytes[15]": 198
+ },
+ "m_ClassName": "ProbeVolumeBakingSet",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

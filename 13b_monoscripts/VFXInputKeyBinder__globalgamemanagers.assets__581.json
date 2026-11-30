@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXInputKeyBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 9,
+  "bytes[1]": 11,
+  "bytes[2]": 64,
+  "bytes[3]": 20,
+  "bytes[4]": 129,
+  "bytes[5]": 54,
+  "bytes[6]": 36,
+  "bytes[7]": 32,
+  "bytes[8]": 107,
+  "bytes[9]": 23,
+  "bytes[10]": 19,
+  "bytes[11]": 215,
+  "bytes[12]": 222,
+  "bytes[13]": 205,
+  "bytes[14]": 123,
+  "bytes[15]": 13
+ },
+ "m_ClassName": "VFXInputKeyBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

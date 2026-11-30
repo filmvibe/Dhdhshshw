@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerFloatField",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 149,
+  "bytes[1]": 63,
+  "bytes[2]": 173,
+  "bytes[3]": 92,
+  "bytes[4]": 90,
+  "bytes[5]": 177,
+  "bytes[6]": 231,
+  "bytes[7]": 187,
+  "bytes[8]": 136,
+  "bytes[9]": 148,
+  "bytes[10]": 32,
+  "bytes[11]": 196,
+  "bytes[12]": 52,
+  "bytes[13]": 219,
+  "bytes[14]": 147,
+  "bytes[15]": 254
+ },
+ "m_ClassName": "DebugUIHandlerFloatField",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

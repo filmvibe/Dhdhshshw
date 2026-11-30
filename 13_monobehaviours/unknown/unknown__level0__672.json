@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 119
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 2231369728
+ },
+ "m_Name": "",
+ "clapAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1606
+ },
+ "wowAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1656
+ },
+ "cheerInterval": 500.0,
+ "minCheerDistance": 6.0,
+ "workerLookRotationSpeed": 8.0,
+ "__script__": "unknown"
+}

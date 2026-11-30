@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerPersistentCanvas",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 93,
+  "bytes[1]": 197,
+  "bytes[2]": 27,
+  "bytes[3]": 1,
+  "bytes[4]": 64,
+  "bytes[5]": 129,
+  "bytes[6]": 94,
+  "bytes[7]": 232,
+  "bytes[8]": 59,
+  "bytes[9]": 166,
+  "bytes[10]": 19,
+  "bytes[11]": 220,
+  "bytes[12]": 227,
+  "bytes[13]": 47,
+  "bytes[14]": 91,
+  "bytes[15]": 18
+ },
+ "m_ClassName": "DebugUIHandlerPersistentCanvas",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATChunkManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 172,
+  "bytes[1]": 3,
+  "bytes[2]": 167,
+  "bytes[3]": 210,
+  "bytes[4]": 97,
+  "bytes[5]": 162,
+  "bytes[6]": 73,
+  "bytes[7]": 50,
+  "bytes[8]": 114,
+  "bytes[9]": 241,
+  "bytes[10]": 61,
+  "bytes[11]": 127,
+  "bytes[12]": 52,
+  "bytes[13]": 63,
+  "bytes[14]": 105,
+  "bytes[15]": 51
+ },
+ "m_ClassName": "GATChunkManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerVBox",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 245,
+  "bytes[1]": 223,
+  "bytes[2]": 8,
+  "bytes[3]": 25,
+  "bytes[4]": 98,
+  "bytes[5]": 192,
+  "bytes[6]": 106,
+  "bytes[7]": 23,
+  "bytes[8]": 31,
+  "bytes[9]": 56,
+  "bytes[10]": 14,
+  "bytes[11]": 178,
+  "bytes[12]": 54,
+  "bytes[13]": 205,
+  "bytes[14]": 31,
+  "bytes[15]": 60
+ },
+ "m_ClassName": "DebugUIHandlerVBox",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

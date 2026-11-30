@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 898
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1539
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1431
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1519
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1567
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DebugUIVector2",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

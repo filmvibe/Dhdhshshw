@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnEndDragMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 242,
+  "bytes[1]": 9,
+  "bytes[2]": 143,
+  "bytes[3]": 205,
+  "bytes[4]": 142,
+  "bytes[5]": 233,
+  "bytes[6]": 131,
+  "bytes[7]": 160,
+  "bytes[8]": 94,
+  "bytes[9]": 193,
+  "bytes[10]": 146,
+  "bytes[11]": 246,
+  "bytes[12]": 57,
+  "bytes[13]": 4,
+  "bytes[14]": 41,
+  "bytes[15]": 143
+ },
+ "m_ClassName": "UnityOnEndDragMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

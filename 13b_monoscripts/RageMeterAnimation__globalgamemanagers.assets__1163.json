@@ -1,0 +1,25 @@
+{
+ "m_Name": "RageMeterAnimation",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 82,
+  "bytes[1]": 124,
+  "bytes[2]": 110,
+  "bytes[3]": 157,
+  "bytes[4]": 254,
+  "bytes[5]": 38,
+  "bytes[6]": 118,
+  "bytes[7]": 70,
+  "bytes[8]": 175,
+  "bytes[9]": 12,
+  "bytes[10]": 128,
+  "bytes[11]": 197,
+  "bytes[12]": 40,
+  "bytes[13]": 3,
+  "bytes[14]": 32,
+  "bytes[15]": 251
+ },
+ "m_ClassName": "RageMeterAnimation",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

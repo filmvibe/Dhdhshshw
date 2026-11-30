@@ -1,0 +1,25 @@
+{
+ "m_Name": "FbxPrefab",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 178,
+  "bytes[1]": 232,
+  "bytes[2]": 252,
+  "bytes[3]": 68,
+  "bytes[4]": 249,
+  "bytes[5]": 254,
+  "bytes[6]": 123,
+  "bytes[7]": 81,
+  "bytes[8]": 99,
+  "bytes[9]": 184,
+  "bytes[10]": 221,
+  "bytes[11]": 163,
+  "bytes[12]": 243,
+  "bytes[13]": 189,
+  "bytes[14]": 69,
+  "bytes[15]": 214
+ },
+ "m_ClassName": "FbxPrefab",
+ "m_Namespace": "UnityEngine.Formats.Fbx.Exporter",
+ "m_AssemblyName": "Unity.Formats.Fbx.Runtime"
+}

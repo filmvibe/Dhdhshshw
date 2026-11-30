@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnTransformParentChangedMListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 113,
+  "bytes[1]": 95,
+  "bytes[2]": 121,
+  "bytes[3]": 40,
+  "bytes[4]": 179,
+  "bytes[5]": 152,
+  "bytes[6]": 129,
+  "bytes[7]": 4,
+  "bytes[8]": 156,
+  "bytes[9]": 232,
+  "bytes[10]": 196,
+  "bytes[11]": 99,
+  "bytes[12]": 80,
+  "bytes[13]": 203,
+  "bytes[14]": 134,
+  "bytes[15]": 129
+ },
+ "m_ClassName": "UnityOnTransformParentChangedMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

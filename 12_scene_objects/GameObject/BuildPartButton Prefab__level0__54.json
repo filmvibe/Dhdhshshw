@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 431
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 365
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 574
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 573
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "BuildPartButton Prefab",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

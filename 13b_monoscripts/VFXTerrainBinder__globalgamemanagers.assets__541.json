@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXTerrainBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 11,
+  "bytes[1]": 210,
+  "bytes[2]": 4,
+  "bytes[3]": 79,
+  "bytes[4]": 49,
+  "bytes[5]": 249,
+  "bytes[6]": 72,
+  "bytes[7]": 232,
+  "bytes[8]": 228,
+  "bytes[9]": 87,
+  "bytes[10]": 88,
+  "bytes[11]": 95,
+  "bytes[12]": 8,
+  "bytes[13]": 132,
+  "bytes[14]": 104,
+  "bytes[15]": 96
+ },
+ "m_ClassName": "VFXTerrainBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

@@ -1,0 +1,179 @@
+{
+ "m_Name": "LegacyRuntime",
+ "m_LineSpacing": 14.94873046875,
+ "m_DefaultMaterial": {
+  "m_FileID": 0,
+  "m_PathID": 10100
+ },
+ "m_FontSize": 13.0,
+ "m_Texture": {
+  "m_FileID": 0,
+  "m_PathID": 10103
+ },
+ "m_AsciiStartOffset": 0,
+ "m_Tracking": 1.0,
+ "m_CharacterSpacing": 0,
+ "m_CharacterPadding": 1,
+ "m_ConvertCase": -2,
+ "m_CharacterRects": [],
+ "m_KerningValues": [
+  [
+   [
+    70,
+    44
+   ],
+   -1.0
+  ],
+  [
+   [
+    70,
+    46
+   ],
+   -1.0
+  ],
+  [
+   [
+    80,
+    44
+   ],
+   -1.0
+  ],
+  [
+   [
+    80,
+    46
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    44
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    46
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    58
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    59
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    97
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    99
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    101
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    111
+   ],
+   -1.0
+  ],
+  [
+   [
+    84,
+    115
+   ],
+   -1.0
+  ],
+  [
+   [
+    86,
+    44
+   ],
+   -1.0
+  ],
+  [
+   [
+    86,
+    46
+   ],
+   -1.0
+  ],
+  [
+   [
+    89,
+    44
+   ],
+   -1.0
+  ],
+  [
+   [
+    89,
+    45
+   ],
+   -1.0
+  ],
+  [
+   [
+    89,
+    46
+   ],
+   -1.0
+  ],
+  [
+   [
+    89,
+    101
+   ],
+   -1.0
+  ],
+  [
+   [
+    89,
+    111
+   ],
+   -1.0
+  ],
+  [
+   [
+    89,
+    113
+   ],
+   -1.0
+  ]
+ ],
+ "m_PixelScale": 0.10000000149011612,
+ "m_Ascent": 11.7685546875,
+ "m_Descent": -2.7548828125,
+ "m_DefaultStyle": 0,
+ "m_FontNames": [
+  "Arial"
+ ],
+ "m_FallbackFonts": [],
+ "m_FontRenderingMode": 0,
+ "m_UseLegacyBoundsCalculation": false,
+ "m_ShouldRoundAdvanceValue": true
+}

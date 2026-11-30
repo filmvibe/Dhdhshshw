@@ -1,0 +1,25 @@
+{
+ "m_Name": "RawImage",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 26,
+  "bytes[1]": 177,
+  "bytes[2]": 54,
+  "bytes[3]": 144,
+  "bytes[4]": 12,
+  "bytes[5]": 14,
+  "bytes[6]": 218,
+  "bytes[7]": 238,
+  "bytes[8]": 180,
+  "bytes[9]": 148,
+  "bytes[10]": 36,
+  "bytes[11]": 200,
+  "bytes[12]": 82,
+  "bytes[13]": 89,
+  "bytes[14]": 80,
+  "bytes[15]": 48
+ },
+ "m_ClassName": "RawImage",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

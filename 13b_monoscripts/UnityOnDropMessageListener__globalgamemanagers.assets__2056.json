@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnDropMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 173,
+  "bytes[1]": 73,
+  "bytes[2]": 226,
+  "bytes[3]": 15,
+  "bytes[4]": 49,
+  "bytes[5]": 237,
+  "bytes[6]": 87,
+  "bytes[7]": 46,
+  "bytes[8]": 88,
+  "bytes[9]": 106,
+  "bytes[10]": 168,
+  "bytes[11]": 187,
+  "bytes[12]": 170,
+  "bytes[13]": 251,
+  "bytes[14]": 89,
+  "bytes[15]": 27
+ },
+ "m_ClassName": "UnityOnDropMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

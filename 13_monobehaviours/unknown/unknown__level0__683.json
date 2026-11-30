@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24612175872
+ },
+ "m_Name": "",
+ "runRandomlyShader": {
+  "m_FileID": 2,
+  "m_PathID": 246
+ },
+ "randomWaveSpeed": 0.15000000596046448,
+ "timeout": 10.0,
+ "__script__": "unknown"
+}

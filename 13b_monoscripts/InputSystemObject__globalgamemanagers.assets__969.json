@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputSystemObject",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 8,
+  "bytes[1]": 226,
+  "bytes[2]": 68,
+  "bytes[3]": 107,
+  "bytes[4]": 101,
+  "bytes[5]": 210,
+  "bytes[6]": 218,
+  "bytes[7]": 118,
+  "bytes[8]": 0,
+  "bytes[9]": 198,
+  "bytes[10]": 187,
+  "bytes[11]": 221,
+  "bytes[12]": 54,
+  "bytes[13]": 222,
+  "bytes[14]": 14,
+  "bytes[15]": 86
+ },
+ "m_ClassName": "InputSystemObject",
+ "m_Namespace": "UnityEngine.InputSystem",
+ "m_AssemblyName": "Unity.InputSystem"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "BuildPartIcons",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 137,
+  "bytes[1]": 45,
+  "bytes[2]": 145,
+  "bytes[3]": 244,
+  "bytes[4]": 103,
+  "bytes[5]": 56,
+  "bytes[6]": 129,
+  "bytes[7]": 208,
+  "bytes[8]": 239,
+  "bytes[9]": 180,
+  "bytes[10]": 208,
+  "bytes[11]": 109,
+  "bytes[12]": 99,
+  "bytes[13]": 107,
+  "bytes[14]": 206,
+  "bytes[15]": 71
+ },
+ "m_ClassName": "BuildPartIcons",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

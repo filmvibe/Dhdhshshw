@@ -1,0 +1,25 @@
+{
+ "m_Name": "CommandService",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 221,
+  "bytes[1]": 30,
+  "bytes[2]": 188,
+  "bytes[3]": 10,
+  "bytes[4]": 104,
+  "bytes[5]": 88,
+  "bytes[6]": 220,
+  "bytes[7]": 5,
+  "bytes[8]": 220,
+  "bytes[9]": 134,
+  "bytes[10]": 110,
+  "bytes[11]": 187,
+  "bytes[12]": 111,
+  "bytes[13]": 255,
+  "bytes[14]": 203,
+  "bytes[15]": 130
+ },
+ "m_ClassName": "CommandService",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

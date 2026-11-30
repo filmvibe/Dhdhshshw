@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 11962155008
+ },
+ "m_Name": "DepthOcclusionRenderFeature",
+ "m_Active": 1,
+ "settings": {
+  "renderPassEvent": 300,
+  "depthOcclusionCompute": {
+   "m_FileID": 0,
+   "m_PathID": 104
+  },
+  "depthDownscalePercent": 4.0,
+  "debugDepth": 0,
+  "debugDepthShader": {
+   "m_FileID": 0,
+   "m_PathID": 81
+  }
+ },
+ "__script__": "unknown"
+}

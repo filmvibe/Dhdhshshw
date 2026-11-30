@@ -1,0 +1,25 @@
+{
+ "m_Name": "ColorCurves",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 92,
+  "bytes[1]": 42,
+  "bytes[2]": 90,
+  "bytes[3]": 244,
+  "bytes[4]": 101,
+  "bytes[5]": 142,
+  "bytes[6]": 222,
+  "bytes[7]": 137,
+  "bytes[8]": 109,
+  "bytes[9]": 7,
+  "bytes[10]": 42,
+  "bytes[11]": 138,
+  "bytes[12]": 100,
+  "bytes[13]": 29,
+  "bytes[14]": 112,
+  "bytes[15]": 110
+ },
+ "m_ClassName": "ColorCurves",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

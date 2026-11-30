@@ -1,0 +1,25 @@
+{
+ "m_Name": "Outline",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 32,
+  "bytes[1]": 161,
+  "bytes[2]": 32,
+  "bytes[3]": 229,
+  "bytes[4]": 90,
+  "bytes[5]": 211,
+  "bytes[6]": 171,
+  "bytes[7]": 101,
+  "bytes[8]": 85,
+  "bytes[9]": 99,
+  "bytes[10]": 40,
+  "bytes[11]": 213,
+  "bytes[12]": 253,
+  "bytes[13]": 131,
+  "bytes[14]": 9,
+  "bytes[15]": 221
+ },
+ "m_ClassName": "Outline",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

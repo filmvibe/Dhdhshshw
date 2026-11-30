@@ -1,0 +1,25 @@
+{
+ "m_Name": "BlockManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 23,
+  "bytes[1]": 179,
+  "bytes[2]": 194,
+  "bytes[3]": 19,
+  "bytes[4]": 238,
+  "bytes[5]": 129,
+  "bytes[6]": 23,
+  "bytes[7]": 122,
+  "bytes[8]": 81,
+  "bytes[9]": 79,
+  "bytes[10]": 102,
+  "bytes[11]": 234,
+  "bytes[12]": 152,
+  "bytes[13]": 242,
+  "bytes[14]": 199,
+  "bytes[15]": 191
+ },
+ "m_ClassName": "BlockManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

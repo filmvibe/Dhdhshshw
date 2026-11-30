@@ -1,0 +1,962 @@
+[
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 109.0,
+        "Z": -4.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 1.0,
+        "Y": 30.0,
+        "Z": 1.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 4.85,
+        "Y": -82.403,
+        "Z": 31.081,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -19.539,
+        "Y": -82.403,
+        "Z": 12.403,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 648.387,
+        "Y": 336.005,
+        "Z": -0.402,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -36.695,
+        "Y": 0.0,
+        "Z": -17.547,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -5.831,
+        "Y": -82.403,
+        "Z": 7.412,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.707
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.835
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.976
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.161
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.176
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.995
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.132,
+        "Y": 0.0,
+        "Z": 1.019,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.996
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.537
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.996
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.963
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.002,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.995
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.304
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.679
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.997
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.001,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.962
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.044
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.001,
+        "Scale_Y": 0.998,
+        "Scale_Z": 1.002,
+        "Rot_W": 0.99
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.057
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.761
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.997
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.998
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.145
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 0.998,
+        "Scale_Y": 1.004,
+        "Scale_Z": 0.998,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.988
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.995
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.002,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.902
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.99
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.996
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.93
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.998
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.004,
+        "Scale_Y": 0.991,
+        "Scale_Z": 1.004,
+        "Rot_W": 0.016
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.002,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.943
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.537
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.119
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.001,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.962
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.002,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.981
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.997
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.996
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.304
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.93
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.996
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.018,
+        "Scale_Y": 1.009,
+        "Scale_Z": 0.975,
+        "Rot_W": 0.843
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.998
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.956
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.551
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.995
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.997
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.008
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.005,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.579
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.057
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.119
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 0.984,
+        "Scale_Y": 1.033,
+        "Scale_Z": 0.984,
+        "Rot_W": 0.343
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.001,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.459
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 0.996,
+        "Scale_Y": 0.999,
+        "Scale_Z": 1.005,
+        "Rot_W": 0.885
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.145
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.001,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.106
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": -0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.599
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.888
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.651
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.999
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.997
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.001,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.097
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.997
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.001,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.097
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": -0.176
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.0,
+        "Y": -0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.599
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 1.0
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.998
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.99
+    },
+    {
+        "name": "Unknown_Object",
+        "X": 0.001,
+        "Y": 0.001,
+        "Z": -0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.962
+    },
+    {
+        "name": "Unknown_Object",
+        "X": -0.0,
+        "Y": 0.001,
+        "Z": 0.0,
+        "Scale_X": 1.0,
+        "Scale_Y": 1.0,
+        "Scale_Z": 1.0,
+        "Rot_W": 0.008
+    }
+]

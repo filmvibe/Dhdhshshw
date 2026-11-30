@@ -1,0 +1,25 @@
+{
+ "m_Name": "Image",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 221,
+  "bytes[1]": 157,
+  "bytes[2]": 218,
+  "bytes[3]": 29,
+  "bytes[4]": 253,
+  "bytes[5]": 57,
+  "bytes[6]": 230,
+  "bytes[7]": 5,
+  "bytes[8]": 196,
+  "bytes[9]": 158,
+  "bytes[10]": 114,
+  "bytes[11]": 0,
+  "bytes[12]": 51,
+  "bytes[13]": 66,
+  "bytes[14]": 239,
+  "bytes[15]": 93
+ },
+ "m_ClassName": "Image",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

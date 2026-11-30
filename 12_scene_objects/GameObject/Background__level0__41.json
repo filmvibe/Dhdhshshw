@@ -1,0 +1,44 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 423
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 360
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 560
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 559
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 558
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 474
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Background",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

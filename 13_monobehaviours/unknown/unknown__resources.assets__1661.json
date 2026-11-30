@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 78
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21474836480
+ },
+ "m_Name": "",
+ "colorDefault": {
+  "r": 0.800000011920929,
+  "g": 0.800000011920929,
+  "b": 0.800000011920929,
+  "a": 1.0
+ },
+ "colorSelected": {
+  "r": 0.25,
+  "g": 0.6499999761581421,
+  "b": 0.800000011920929,
+  "a": 1.0
+ },
+ "nextButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 1598
+ },
+ "previousButtonText": {
+  "m_FileID": 0,
+  "m_PathID": 1854
+ },
+ "nameLabel": {
+  "m_FileID": 0,
+  "m_PathID": 1541
+ },
+ "valueLabel": {
+  "m_FileID": 0,
+  "m_PathID": 1482
+ },
+ "__script__": "unknown"
+}

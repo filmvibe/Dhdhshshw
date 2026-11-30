@@ -1,0 +1,44 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 236
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 336
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 669
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 670
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 671
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 672
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "wolf_mama",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

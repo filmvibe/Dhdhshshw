@@ -1,0 +1,25 @@
+{
+ "m_Name": "FogRenderFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 186,
+  "bytes[1]": 80,
+  "bytes[2]": 137,
+  "bytes[3]": 121,
+  "bytes[4]": 201,
+  "bytes[5]": 178,
+  "bytes[6]": 131,
+  "bytes[7]": 43,
+  "bytes[8]": 22,
+  "bytes[9]": 118,
+  "bytes[10]": 92,
+  "bytes[11]": 249,
+  "bytes[12]": 3,
+  "bytes[13]": 180,
+  "bytes[14]": 97,
+  "bytes[15]": 96
+ },
+ "m_ClassName": "FogRenderFeature",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

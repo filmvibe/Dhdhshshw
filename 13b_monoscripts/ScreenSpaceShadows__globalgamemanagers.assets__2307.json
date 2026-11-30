@@ -1,0 +1,25 @@
+{
+ "m_Name": "ScreenSpaceShadows",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 184,
+  "bytes[1]": 16,
+  "bytes[2]": 223,
+  "bytes[3]": 210,
+  "bytes[4]": 108,
+  "bytes[5]": 6,
+  "bytes[6]": 17,
+  "bytes[7]": 97,
+  "bytes[8]": 169,
+  "bytes[9]": 128,
+  "bytes[10]": 249,
+  "bytes[11]": 169,
+  "bytes[12]": 86,
+  "bytes[13]": 249,
+  "bytes[14]": 161,
+  "bytes[15]": 22
+ },
+ "m_ClassName": "ScreenSpaceShadows",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

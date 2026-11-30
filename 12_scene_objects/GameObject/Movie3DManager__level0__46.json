@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 215
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 567
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "Movie3DManager",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

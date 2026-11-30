@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnDeselectMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 191,
+  "bytes[1]": 8,
+  "bytes[2]": 66,
+  "bytes[3]": 216,
+  "bytes[4]": 134,
+  "bytes[5]": 129,
+  "bytes[6]": 98,
+  "bytes[7]": 139,
+  "bytes[8]": 41,
+  "bytes[9]": 190,
+  "bytes[10]": 176,
+  "bytes[11]": 11,
+  "bytes[12]": 94,
+  "bytes[13]": 42,
+  "bytes[14]": 183,
+  "bytes[15]": 133
+ },
+ "m_ClassName": "UnityOnDeselectMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

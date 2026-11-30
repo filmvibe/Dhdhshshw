@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXBurstSpawner",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 198,
+  "bytes[1]": 211,
+  "bytes[2]": 99,
+  "bytes[3]": 50,
+  "bytes[4]": 180,
+  "bytes[5]": 251,
+  "bytes[6]": 34,
+  "bytes[7]": 85,
+  "bytes[8]": 197,
+  "bytes[9]": 255,
+  "bytes[10]": 188,
+  "bytes[11]": 147,
+  "bytes[12]": 176,
+  "bytes[13]": 37,
+  "bytes[14]": 41,
+  "bytes[15]": 6
+ },
+ "m_ClassName": "VFXBurstSpawner",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

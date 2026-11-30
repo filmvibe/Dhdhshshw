@@ -1,0 +1,25 @@
+{
+ "m_Name": "PostProcessData",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 63,
+  "bytes[1]": 211,
+  "bytes[2]": 167,
+  "bytes[3]": 78,
+  "bytes[4]": 16,
+  "bytes[5]": 205,
+  "bytes[6]": 253,
+  "bytes[7]": 69,
+  "bytes[8]": 101,
+  "bytes[9]": 136,
+  "bytes[10]": 145,
+  "bytes[11]": 223,
+  "bytes[12]": 255,
+  "bytes[13]": 194,
+  "bytes[14]": 122,
+  "bytes[15]": 144
+ },
+ "m_ClassName": "PostProcessData",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

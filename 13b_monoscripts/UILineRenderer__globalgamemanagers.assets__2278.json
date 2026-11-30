@@ -1,0 +1,25 @@
+{
+ "m_Name": "UILineRenderer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 251,
+  "bytes[1]": 182,
+  "bytes[2]": 6,
+  "bytes[3]": 83,
+  "bytes[4]": 19,
+  "bytes[5]": 24,
+  "bytes[6]": 216,
+  "bytes[7]": 207,
+  "bytes[8]": 254,
+  "bytes[9]": 174,
+  "bytes[10]": 151,
+  "bytes[11]": 49,
+  "bytes[12]": 80,
+  "bytes[13]": 251,
+  "bytes[14]": 242,
+  "bytes[15]": 205
+ },
+ "m_ClassName": "UILineRenderer",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

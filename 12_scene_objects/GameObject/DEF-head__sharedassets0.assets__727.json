@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1102
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 2001
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DEF-head",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "VectorImage",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 18,
+  "bytes[1]": 140,
+  "bytes[2]": 239,
+  "bytes[3]": 76,
+  "bytes[4]": 183,
+  "bytes[5]": 161,
+  "bytes[6]": 121,
+  "bytes[7]": 231,
+  "bytes[8]": 215,
+  "bytes[9]": 155,
+  "bytes[10]": 139,
+  "bytes[11]": 242,
+  "bytes[12]": 255,
+  "bytes[13]": 54,
+  "bytes[14]": 159,
+  "bytes[15]": 138
+ },
+ "m_ClassName": "VectorImage",
+ "m_Namespace": "UnityEngine.UIElements",
+ "m_AssemblyName": "UnityEngine"
+}

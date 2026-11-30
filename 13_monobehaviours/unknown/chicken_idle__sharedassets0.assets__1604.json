@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "chicken_idle",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 435
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 341
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 476
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 351
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 502
+  }
+ ],
+ "phonemes": "a",
+ "phonemeFramerate": 5,
+ "pitchRandom": 0.20000000298023224,
+ "volume": 1.0,
+ "__script__": "unknown"
+}

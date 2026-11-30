@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1378
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1256
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1956
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Desc",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

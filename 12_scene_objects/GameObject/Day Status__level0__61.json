@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 437
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 584
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 585
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Day Status",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

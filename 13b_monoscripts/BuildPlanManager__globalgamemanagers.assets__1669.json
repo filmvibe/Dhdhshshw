@@ -1,0 +1,25 @@
+{
+ "m_Name": "BuildPlanManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 12,
+  "bytes[1]": 240,
+  "bytes[2]": 158,
+  "bytes[3]": 75,
+  "bytes[4]": 38,
+  "bytes[5]": 185,
+  "bytes[6]": 74,
+  "bytes[7]": 139,
+  "bytes[8]": 93,
+  "bytes[9]": 250,
+  "bytes[10]": 4,
+  "bytes[11]": 98,
+  "bytes[12]": 7,
+  "bytes[13]": 2,
+  "bytes[14]": 174,
+  "bytes[15]": 246
+ },
+ "m_ClassName": "BuildPlanManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

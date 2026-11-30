@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1394
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1299
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1984
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Item Checkmark",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

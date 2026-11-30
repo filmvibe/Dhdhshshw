@@ -1,0 +1,25 @@
+{
+ "m_Name": "TextContainer",
+ "m_ExecutionOrder": -110,
+ "m_PropertiesHash": {
+  "bytes[0]": 139,
+  "bytes[1]": 188,
+  "bytes[2]": 233,
+  "bytes[3]": 147,
+  "bytes[4]": 47,
+  "bytes[5]": 103,
+  "bytes[6]": 173,
+  "bytes[7]": 142,
+  "bytes[8]": 127,
+  "bytes[9]": 78,
+  "bytes[10]": 239,
+  "bytes[11]": 236,
+  "bytes[12]": 135,
+  "bytes[13]": 128,
+  "bytes[14]": 15,
+  "bytes[15]": 148
+ },
+ "m_ClassName": "TextContainer",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

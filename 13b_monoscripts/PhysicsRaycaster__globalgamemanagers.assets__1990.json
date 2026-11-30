@@ -1,0 +1,25 @@
+{
+ "m_Name": "PhysicsRaycaster",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 112,
+  "bytes[1]": 83,
+  "bytes[2]": 227,
+  "bytes[3]": 5,
+  "bytes[4]": 205,
+  "bytes[5]": 193,
+  "bytes[6]": 235,
+  "bytes[7]": 86,
+  "bytes[8]": 15,
+  "bytes[9]": 76,
+  "bytes[10]": 59,
+  "bytes[11]": 228,
+  "bytes[12]": 157,
+  "bytes[13]": 59,
+  "bytes[14]": 81,
+  "bytes[15]": 54
+ },
+ "m_ClassName": "PhysicsRaycaster",
+ "m_Namespace": "UnityEngine.EventSystems",
+ "m_AssemblyName": "UnityEngine.UI"
+}

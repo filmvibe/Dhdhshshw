@@ -1,0 +1,25 @@
+{
+ "m_Name": "ContentSizeFitter",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 212,
+  "bytes[1]": 26,
+  "bytes[2]": 185,
+  "bytes[3]": 181,
+  "bytes[4]": 234,
+  "bytes[5]": 146,
+  "bytes[6]": 71,
+  "bytes[7]": 79,
+  "bytes[8]": 156,
+  "bytes[9]": 10,
+  "bytes[10]": 105,
+  "bytes[11]": 55,
+  "bytes[12]": 160,
+  "bytes[13]": 96,
+  "bytes[14]": 124,
+  "bytes[15]": 225
+ },
+ "m_ClassName": "ContentSizeFitter",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

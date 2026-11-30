@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1479
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1311
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1890
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1867
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Template",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

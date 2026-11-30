@@ -1,0 +1,25 @@
+{
+ "m_Name": "LoopAndDelay",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 97,
+  "bytes[1]": 38,
+  "bytes[2]": 138,
+  "bytes[3]": 181,
+  "bytes[4]": 146,
+  "bytes[5]": 69,
+  "bytes[6]": 58,
+  "bytes[7]": 137,
+  "bytes[8]": 56,
+  "bytes[9]": 136,
+  "bytes[10]": 251,
+  "bytes[11]": 8,
+  "bytes[12]": 248,
+  "bytes[13]": 66,
+  "bytes[14]": 140,
+  "bytes[15]": 63
+ },
+ "m_ClassName": "LoopAndDelay",
+ "m_Namespace": "UnityEngine.VFX",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

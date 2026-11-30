@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1095
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1194
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1177
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1847
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "rt_boar_tied_up",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

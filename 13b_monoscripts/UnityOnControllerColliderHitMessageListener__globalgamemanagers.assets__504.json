@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnControllerColliderHitMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 230,
+  "bytes[1]": 248,
+  "bytes[2]": 51,
+  "bytes[3]": 60,
+  "bytes[4]": 200,
+  "bytes[5]": 168,
+  "bytes[6]": 0,
+  "bytes[7]": 226,
+  "bytes[8]": 134,
+  "bytes[9]": 104,
+  "bytes[10]": 112,
+  "bytes[11]": 165,
+  "bytes[12]": 239,
+  "bytes[13]": 126,
+  "bytes[14]": 252,
+  "bytes[15]": 53
+ },
+ "m_ClassName": "UnityOnControllerColliderHitMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

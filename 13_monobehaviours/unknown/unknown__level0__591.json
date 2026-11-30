@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 66
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26189234176
+ },
+ "m_Name": "",
+ "thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 578
+ },
+ "progressText": {
+  "m_FileID": 0,
+  "m_PathID": 488
+ },
+ "checkmark": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "__script__": "unknown"
+}

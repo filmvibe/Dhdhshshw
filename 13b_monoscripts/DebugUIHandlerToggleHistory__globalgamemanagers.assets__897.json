@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerToggleHistory",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 83,
+  "bytes[1]": 130,
+  "bytes[2]": 21,
+  "bytes[3]": 100,
+  "bytes[4]": 9,
+  "bytes[5]": 215,
+  "bytes[6]": 196,
+  "bytes[7]": 98,
+  "bytes[8]": 198,
+  "bytes[9]": 120,
+  "bytes[10]": 34,
+  "bytes[11]": 165,
+  "bytes[12]": 238,
+  "bytes[13]": 141,
+  "bytes[14]": 108,
+  "bytes[15]": 133
+ },
+ "m_ClassName": "DebugUIHandlerToggleHistory",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

@@ -1,0 +1,44 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1431
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1288
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1837
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1777
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1720
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1977
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Accept",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

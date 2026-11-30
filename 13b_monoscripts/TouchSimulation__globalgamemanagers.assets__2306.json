@@ -1,0 +1,25 @@
+{
+ "m_Name": "TouchSimulation",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 188,
+  "bytes[1]": 117,
+  "bytes[2]": 146,
+  "bytes[3]": 107,
+  "bytes[4]": 253,
+  "bytes[5]": 54,
+  "bytes[6]": 9,
+  "bytes[7]": 117,
+  "bytes[8]": 127,
+  "bytes[9]": 123,
+  "bytes[10]": 243,
+  "bytes[11]": 63,
+  "bytes[12]": 247,
+  "bytes[13]": 102,
+  "bytes[14]": 240,
+  "bytes[15]": 38
+ },
+ "m_ClassName": "TouchSimulation",
+ "m_Namespace": "UnityEngine.InputSystem.EnhancedTouch",
+ "m_AssemblyName": "Unity.InputSystem"
+}

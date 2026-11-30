@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 885
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1422
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1534
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 587
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1427
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Content",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

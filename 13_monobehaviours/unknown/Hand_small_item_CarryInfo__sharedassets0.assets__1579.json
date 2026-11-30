@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24310185984
+ },
+ "m_Name": "Hand_small_item_CarryInfo",
+ "localPosition": {
+  "x": 0.0,
+  "y": -0.20000000298023224,
+  "z": 0.800000011920929
+ },
+ "localEulerAngles": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "scaleLocalXByAspectRatio": 0,
+ "__script__": "unknown"
+}

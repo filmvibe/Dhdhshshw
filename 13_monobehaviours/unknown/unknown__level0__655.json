@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 92
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19058917376
+ },
+ "m_Name": "",
+ "sleepTime": 14.0,
+ "missingChildPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 933
+ },
+ "hungryChildPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 934
+ },
+ "angryPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 692
+ },
+ "happyChildPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "__script__": "unknown"
+}

@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 951
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 863
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1547
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1415
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1503
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUIPersistentCanvas",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

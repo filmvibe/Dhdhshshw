@@ -1,0 +1,80 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 228
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 675
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 678
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 676
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 677
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 682
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 679
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 680
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 681
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 683
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 685
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 684
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "Behaviors",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

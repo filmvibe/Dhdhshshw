@@ -1,0 +1,100 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41506832384
+ },
+ "m_Name": "bp_wood_gate_open",
+ "displayName": "Wood Gate",
+ "meshMaterials": [
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 154
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 24
+   }
+  }
+ ],
+ "collisionShapes": [
+  {
+   "m00": 0.12000002712011337,
+   "m10": 0.0,
+   "m20": 0.0,
+   "m30": 0.060000013560056686,
+   "m01": 0.0,
+   "m11": 1.001882791519165,
+   "m21": 0.0,
+   "m31": 0.5009413957595825,
+   "m02": 0.0,
+   "m12": 0.0,
+   "m22": 0.8398880362510681,
+   "m32": -0.3799440562725067,
+   "m03": 0.0,
+   "m13": 0.0,
+   "m23": 0.0,
+   "m33": 1.0
+  },
+  {
+   "m00": 0.12000000476837158,
+   "m10": 0.0,
+   "m20": 0.0,
+   "m30": 0.9399999976158142,
+   "m01": 0.0,
+   "m11": 0.9994038939476013,
+   "m21": 0.0,
+   "m31": 0.49970200657844543,
+   "m02": 0.0,
+   "m12": 0.0,
+   "m22": 0.07999992370605469,
+   "m32": -3.725290298461914e-08,
+   "m03": 0.0,
+   "m13": 0.0,
+   "m23": 0.0,
+   "m33": 1.0
+  }
+ ],
+ "navPrevents": [
+  {
+   "cell": {
+    "x": -1,
+    "y": 0,
+    "z": -1
+   },
+   "side": 1
+  }
+ ],
+ "mask": 0,
+ "platformAttributes": 1,
+ "logicManager": 2,
+ "hideFromBlueprintTool": 1,
+ "stationTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "clearTerrainCells": [],
+ "placementStyle": 2,
+ "allowYOffsetPlacement": 0,
+ "allowXZOffsetPlacement": 1,
+ "rigidTransformPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "constructionRequirements": [
+  {
+   "req": 3,
+   "amount": 1
+  }
+ ],
+ "thumbnailAsset": {
+  "m_FileID": 0,
+  "m_PathID": 134
+ },
+ "__script__": "unknown"
+}

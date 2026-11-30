@@ -1,0 +1,25 @@
+{
+ "m_Name": "RigidWorldCanvas",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 126,
+  "bytes[1]": 177,
+  "bytes[2]": 187,
+  "bytes[3]": 249,
+  "bytes[4]": 83,
+  "bytes[5]": 248,
+  "bytes[6]": 208,
+  "bytes[7]": 181,
+  "bytes[8]": 133,
+  "bytes[9]": 231,
+  "bytes[10]": 217,
+  "bytes[11]": 243,
+  "bytes[12]": 231,
+  "bytes[13]": 176,
+  "bytes[14]": 175,
+  "bytes[15]": 222
+ },
+ "m_ClassName": "RigidWorldCanvas",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

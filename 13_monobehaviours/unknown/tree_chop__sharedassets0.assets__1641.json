@@ -1,0 +1,31 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "tree_chop",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 444
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 518
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 327
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 5,
+ "pitchRandom": 0.20000000298023224,
+ "volume": 0.30000001192092896,
+ "__script__": "unknown"
+}

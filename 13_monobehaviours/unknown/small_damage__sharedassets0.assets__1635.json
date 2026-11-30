@@ -1,0 +1,23 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "small_damage",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 452
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 1,
+ "pitchRandom": 0.30000001192092896,
+ "volume": 1.0,
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "SetSpawnTime",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 242,
+  "bytes[1]": 148,
+  "bytes[2]": 187,
+  "bytes[3]": 66,
+  "bytes[4]": 210,
+  "bytes[5]": 55,
+  "bytes[6]": 255,
+  "bytes[7]": 63,
+  "bytes[8]": 40,
+  "bytes[9]": 46,
+  "bytes[10]": 134,
+  "bytes[11]": 82,
+  "bytes[12]": 201,
+  "bytes[13]": 247,
+  "bytes[14]": 180,
+  "bytes[15]": 117
+ },
+ "m_ClassName": "SetSpawnTime",
+ "m_Namespace": "UnityEngine.VFX",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

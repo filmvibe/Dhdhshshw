@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 11626610688
+ },
+ "m_Name": "",
+ "proximityShader": {
+  "m_FileID": 2,
+  "m_PathID": 268
+ },
+ "updateFrequency": 0.75,
+ "characterSampleRadius": 4.0,
+ "debugSamples": 1,
+ "__script__": "unknown"
+}

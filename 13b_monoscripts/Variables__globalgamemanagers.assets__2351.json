@@ -1,0 +1,25 @@
+{
+ "m_Name": "Variables",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 44,
+  "bytes[1]": 88,
+  "bytes[2]": 58,
+  "bytes[3]": 208,
+  "bytes[4]": 172,
+  "bytes[5]": 133,
+  "bytes[6]": 208,
+  "bytes[7]": 62,
+  "bytes[8]": 135,
+  "bytes[9]": 0,
+  "bytes[10]": 221,
+  "bytes[11]": 5,
+  "bytes[12]": 253,
+  "bytes[13]": 203,
+  "bytes[14]": 70,
+  "bytes[15]": 203
+ },
+ "m_ClassName": "Variables",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

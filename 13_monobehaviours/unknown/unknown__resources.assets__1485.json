@@ -1,0 +1,215 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 54
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20921188352
+ },
+ "m_Name": "",
+ "panelPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 939
+ },
+ "prefabs": [
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Value, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 977
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+BoolField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 889
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+IntField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 974
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+UIntField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 978
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+FloatField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 976
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+EnumField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 904
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Button, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 937
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Foldout, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 880
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+ColorField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 958
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Vector2Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 898
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Vector3Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 887
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Vector4Field, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 922
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+VBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 940
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+HBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 970
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Container, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 911
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+BitField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1236
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+HistoryBoolField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 869
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+HistoryEnumField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1348
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Table, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 911
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+Table+Row, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 881
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+MessageBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 879
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+ProgressBarValue, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 975
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+ValueTuple, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 972
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+ObjectField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 973
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+ObjectListField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 905
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+ObjectPopupField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1166
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+RuntimeDebugShadersMessageBox, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 879
+   }
+  },
+  {
+   "type": "UnityEngine.Rendering.DebugUI+RenderingLayerField, Unity.RenderPipelines.Core.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 1237
+   }
+  }
+ ],
+ "__script__": "unknown"
+}

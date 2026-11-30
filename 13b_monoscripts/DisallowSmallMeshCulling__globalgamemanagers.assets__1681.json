@@ -1,0 +1,25 @@
+{
+ "m_Name": "DisallowSmallMeshCulling",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 109,
+  "bytes[1]": 151,
+  "bytes[2]": 16,
+  "bytes[3]": 69,
+  "bytes[4]": 248,
+  "bytes[5]": 230,
+  "bytes[6]": 125,
+  "bytes[7]": 239,
+  "bytes[8]": 116,
+  "bytes[9]": 48,
+  "bytes[10]": 208,
+  "bytes[11]": 182,
+  "bytes[12]": 243,
+  "bytes[13]": 203,
+  "bytes[14]": 7,
+  "bytes[15]": 0
+ },
+ "m_ClassName": "DisallowSmallMeshCulling",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.GPUDriven.Runtime"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnScrollMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 215,
+  "bytes[1]": 200,
+  "bytes[2]": 9,
+  "bytes[3]": 37,
+  "bytes[4]": 17,
+  "bytes[5]": 6,
+  "bytes[6]": 62,
+  "bytes[7]": 13,
+  "bytes[8]": 174,
+  "bytes[9]": 129,
+  "bytes[10]": 6,
+  "bytes[11]": 191,
+  "bytes[12]": 200,
+  "bytes[13]": 237,
+  "bytes[14]": 99,
+  "bytes[15]": 221
+ },
+ "m_ClassName": "UnityOnScrollMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

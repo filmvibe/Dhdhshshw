@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerRenderingLayerField",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 176,
+  "bytes[1]": 145,
+  "bytes[2]": 223,
+  "bytes[3]": 29,
+  "bytes[4]": 90,
+  "bytes[5]": 114,
+  "bytes[6]": 101,
+  "bytes[7]": 12,
+  "bytes[8]": 14,
+  "bytes[9]": 160,
+  "bytes[10]": 18,
+  "bytes[11]": 171,
+  "bytes[12]": 48,
+  "bytes[13]": 64,
+  "bytes[14]": 176,
+  "bytes[15]": 107
+ },
+ "m_ClassName": "DebugUIHandlerRenderingLayerField",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

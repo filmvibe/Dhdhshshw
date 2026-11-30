@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1066
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1204
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1740
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "wolf_girl",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

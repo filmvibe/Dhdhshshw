@@ -1,0 +1,21 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7163871232
+ },
+ "m_Name": "",
+ "constructionAnimStartRot": -10.0,
+ "constructionAnimEndRot": 60.0,
+ "constructionAnimDuration": 0.10000000149011612,
+ "constructionReleaseDuration": 0.30000001192092896,
+ "removeBuildPartSound": {
+  "m_FileID": 2,
+  "m_PathID": 1659
+ },
+ "__script__": "unknown"
+}

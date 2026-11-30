@@ -1,0 +1,25 @@
+{
+ "m_Name": "ChildGrowthAnimation",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 115,
+  "bytes[1]": 69,
+  "bytes[2]": 94,
+  "bytes[3]": 214,
+  "bytes[4]": 114,
+  "bytes[5]": 208,
+  "bytes[6]": 56,
+  "bytes[7]": 93,
+  "bytes[8]": 44,
+  "bytes[9]": 164,
+  "bytes[10]": 220,
+  "bytes[11]": 64,
+  "bytes[12]": 168,
+  "bytes[13]": 16,
+  "bytes[14]": 52,
+  "bytes[15]": 33
+ },
+ "m_ClassName": "ChildGrowthAnimation",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

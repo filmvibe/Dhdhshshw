@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 80
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3137339392
+ },
+ "m_Name": "",
+ "messageContainer": {
+  "m_FileID": 0,
+  "m_PathID": 23
+ },
+ "message": {
+  "m_FileID": 0,
+  "m_PathID": 488
+ },
+ "miniTitle": {
+  "m_FileID": 0,
+  "m_PathID": 500
+ },
+ "sprite": {
+  "m_FileID": 0,
+  "m_PathID": 578
+ },
+ "key_held_text": {
+  "m_FileID": 0,
+  "m_PathID": 506
+ },
+ "key_text": {
+  "m_FileID": 0,
+  "m_PathID": 501
+ },
+ "tutorialData": {
+  "m_FileID": 2,
+  "m_PathID": 1590
+ },
+ "__script__": "unknown"
+}

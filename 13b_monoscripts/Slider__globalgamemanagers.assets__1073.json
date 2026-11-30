@@ -1,0 +1,25 @@
+{
+ "m_Name": "Slider",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 83,
+  "bytes[1]": 227,
+  "bytes[2]": 41,
+  "bytes[3]": 132,
+  "bytes[4]": 14,
+  "bytes[5]": 109,
+  "bytes[6]": 3,
+  "bytes[7]": 174,
+  "bytes[8]": 190,
+  "bytes[9]": 199,
+  "bytes[10]": 102,
+  "bytes[11]": 35,
+  "bytes[12]": 195,
+  "bytes[13]": 176,
+  "bytes[14]": 84,
+  "bytes[15]": 219
+ },
+ "m_ClassName": "Slider",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

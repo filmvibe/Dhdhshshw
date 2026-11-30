@@ -1,0 +1,77 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39929774080
+ },
+ "m_Name": "",
+ "camera": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "playerController": {
+  "m_FileID": 0,
+  "m_PathID": 547
+ },
+ "farMaxDistance": 50.0,
+ "handSlot": {
+  "carryInfo": {
+   "m_FileID": 2,
+   "m_PathID": 1577
+  },
+  "activeInstance": {
+   "stableIndex": 65535
+  },
+  "activeRigid": {
+   "m_FileID": 0,
+   "m_PathID": 0
+  },
+  "mirrorCarryInfo": 0
+ },
+ "carrySlots": [
+  {
+   "carryInfo": {
+    "m_FileID": 2,
+    "m_PathID": 1580
+   },
+   "activeInstance": {
+    "stableIndex": 65535
+   },
+   "activeRigid": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "mirrorCarryInfo": 1
+  },
+  {
+   "carryInfo": {
+    "m_FileID": 2,
+    "m_PathID": 1580
+   },
+   "activeInstance": {
+    "stableIndex": 65535
+   },
+   "activeRigid": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "mirrorCarryInfo": 0
+  }
+ ],
+ "grabQueryFrequency": 30.0,
+ "grabFactionFilter": 5,
+ "grabbedMotionSetIndex": 2,
+ "carryLerpDuration": 0.20000000298023224,
+ "pullbackStartDuration": 0.20000000298023224,
+ "fullPullbackDuration": 0.800000011920929,
+ "maxThrowSpeed": 8.0,
+ "throwFOVMultiplier": 1.100000023841858,
+ "rigidPullStrength": 10000.0,
+ "rigidPullDamping": 100.0,
+ "rigidPullBreakForce": 10000.0,
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnCancelMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 150,
+  "bytes[1]": 231,
+  "bytes[2]": 188,
+  "bytes[3]": 253,
+  "bytes[4]": 45,
+  "bytes[5]": 7,
+  "bytes[6]": 41,
+  "bytes[7]": 146,
+  "bytes[8]": 218,
+  "bytes[9]": 182,
+  "bytes[10]": 74,
+  "bytes[11]": 196,
+  "bytes[12]": 64,
+  "bytes[13]": 88,
+  "bytes[14]": 185,
+  "bytes[15]": 48
+ },
+ "m_ClassName": "UnityOnCancelMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

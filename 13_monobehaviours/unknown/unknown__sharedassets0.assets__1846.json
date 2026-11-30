@@ -1,0 +1,14 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 779
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41406169088
+ },
+ "m_Name": "",
+ "blinkingInterval": 0.4000000059604645,
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "PatreonServices",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 244,
+  "bytes[1]": 237,
+  "bytes[2]": 67,
+  "bytes[3]": 190,
+  "bytes[4]": 25,
+  "bytes[5]": 78,
+  "bytes[6]": 93,
+  "bytes[7]": 216,
+  "bytes[8]": 68,
+  "bytes[9]": 192,
+  "bytes[10]": 207,
+  "bytes[11]": 222,
+  "bytes[12]": 222,
+  "bytes[13]": 44,
+  "bytes[14]": 169,
+  "bytes[15]": 46
+ },
+ "m_ClassName": "PatreonServices",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

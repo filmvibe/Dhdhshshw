@@ -1,0 +1,25 @@
+{
+ "m_Name": "StateMachine",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 179,
+  "bytes[1]": 12,
+  "bytes[2]": 134,
+  "bytes[3]": 53,
+  "bytes[4]": 70,
+  "bytes[5]": 46,
+  "bytes[6]": 102,
+  "bytes[7]": 172,
+  "bytes[8]": 32,
+  "bytes[9]": 244,
+  "bytes[10]": 36,
+  "bytes[11]": 17,
+  "bytes[12]": 6,
+  "bytes[13]": 17,
+  "bytes[14]": 159,
+  "bytes[15]": 119
+ },
+ "m_ClassName": "StateMachine",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.State"
+}

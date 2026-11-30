@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATCharacterProximityBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 150,
+  "bytes[1]": 164,
+  "bytes[2]": 246,
+  "bytes[3]": 21,
+  "bytes[4]": 85,
+  "bytes[5]": 248,
+  "bytes[6]": 16,
+  "bytes[7]": 2,
+  "bytes[8]": 188,
+  "bytes[9]": 1,
+  "bytes[10]": 26,
+  "bytes[11]": 136,
+  "bytes[12]": 70,
+  "bytes[13]": 246,
+  "bytes[14]": 116,
+  "bytes[15]": 174
+ },
+ "m_ClassName": "GATCharacterProximityBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

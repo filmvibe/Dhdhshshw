@@ -1,0 +1,25 @@
+{
+ "m_Name": "SceneRenderPipeline",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 254,
+  "bytes[1]": 10,
+  "bytes[2]": 7,
+  "bytes[3]": 45,
+  "bytes[4]": 189,
+  "bytes[5]": 203,
+  "bytes[6]": 202,
+  "bytes[7]": 52,
+  "bytes[8]": 213,
+  "bytes[9]": 0,
+  "bytes[10]": 60,
+  "bytes[11]": 82,
+  "bytes[12]": 153,
+  "bytes[13]": 222,
+  "bytes[14]": 58,
+  "bytes[15]": 175
+ },
+ "m_ClassName": "SceneRenderPipeline",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

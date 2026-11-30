@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3204448256
+ },
+ "m_Name": "",
+ "chunkChangeListener": {
+  "m_FileID": 0,
+  "m_PathID": 536
+ },
+ "rainMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 53
+ },
+ "rainyChance": 0.20000000298023224,
+ "dropsPerCell": 1,
+ "rainTopDistance": 20.0,
+ "rainBottomDistance": 15.0,
+ "rainSkyOverride": {
+  "m_FileID": 2,
+  "m_PathID": 1589
+ },
+ "weatherAmbienceLoop": {
+  "m_FileID": 0,
+  "m_PathID": 331
+ },
+ "rainOutdoors": {
+  "m_FileID": 2,
+  "m_PathID": 401
+ },
+ "weatherBlendDuration": 2.0,
+ "enableFlashFloods": 0,
+ "flashFloodMinInterval": 30.0,
+ "flashFloodMaxInterval": 60.0,
+ "flashFloodWaterSize": 15000,
+ "flashFloodHeightSamples": 20,
+ "minLightningInterval": 5.0,
+ "maxLightningInterval": 30.0,
+ "chanceForConsecutiveLightning": 0.5,
+ "consecutiveLightningDistanceOffset": 100.0,
+ "minLightningDuration": 0.20000000298023224,
+ "maxLightningDuration": 0.800000011920929,
+ "maxLightningXZDistance": 800.0,
+ "minLightningSize": 30.0,
+ "maxLightningSize": 150.0,
+ "lightningNoiseFrequency": 32.0,
+ "lightningNoiseAmplitude": 30.0,
+ "lightningAmbientAdd": {
+  "r": 0.005851716734468937,
+  "g": 0.005851716734468937,
+  "b": 0.005851716734468937,
+  "a": 1.0
+ },
+ "lightningScareXZDist": 300.0,
+ "thunderDistant": {
+  "m_FileID": 2,
+  "m_PathID": 1639
+ },
+ "thunderClose": {
+  "m_FileID": 2,
+  "m_PathID": 1640
+ },
+ "__script__": "unknown"
+}

@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 22850568192
+ },
+ "m_Name": "",
+ "utilitiesShader": {
+  "m_FileID": 2,
+  "m_PathID": 259
+ },
+ "smallDamageAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1635
+ },
+ "extractCellsPackedShader": {
+  "m_FileID": 2,
+  "m_PathID": 256
+ },
+ "setGroupIndicesComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 286
+ },
+ "__script__": "unknown"
+}

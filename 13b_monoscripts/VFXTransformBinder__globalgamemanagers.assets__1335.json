@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXTransformBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 174,
+  "bytes[1]": 240,
+  "bytes[2]": 208,
+  "bytes[3]": 136,
+  "bytes[4]": 90,
+  "bytes[5]": 3,
+  "bytes[6]": 248,
+  "bytes[7]": 248,
+  "bytes[8]": 94,
+  "bytes[9]": 139,
+  "bytes[10]": 255,
+  "bytes[11]": 144,
+  "bytes[12]": 38,
+  "bytes[13]": 245,
+  "bytes[14]": 66,
+  "bytes[15]": 223
+ },
+ "m_ClassName": "VFXTransformBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

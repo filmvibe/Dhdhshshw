@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnInputFieldEndEditMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 226,
+  "bytes[1]": 61,
+  "bytes[2]": 34,
+  "bytes[3]": 16,
+  "bytes[4]": 112,
+  "bytes[5]": 30,
+  "bytes[6]": 52,
+  "bytes[7]": 230,
+  "bytes[8]": 133,
+  "bytes[9]": 0,
+  "bytes[10]": 35,
+  "bytes[11]": 202,
+  "bytes[12]": 190,
+  "bytes[13]": 85,
+  "bytes[14]": 76,
+  "bytes[15]": 31
+ },
+ "m_ClassName": "UnityOnInputFieldEndEditMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "CharacterVoice",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 240,
+  "bytes[1]": 5,
+  "bytes[2]": 161,
+  "bytes[3]": 225,
+  "bytes[4]": 57,
+  "bytes[5]": 228,
+  "bytes[6]": 38,
+  "bytes[7]": 134,
+  "bytes[8]": 200,
+  "bytes[9]": 253,
+  "bytes[10]": 144,
+  "bytes[11]": 185,
+  "bytes[12]": 64,
+  "bytes[13]": 144,
+  "bytes[14]": 234,
+  "bytes[15]": 93
+ },
+ "m_ClassName": "CharacterVoice",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnSelectMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 67,
+  "bytes[1]": 235,
+  "bytes[2]": 217,
+  "bytes[3]": 69,
+  "bytes[4]": 176,
+  "bytes[5]": 75,
+  "bytes[6]": 206,
+  "bytes[7]": 211,
+  "bytes[8]": 118,
+  "bytes[9]": 199,
+  "bytes[10]": 145,
+  "bytes[11]": 65,
+  "bytes[12]": 28,
+  "bytes[13]": 245,
+  "bytes[14]": 162,
+  "bytes[15]": 137
+ },
+ "m_ClassName": "UnityOnSelectMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

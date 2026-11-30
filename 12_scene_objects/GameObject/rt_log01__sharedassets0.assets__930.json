@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1140
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1190
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1182
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1920
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "rt_log01",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

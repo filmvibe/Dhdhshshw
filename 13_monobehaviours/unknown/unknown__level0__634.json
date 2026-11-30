@@ -1,0 +1,53 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15183380480
+ },
+ "m_Name": "",
+ "spawnTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1600
+ },
+ "playerTemplate": {
+  "m_FileID": 2,
+  "m_PathID": 1594
+ },
+ "seed": 0,
+ "childCountStart": 3,
+ "childGrowthMult": 0.5,
+ "radius": 8,
+ "navManager": {
+  "m_FileID": 0,
+  "m_PathID": 640
+ },
+ "heightfield": {
+  "m_FileID": 0,
+  "m_PathID": 641
+ },
+ "childGrowthAnimationPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 1873
+ },
+ "childGrowthUIParent": {
+  "m_FileID": 0,
+  "m_PathID": 472
+ },
+ "lightManager": {
+  "m_FileID": 0,
+  "m_PathID": 636
+ },
+ "heightfieldTexture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "effectsTexture": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "__script__": "unknown"
+}

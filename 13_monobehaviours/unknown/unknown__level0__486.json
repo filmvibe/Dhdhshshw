@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 71
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 20887633920
+ },
+ "m_Name": "",
+ "m_FirstSelected": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_sendNavigationEvents": 1,
+ "m_DragThreshold": 10,
+ "__script__": "unknown"
+}

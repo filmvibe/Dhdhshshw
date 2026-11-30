@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_SelectionCaret",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 59,
+  "bytes[1]": 82,
+  "bytes[2]": 99,
+  "bytes[3]": 169,
+  "bytes[4]": 139,
+  "bytes[5]": 204,
+  "bytes[6]": 113,
+  "bytes[7]": 217,
+  "bytes[8]": 169,
+  "bytes[9]": 209,
+  "bytes[10]": 215,
+  "bytes[11]": 138,
+  "bytes[12]": 49,
+  "bytes[13]": 179,
+  "bytes[14]": 76,
+  "bytes[15]": 237
+ },
+ "m_ClassName": "TMP_SelectionCaret",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

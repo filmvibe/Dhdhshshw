@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATSharedCollisionsBerserkBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 223,
+  "bytes[1]": 196,
+  "bytes[2]": 252,
+  "bytes[3]": 236,
+  "bytes[4]": 134,
+  "bytes[5]": 169,
+  "bytes[6]": 89,
+  "bytes[7]": 107,
+  "bytes[8]": 242,
+  "bytes[9]": 44,
+  "bytes[10]": 254,
+  "bytes[11]": 17,
+  "bytes[12]": 154,
+  "bytes[13]": 129,
+  "bytes[14]": 21,
+  "bytes[15]": 92
+ },
+ "m_ClassName": "GATSharedCollisionsBerserkBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

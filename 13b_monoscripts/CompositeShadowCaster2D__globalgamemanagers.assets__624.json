@@ -1,0 +1,25 @@
+{
+ "m_Name": "CompositeShadowCaster2D",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 100,
+  "bytes[1]": 117,
+  "bytes[2]": 108,
+  "bytes[3]": 238,
+  "bytes[4]": 33,
+  "bytes[5]": 144,
+  "bytes[6]": 154,
+  "bytes[7]": 122,
+  "bytes[8]": 69,
+  "bytes[9]": 157,
+  "bytes[10]": 94,
+  "bytes[11]": 5,
+  "bytes[12]": 132,
+  "bytes[13]": 75,
+  "bytes[14]": 170,
+  "bytes[15]": 151
+ },
+ "m_ClassName": "CompositeShadowCaster2D",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.2D.Runtime"
+}

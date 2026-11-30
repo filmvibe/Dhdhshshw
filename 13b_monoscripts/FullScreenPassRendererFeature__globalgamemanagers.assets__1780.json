@@ -1,0 +1,25 @@
+{
+ "m_Name": "FullScreenPassRendererFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 100,
+  "bytes[1]": 120,
+  "bytes[2]": 210,
+  "bytes[3]": 210,
+  "bytes[4]": 106,
+  "bytes[5]": 246,
+  "bytes[6]": 7,
+  "bytes[7]": 164,
+  "bytes[8]": 24,
+  "bytes[9]": 98,
+  "bytes[10]": 62,
+  "bytes[11]": 76,
+  "bytes[12]": 141,
+  "bytes[13]": 188,
+  "bytes[14]": 227,
+  "bytes[15]": 198
+ },
+ "m_ClassName": "FullScreenPassRendererFeature",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

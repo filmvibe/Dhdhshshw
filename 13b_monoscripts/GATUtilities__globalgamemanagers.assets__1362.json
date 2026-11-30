@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATUtilities",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 231,
+  "bytes[1]": 245,
+  "bytes[2]": 246,
+  "bytes[3]": 35,
+  "bytes[4]": 36,
+  "bytes[5]": 119,
+  "bytes[6]": 251,
+  "bytes[7]": 107,
+  "bytes[8]": 28,
+  "bytes[9]": 45,
+  "bytes[10]": 99,
+  "bytes[11]": 168,
+  "bytes[12]": 181,
+  "bytes[13]": 5,
+  "bytes[14]": 21,
+  "bytes[15]": 243
+ },
+ "m_ClassName": "GATUtilities",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

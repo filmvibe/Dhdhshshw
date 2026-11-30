@@ -1,0 +1,25 @@
+{
+ "m_Name": "TouchInputModule",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 79,
+  "bytes[1]": 207,
+  "bytes[2]": 11,
+  "bytes[3]": 180,
+  "bytes[4]": 175,
+  "bytes[5]": 241,
+  "bytes[6]": 209,
+  "bytes[7]": 74,
+  "bytes[8]": 29,
+  "bytes[9]": 252,
+  "bytes[10]": 222,
+  "bytes[11]": 220,
+  "bytes[12]": 75,
+  "bytes[13]": 7,
+  "bytes[14]": 189,
+  "bytes[15]": 5
+ },
+ "m_ClassName": "TouchInputModule",
+ "m_Namespace": "UnityEngine.EventSystems",
+ "m_AssemblyName": "UnityEngine.UI"
+}

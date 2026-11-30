@@ -1,0 +1,25 @@
+{
+ "m_Name": "BuildPartManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 73,
+  "bytes[1]": 22,
+  "bytes[2]": 84,
+  "bytes[3]": 49,
+  "bytes[4]": 168,
+  "bytes[5]": 242,
+  "bytes[6]": 95,
+  "bytes[7]": 36,
+  "bytes[8]": 228,
+  "bytes[9]": 110,
+  "bytes[10]": 140,
+  "bytes[11]": 78,
+  "bytes[12]": 238,
+  "bytes[13]": 212,
+  "bytes[14]": 249,
+  "bytes[15]": 143
+ },
+ "m_ClassName": "BuildPartManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

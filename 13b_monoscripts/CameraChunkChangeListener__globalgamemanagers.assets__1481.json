@@ -1,0 +1,25 @@
+{
+ "m_Name": "CameraChunkChangeListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 199,
+  "bytes[1]": 43,
+  "bytes[2]": 58,
+  "bytes[3]": 174,
+  "bytes[4]": 162,
+  "bytes[5]": 137,
+  "bytes[6]": 61,
+  "bytes[7]": 66,
+  "bytes[8]": 141,
+  "bytes[9]": 244,
+  "bytes[10]": 227,
+  "bytes[11]": 231,
+  "bytes[12]": 78,
+  "bytes[13]": 226,
+  "bytes[14]": 41,
+  "bytes[15]": 180
+ },
+ "m_ClassName": "CameraChunkChangeListener",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

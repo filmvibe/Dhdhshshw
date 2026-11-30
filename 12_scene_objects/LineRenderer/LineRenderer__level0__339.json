@@ -1,0 +1,166 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": true,
+ "m_CastShadows": 1,
+ "m_ReceiveShadows": 1,
+ "m_DynamicOccludee": 1,
+ "m_StaticShadowCaster": 0,
+ "m_MotionVectors": 0,
+ "m_LightProbeUsage": 0,
+ "m_ReflectionProbeUsage": 0,
+ "m_RayTracingMode": 0,
+ "m_RayTraceProcedural": 0,
+ "m_RayTracingAccelStructBuildFlagsOverride": 0,
+ "m_RayTracingAccelStructBuildFlags": 1,
+ "m_SmallMeshCulling": 1,
+ "m_ForceMeshLod": -1,
+ "m_MeshLodSelectionBias": 0.0,
+ "m_RenderingLayerMask": 1,
+ "m_RendererPriority": 0,
+ "m_LightmapIndex": 65535,
+ "m_LightmapIndexDynamic": 65535,
+ "m_LightmapTilingOffset": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_LightmapTilingOffsetDynamic": {
+  "x": 1.0,
+  "y": 1.0,
+  "z": 0.0,
+  "w": 0.0
+ },
+ "m_Materials": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 52
+  }
+ ],
+ "m_StaticBatchInfo": {
+  "firstSubMesh": 0,
+  "subMeshCount": 0
+ },
+ "m_StaticBatchRoot": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_ProbeAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_LightProbeVolumeOverride": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_SortingLayerID": 0,
+ "m_SortingLayer": 0,
+ "m_SortingOrder": 0,
+ "m_Positions": [],
+ "m_Parameters": {
+  "widthMultiplier": 1.0,
+  "widthCurve": {
+   "m_Curve": [
+    {
+     "time": 0.0,
+     "value": 0.03999999910593033,
+     "inSlope": 0.0,
+     "outSlope": 0.0,
+     "weightedMode": 0,
+     "inWeight": 0.3333333432674408,
+     "outWeight": 0.3333333432674408
+    }
+   ],
+   "m_PreInfinity": 2,
+   "m_PostInfinity": 2,
+   "m_RotationOrder": 4
+  },
+  "colorGradient": {
+   "key0": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "key1": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+   },
+   "key2": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key3": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key4": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key5": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key6": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "key7": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+   },
+   "ctime0": 0,
+   "ctime1": 65535,
+   "ctime2": 0,
+   "ctime3": 0,
+   "ctime4": 0,
+   "ctime5": 0,
+   "ctime6": 0,
+   "ctime7": 0,
+   "atime0": 0,
+   "atime1": 65535,
+   "atime2": 0,
+   "atime3": 0,
+   "atime4": 0,
+   "atime5": 0,
+   "atime6": 0,
+   "atime7": 0,
+   "m_Mode": 0,
+   "m_ColorSpace": -1,
+   "m_NumColorKeys": 2,
+   "m_NumAlphaKeys": 2
+  },
+  "numCornerVertices": 0,
+  "numCapVertices": 0,
+  "alignment": 0,
+  "textureMode": 0,
+  "textureScale": {
+   "x": 1.0,
+   "y": 1.0
+  },
+  "shadowBias": 0.5,
+  "generateLightingData": false
+ },
+ "m_MaskInteraction": 0,
+ "m_UseWorldSpace": true,
+ "m_Loop": false,
+ "m_ApplyActiveColorSpace": true
+}

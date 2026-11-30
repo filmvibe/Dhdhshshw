@@ -1,0 +1,43 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "wolf_girl_bark",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 345
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 460
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 484
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 367
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 409
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 374
+  }
+ ],
+ "phonemes": "a",
+ "phonemeFramerate": 5,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 1.0,
+ "__script__": "unknown"
+}

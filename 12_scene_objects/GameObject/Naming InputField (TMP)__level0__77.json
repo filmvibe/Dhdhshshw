@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 451
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 380
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 610
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 609
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 611
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Naming InputField (TMP)",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

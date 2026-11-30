@@ -1,0 +1,51 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28621930496
+ },
+ "m_Name": "",
+ "prefabs": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 930
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 621
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 709
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 811
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 861
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 804
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 689
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 978
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 977
+  }
+ ],
+ "__script__": "unknown"
+}

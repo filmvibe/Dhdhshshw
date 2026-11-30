@@ -1,0 +1,69 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 25149046784
+ },
+ "m_Name": "",
+ "gatInstanceAudioSourceTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 332
+ },
+ "preloadAudioSourceCount": 10,
+ "maxGATSinglesPlayed": 8,
+ "maxOtherSoundsPlayed": 16,
+ "clusterSoundTemplates": [
+  {
+   "eventName": "cluster_footstep",
+   "cluster": {
+    "m_FileID": 2,
+    "m_PathID": 1619
+   },
+   "single": {
+    "m_FileID": 2,
+    "m_PathID": 1618
+   },
+   "aliveTime": 0.5,
+   "fadeInTime": 0.5,
+   "fadeOutTime": 0.5
+  }
+ ],
+ "clusterMatchMinDistance": 10.0,
+ "clusterToTargetLerp": 5.0,
+ "debugSoundSources": 1,
+ "globalSoundSource": {
+  "m_FileID": 0,
+  "m_PathID": 333
+ },
+ "maxWaterSources": 16,
+ "waterAudioChunkListener": {
+  "m_FileID": 0,
+  "m_PathID": 536
+ },
+ "waterAudioSourceTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 330
+ },
+ "slowWaterLoop": {
+  "m_FileID": 2,
+  "m_PathID": 491
+ },
+ "fastWaterLoop": {
+  "m_FileID": 2,
+  "m_PathID": 358
+ },
+ "waterMinSlowFlowHeuristic": 0.019999999552965164,
+ "waterMinFastFlowHeuristic": 0.10000000149011612,
+ "waterMaxFastFlowHeuristic": 0.800000011920929,
+ "waterMinPitch": 0.800000011920929,
+ "waterMaxPitch": 1.2000000476837158,
+ "waterMinVolume": 0.5,
+ "waterMaxVolume": 1.0,
+ "waterFadeDuration": 0.5,
+ "waterPositionLerp": 5.0,
+ "__script__": "unknown"
+}

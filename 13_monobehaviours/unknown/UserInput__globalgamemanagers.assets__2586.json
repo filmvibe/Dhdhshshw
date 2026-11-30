@@ -1,0 +1,564 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 10670309376
+ },
+ "m_Name": "UserInput",
+ "m_ActionMaps": [
+  {
+   "m_Name": "User",
+   "m_Id": "df70fa95-8a34-4494-b137-73ab6b9c7d37",
+   "m_Asset": {
+    "m_FileID": 0,
+    "m_PathID": 2586
+   },
+   "m_Actions": [
+    {
+     "m_Name": "Move",
+     "m_Type": 0,
+     "m_ExpectedControlType": "Vector2",
+     "m_Id": "351f2ccd-1f9f-44bf-9bec-d62ac5c5f408",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 1
+    },
+    {
+     "m_Name": "Look",
+     "m_Type": 0,
+     "m_ExpectedControlType": "Vector2",
+     "m_Id": "6b444451-8a00-4d00-a97e-f47457f736a8",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 1
+    },
+    {
+     "m_Name": "Interact",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "852140f2-7766-474d-8707-702459ba45f3",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "Jump",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "f1ba0d36-48eb-4cd5-b651-1c94a6531f70",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "Sprint",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "641cd816-40e6-41b4-8c3d-04687c349290",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "Follow",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "5e305390-e4d3-4e67-8b8b-6e3a3bac789f",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "Primary",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "4f76f582-c069-447c-8a3c-c485d34ec791",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "Secondary",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "fbcf531d-6897-493d-92a8-816c13eb0f66",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "ToolAlt",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "8bbb084b-686a-4927-91a2-23cf9b587d31",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "ScrollTool",
+     "m_Type": 2,
+     "m_ExpectedControlType": "Axis",
+     "m_Id": "72c03647-c8b6-4f88-abb0-784800261e7a",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "QuickLoad",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "10e1139b-1856-4519-8b1a-6d0275728234",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "QuickSave",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "91f4efad-efa3-4208-8cf8-0e84bc4202c8",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "ToggleIcons",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "55413b05-c709-498d-8951-e4fb93e33e1d",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "Debug",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "668b4c78-38cf-4065-8e99-27938b511b73",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "Pause",
+     "m_Type": 1,
+     "m_ExpectedControlType": "",
+     "m_Id": "2789d108-65f1-4cc1-a108-c0741eb88518",
+     "m_Processors": "",
+     "m_Interactions": "",
+     "m_SingletonActionBindings": [],
+     "m_Flags": 0
+    }
+   ],
+   "m_Bindings": [
+    {
+     "m_Name": "",
+     "m_Id": "978bfe49-cc26-4a3d-ab7b-7d7a29327403",
+     "m_Path": "<Gamepad>/leftStick",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Gamepad",
+     "m_Action": "Move",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "WASD",
+     "m_Id": "00ca640b-d935-4593-8157-c05846ea39b3",
+     "m_Path": "Dpad",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "Move",
+     "m_Flags": 4
+    },
+    {
+     "m_Name": "up",
+     "m_Id": "e2062cb9-1b15-46a2-838c-2f8d72a0bdd9",
+     "m_Path": "<Keyboard>/w",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "up",
+     "m_Id": "8180e8bd-4097-4f4e-ab88-4523101a6ce9",
+     "m_Path": "<Keyboard>/upArrow",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "down",
+     "m_Id": "320bffee-a40b-4347-ac70-c210eb8bc73a",
+     "m_Path": "<Keyboard>/s",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "down",
+     "m_Id": "1c5327b5-f71c-4f60-99c7-4e737386f1d1",
+     "m_Path": "<Keyboard>/downArrow",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "left",
+     "m_Id": "d2581a9b-1d11-4566-b27d-b92aff5fabbc",
+     "m_Path": "<Keyboard>/a",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "left",
+     "m_Id": "2e46982e-44cc-431b-9f0b-c11910bf467a",
+     "m_Path": "<Keyboard>/leftArrow",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "right",
+     "m_Id": "fcfe95b8-67b9-4526-84b5-5d0bc98d6400",
+     "m_Path": "<Keyboard>/d",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "right",
+     "m_Id": "77bff152-3580-4b21-b6de-dcd0c7e41164",
+     "m_Path": "<Keyboard>/rightArrow",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse",
+     "m_Action": "Move",
+     "m_Flags": 8
+    },
+    {
+     "m_Name": "",
+     "m_Id": "1635d3fe-58b6-4ba9-a4e2-f4b964f6b5c8",
+     "m_Path": "<XRController>/{Primary2DAxis}",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "XR",
+     "m_Action": "Move",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "3ea4d645-4504-4529-b061-ab81934c3752",
+     "m_Path": "<Joystick>/stick",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Joystick",
+     "m_Action": "Move",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "c1f7a91b-d0fd-4a62-997e-7fb9b69bf235",
+     "m_Path": "<Gamepad>/rightStick",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Gamepad",
+     "m_Action": "Look",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "8c8e490b-c610-4785-884f-f04217b23ca4",
+     "m_Path": "<Pointer>/delta",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": ";Keyboard&Mouse;Touch",
+     "m_Action": "Look",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "3e5f5442-8668-4b27-a940-df99bad7e831",
+     "m_Path": "<Joystick>/{Hatswitch}",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Joystick",
+     "m_Action": "Look",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "f2e9ba44-c423-42a7-ad56-f20975884794",
+     "m_Path": "<Keyboard>/leftShift",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Keyboard&Mouse",
+     "m_Action": "Sprint",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "8cbb2f4b-a784-49cc-8d5e-c010b8c7f4e6",
+     "m_Path": "<Gamepad>/leftStickPress",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Gamepad",
+     "m_Action": "Sprint",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "d8bf24bf-3f2f-4160-a97c-38ec1eb520ba",
+     "m_Path": "<XRController>/trigger",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "XR",
+     "m_Action": "Sprint",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "eb40bb66-4559-4dfa-9a2f-820438abb426",
+     "m_Path": "<Keyboard>/space",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Keyboard&Mouse",
+     "m_Action": "Jump",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "daba33a1-ad0c-4742-a909-43ad1cdfbeb6",
+     "m_Path": "<Gamepad>/buttonSouth",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Gamepad",
+     "m_Action": "Jump",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "603f3daf-40bd-4854-8724-93e8017f59e3",
+     "m_Path": "<XRController>/secondaryButton",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "XR",
+     "m_Action": "Jump",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "1c04ea5f-b012-41d1-a6f7-02e963b52893",
+     "m_Path": "<Keyboard>/e",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Keyboard&Mouse",
+     "m_Action": "Interact",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "b3f66d0b-7751-423f-908b-a11c5bd95930",
+     "m_Path": "<Gamepad>/buttonNorth",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "Gamepad",
+     "m_Action": "Interact",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "319efffa-0475-46d2-8915-c3247568b5fb",
+     "m_Path": "<Keyboard>/f",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "Follow",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "e5678a77-7efb-4ec7-8f5e-f0cc7ecf4c34",
+     "m_Path": "<Mouse>/leftButton",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "Primary",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "92ce8604-a1ec-4cb0-a8d8-70af147839b7",
+     "m_Path": "<Mouse>/rightButton",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "Secondary",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "2850b3a6-f6cd-40c6-a188-e0f7bb3670aa",
+     "m_Path": "<Keyboard>/r",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "ToolAlt",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "7f0eb069-3ade-4fb4-bd68-63142d6f9ddd",
+     "m_Path": "<Mouse>/scroll/y",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "ScrollTool",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "b25a859e-fd88-4d3a-96a9-e0f7f4ade722",
+     "m_Path": "<Keyboard>/f6",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "QuickLoad",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "a301acea-83f2-4a40-a8fd-c879706b4678",
+     "m_Path": "<Keyboard>/f5",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "QuickSave",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "8d202093-876e-45bf-9f74-c988c975c46e",
+     "m_Path": "<Keyboard>/q",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "ToggleIcons",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "5b454361-a912-4742-b82c-6fef3b11dc0a",
+     "m_Path": "<Keyboard>/f7",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "Debug",
+     "m_Flags": 0
+    },
+    {
+     "m_Name": "",
+     "m_Id": "b21b798b-9ed9-4abb-b724-e2ac3a60ea50",
+     "m_Path": "<Keyboard>/escape",
+     "m_Interactions": "",
+     "m_Processors": "",
+     "m_Groups": "",
+     "m_Action": "Pause",
+     "m_Flags": 0
+    }
+   ]
+  }
+ ],
+ "m_ControlSchemes": [
+  {
+   "m_Name": "Keyboard&Mouse",
+   "m_BindingGroup": "Keyboard&Mouse",
+   "m_DeviceRequirements": [
+    {
+     "m_ControlPath": "<Keyboard>",
+     "m_Flags": 0
+    },
+    {
+     "m_ControlPath": "<Mouse>",
+     "m_Flags": 0
+    }
+   ]
+  },
+  {
+   "m_Name": "Gamepad",
+   "m_BindingGroup": "Gamepad",
+   "m_DeviceRequirements": [
+    {
+     "m_ControlPath": "<Gamepad>",
+     "m_Flags": 0
+    }
+   ]
+  },
+  {
+   "m_Name": "Touch",
+   "m_BindingGroup": "Touch",
+   "m_DeviceRequirements": [
+    {
+     "m_ControlPath": "<Touchscreen>",
+     "m_Flags": 0
+    }
+   ]
+  },
+  {
+   "m_Name": "Joystick",
+   "m_BindingGroup": "Joystick",
+   "m_DeviceRequirements": [
+    {
+     "m_ControlPath": "<Joystick>",
+     "m_Flags": 0
+    }
+   ]
+  },
+  {
+   "m_Name": "XR",
+   "m_BindingGroup": "XR",
+   "m_DeviceRequirements": [
+    {
+     "m_ControlPath": "<XRController>",
+     "m_Flags": 0
+    }
+   ]
+  }
+ ],
+ "m_IsProjectWide": 1,
+ "__script__": "unknown"
+}

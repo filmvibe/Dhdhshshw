@@ -1,0 +1,25 @@
+{
+ "m_Name": "BasicScriptPlayable",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 123,
+  "bytes[1]": 179,
+  "bytes[2]": 45,
+  "bytes[3]": 110,
+  "bytes[4]": 76,
+  "bytes[5]": 118,
+  "bytes[6]": 20,
+  "bytes[7]": 169,
+  "bytes[8]": 125,
+  "bytes[9]": 151,
+  "bytes[10]": 35,
+  "bytes[11]": 206,
+  "bytes[12]": 126,
+  "bytes[13]": 38,
+  "bytes[14]": 88,
+  "bytes[15]": 140
+ },
+ "m_ClassName": "BasicPlayableBehaviour",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATBuncher",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 9,
+  "bytes[1]": 120,
+  "bytes[2]": 48,
+  "bytes[3]": 218,
+  "bytes[4]": 30,
+  "bytes[5]": 66,
+  "bytes[6]": 54,
+  "bytes[7]": 170,
+  "bytes[8]": 73,
+  "bytes[9]": 36,
+  "bytes[10]": 143,
+  "bytes[11]": 52,
+  "bytes[12]": 117,
+  "bytes[13]": 122,
+  "bytes[14]": 95,
+  "bytes[15]": 19
+ },
+ "m_ClassName": "GATBuncher",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

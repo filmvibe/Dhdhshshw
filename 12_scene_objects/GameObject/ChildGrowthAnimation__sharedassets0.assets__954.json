@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1541
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1873
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1554
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "ChildGrowthAnimation",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

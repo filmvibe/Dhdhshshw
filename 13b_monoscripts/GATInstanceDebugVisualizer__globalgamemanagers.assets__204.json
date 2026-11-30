@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATInstanceDebugVisualizer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 188,
+  "bytes[1]": 209,
+  "bytes[2]": 116,
+  "bytes[3]": 122,
+  "bytes[4]": 17,
+  "bytes[5]": 48,
+  "bytes[6]": 161,
+  "bytes[7]": 208,
+  "bytes[8]": 57,
+  "bytes[9]": 254,
+  "bytes[10]": 230,
+  "bytes[11]": 127,
+  "bytes[12]": 175,
+  "bytes[13]": 111,
+  "bytes[14]": 147,
+  "bytes[15]": 224
+ },
+ "m_ClassName": "GATInstanceDebugVisualizer",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

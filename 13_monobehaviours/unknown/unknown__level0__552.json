@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 1979711488
+ },
+ "m_Name": "",
+ "meadowGrassPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 621
+ },
+ "grassRipAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1620
+ },
+ "grassRipHoldDuration": 0.30000001192092896,
+ "maxShakeRadius": 4.0,
+ "grassShakeFrequency": 32.0,
+ "__script__": "unknown"
+}

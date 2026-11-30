@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "construction_wood",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 391
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 420
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 503
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 394
+  }
+ ],
+ "phonemes": "",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.10000000149011612,
+ "volume": 0.25,
+ "__script__": "unknown"
+}

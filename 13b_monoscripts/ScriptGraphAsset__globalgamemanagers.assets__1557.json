@@ -1,0 +1,25 @@
+{
+ "m_Name": "ScriptGraphAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 10,
+  "bytes[1]": 63,
+  "bytes[2]": 50,
+  "bytes[3]": 143,
+  "bytes[4]": 62,
+  "bytes[5]": 169,
+  "bytes[6]": 6,
+  "bytes[7]": 187,
+  "bytes[8]": 188,
+  "bytes[9]": 247,
+  "bytes[10]": 148,
+  "bytes[11]": 244,
+  "bytes[12]": 194,
+  "bytes[13]": 126,
+  "bytes[14]": 229,
+  "bytes[15]": 157
+ },
+ "m_ClassName": "ScriptGraphAsset",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Flow"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerVector3",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 125,
+  "bytes[1]": 2,
+  "bytes[2]": 106,
+  "bytes[3]": 229,
+  "bytes[4]": 130,
+  "bytes[5]": 220,
+  "bytes[6]": 2,
+  "bytes[7]": 197,
+  "bytes[8]": 237,
+  "bytes[9]": 195,
+  "bytes[10]": 252,
+  "bytes[11]": 35,
+  "bytes[12]": 184,
+  "bytes[13]": 192,
+  "bytes[14]": 63,
+  "bytes[15]": 247
+ },
+ "m_ClassName": "DebugUIHandlerVector3",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

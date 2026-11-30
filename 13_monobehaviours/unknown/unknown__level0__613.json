@@ -1,0 +1,16 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 81
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24847056896
+ },
+ "m_Name": "",
+ "chunkRadius": 4.0,
+ "chunkSize": 128,
+ "threadPerformanceDivisor": 3,
+ "__script__": "unknown"
+}

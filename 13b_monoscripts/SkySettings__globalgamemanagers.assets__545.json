@@ -1,0 +1,25 @@
+{
+ "m_Name": "SkySettings",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 56,
+  "bytes[1]": 71,
+  "bytes[2]": 231,
+  "bytes[3]": 56,
+  "bytes[4]": 103,
+  "bytes[5]": 75,
+  "bytes[6]": 9,
+  "bytes[7]": 241,
+  "bytes[8]": 85,
+  "bytes[9]": 115,
+  "bytes[10]": 250,
+  "bytes[11]": 52,
+  "bytes[12]": 213,
+  "bytes[13]": 93,
+  "bytes[14]": 28,
+  "bytes[15]": 107
+ },
+ "m_ClassName": "SkySettings",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

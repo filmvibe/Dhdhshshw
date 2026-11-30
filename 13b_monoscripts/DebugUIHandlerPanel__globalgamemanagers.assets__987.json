@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerPanel",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 88,
+  "bytes[1]": 87,
+  "bytes[2]": 14,
+  "bytes[3]": 35,
+  "bytes[4]": 28,
+  "bytes[5]": 147,
+  "bytes[6]": 194,
+  "bytes[7]": 249,
+  "bytes[8]": 105,
+  "bytes[9]": 24,
+  "bytes[10]": 133,
+  "bytes[11]": 103,
+  "bytes[12]": 89,
+  "bytes[13]": 184,
+  "bytes[14]": 18,
+  "bytes[15]": 134
+ },
+ "m_ClassName": "DebugUIHandlerPanel",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

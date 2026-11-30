@@ -1,0 +1,39 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 623
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17532190720
+ },
+ "m_Name": "",
+ "animationTriggerSounds": [
+  {
+   "name": "blink",
+   "audioClip": {
+    "m_FileID": 0,
+    "m_PathID": 332
+   },
+   "volume": 0.30000001192092896,
+   "transform": {
+    "m_FileID": 0,
+    "m_PathID": 988
+   }
+  },
+  {
+   "name": "blonk",
+   "audioClip": {
+    "m_FileID": 0,
+    "m_PathID": 515
+   },
+   "volume": 0.30000001192092896,
+   "transform": {
+    "m_FileID": 0,
+    "m_PathID": 988
+   }
+  }
+ ],
+ "__script__": "unknown"
+}

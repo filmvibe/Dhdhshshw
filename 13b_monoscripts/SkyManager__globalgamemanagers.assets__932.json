@@ -1,0 +1,25 @@
+{
+ "m_Name": "SkyManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 6,
+  "bytes[1]": 77,
+  "bytes[2]": 191,
+  "bytes[3]": 82,
+  "bytes[4]": 199,
+  "bytes[5]": 144,
+  "bytes[6]": 199,
+  "bytes[7]": 130,
+  "bytes[8]": 192,
+  "bytes[9]": 241,
+  "bytes[10]": 126,
+  "bytes[11]": 26,
+  "bytes[12]": 237,
+  "bytes[13]": 122,
+  "bytes[14]": 53,
+  "bytes[15]": 208
+ },
+ "m_ClassName": "SkyManager",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

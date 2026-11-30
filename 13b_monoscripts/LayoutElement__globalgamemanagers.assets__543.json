@@ -1,0 +1,25 @@
+{
+ "m_Name": "LayoutElement",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 141,
+  "bytes[1]": 255,
+  "bytes[2]": 142,
+  "bytes[3]": 152,
+  "bytes[4]": 83,
+  "bytes[5]": 41,
+  "bytes[6]": 125,
+  "bytes[7]": 52,
+  "bytes[8]": 26,
+  "bytes[9]": 250,
+  "bytes[10]": 12,
+  "bytes[11]": 17,
+  "bytes[12]": 249,
+  "bytes[13]": 9,
+  "bytes[14]": 27,
+  "bytes[15]": 89
+ },
+ "m_ClassName": "LayoutElement",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

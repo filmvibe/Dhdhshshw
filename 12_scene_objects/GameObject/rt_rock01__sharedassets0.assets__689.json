@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1029
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1185
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1174
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1802
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "rt_rock01",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

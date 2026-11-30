@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 96
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24259854336
+ },
+ "m_Name": "",
+ "m_Padding": {
+  "m_Left": 0,
+  "m_Right": 0,
+  "m_Top": 0,
+  "m_Bottom": 0
+ },
+ "m_ChildAlignment": 4,
+ "m_StartCorner": 0,
+ "m_StartAxis": 0,
+ "m_CellSize": {
+  "x": 128.0,
+  "y": 159.8300018310547
+ },
+ "m_Spacing": {
+  "x": 0.0,
+  "y": 0.0
+ },
+ "m_Constraint": 1,
+ "m_ConstraintCount": 3,
+ "__script__": "unknown"
+}

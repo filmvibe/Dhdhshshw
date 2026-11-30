@@ -1,0 +1,25 @@
+{
+ "m_Name": "AnimalHusbandry",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 104,
+  "bytes[1]": 126,
+  "bytes[2]": 244,
+  "bytes[3]": 239,
+  "bytes[4]": 225,
+  "bytes[5]": 127,
+  "bytes[6]": 151,
+  "bytes[7]": 71,
+  "bytes[8]": 207,
+  "bytes[9]": 72,
+  "bytes[10]": 59,
+  "bytes[11]": 5,
+  "bytes[12]": 202,
+  "bytes[13]": 95,
+  "bytes[14]": 19,
+  "bytes[15]": 135
+ },
+ "m_ClassName": "AnimalHusbandry",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

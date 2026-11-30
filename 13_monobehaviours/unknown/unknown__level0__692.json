@@ -1,0 +1,28 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 7113539584
+ },
+ "m_Name": "",
+ "camera": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "headpatContourScreenRatioSnap": 0.20000000298023224,
+ "activeHeadpatDegMin": 10.0,
+ "activeHeadpatStateSpeed": 6.0,
+ "activeHeadpatDuration": 0.4000000059604645,
+ "blinkHoldDuration": 0.5,
+ "minActiveHeadpadAnimationSpeed": 0.75,
+ "maxActiveHeadpadAnimationSpeed": 2.0,
+ "scratchMinPitch": 0.800000011920929,
+ "scratchMaxPitch": 1.2000000476837158,
+ "scratchMaxVolume": 1.0,
+ "scratchVelMax": 180.0,
+ "__script__": "unknown"
+}

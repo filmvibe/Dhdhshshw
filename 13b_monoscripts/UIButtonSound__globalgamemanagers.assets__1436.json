@@ -1,0 +1,25 @@
+{
+ "m_Name": "UIButtonSound",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 234,
+  "bytes[1]": 124,
+  "bytes[2]": 19,
+  "bytes[3]": 239,
+  "bytes[4]": 46,
+  "bytes[5]": 68,
+  "bytes[6]": 3,
+  "bytes[7]": 107,
+  "bytes[8]": 45,
+  "bytes[9]": 29,
+  "bytes[10]": 100,
+  "bytes[11]": 185,
+  "bytes[12]": 201,
+  "bytes[13]": 245,
+  "bytes[14]": 12,
+  "bytes[15]": 187
+ },
+ "m_ClassName": "UIButtonSound",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

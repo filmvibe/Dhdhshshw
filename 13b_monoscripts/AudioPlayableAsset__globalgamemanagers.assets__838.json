@@ -1,0 +1,25 @@
+{
+ "m_Name": "AudioPlayableAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 106,
+  "bytes[1]": 11,
+  "bytes[2]": 91,
+  "bytes[3]": 65,
+  "bytes[4]": 92,
+  "bytes[5]": 0,
+  "bytes[6]": 247,
+  "bytes[7]": 131,
+  "bytes[8]": 32,
+  "bytes[9]": 47,
+  "bytes[10]": 209,
+  "bytes[11]": 174,
+  "bytes[12]": 45,
+  "bytes[13]": 85,
+  "bytes[14]": 108,
+  "bytes[15]": 178
+ },
+ "m_ClassName": "AudioPlayableAsset",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

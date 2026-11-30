@@ -1,0 +1,20 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 23823646720
+ },
+ "m_Name": "",
+ "bunchComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 245
+ },
+ "stiffness": 0.20000000298023224,
+ "constraintRadiusScale": 1.5,
+ "breakDistance": 2.0,
+ "__script__": "unknown"
+}

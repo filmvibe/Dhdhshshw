@@ -1,0 +1,25 @@
+{
+ "m_Name": "MalletTool",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 64,
+  "bytes[1]": 37,
+  "bytes[2]": 60,
+  "bytes[3]": 61,
+  "bytes[4]": 222,
+  "bytes[5]": 29,
+  "bytes[6]": 109,
+  "bytes[7]": 72,
+  "bytes[8]": 225,
+  "bytes[9]": 63,
+  "bytes[10]": 79,
+  "bytes[11]": 180,
+  "bytes[12]": 239,
+  "bytes[13]": 71,
+  "bytes[14]": 125,
+  "bytes[15]": 18
+ },
+ "m_ClassName": "MalletTool",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

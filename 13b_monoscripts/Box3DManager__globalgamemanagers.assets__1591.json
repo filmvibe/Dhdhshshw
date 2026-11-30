@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3DManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 158,
+  "bytes[1]": 165,
+  "bytes[2]": 56,
+  "bytes[3]": 12,
+  "bytes[4]": 213,
+  "bytes[5]": 208,
+  "bytes[6]": 124,
+  "bytes[7]": 129,
+  "bytes[8]": 248,
+  "bytes[9]": 207,
+  "bytes[10]": 134,
+  "bytes[11]": 17,
+  "bytes[12]": 41,
+  "bytes[13]": 182,
+  "bytes[14]": 206,
+  "bytes[15]": 111
+ },
+ "m_ClassName": "Box3DManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

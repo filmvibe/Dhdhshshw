@@ -1,0 +1,25 @@
+{
+ "m_Name": "HandService",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 199,
+  "bytes[1]": 16,
+  "bytes[2]": 99,
+  "bytes[3]": 145,
+  "bytes[4]": 39,
+  "bytes[5]": 241,
+  "bytes[6]": 247,
+  "bytes[7]": 164,
+  "bytes[8]": 157,
+  "bytes[9]": 37,
+  "bytes[10]": 56,
+  "bytes[11]": 238,
+  "bytes[12]": 222,
+  "bytes[13]": 174,
+  "bytes[14]": 247,
+  "bytes[15]": 180
+ },
+ "m_ClassName": "HandService",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

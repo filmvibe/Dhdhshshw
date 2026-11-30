@@ -1,0 +1,25 @@
+{
+ "m_Name": "ConstructionRequirementUI",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 181,
+  "bytes[1]": 219,
+  "bytes[2]": 100,
+  "bytes[3]": 152,
+  "bytes[4]": 141,
+  "bytes[5]": 83,
+  "bytes[6]": 54,
+  "bytes[7]": 234,
+  "bytes[8]": 234,
+  "bytes[9]": 221,
+  "bytes[10]": 159,
+  "bytes[11]": 70,
+  "bytes[12]": 58,
+  "bytes[13]": 220,
+  "bytes[14]": 240,
+  "bytes[15]": 0
+ },
+ "m_ClassName": "ConstructionRequirementUI",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

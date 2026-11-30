@@ -1,0 +1,59 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 867
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 28118614016
+ },
+ "m_Name": "",
+ "bookResolution": 1024,
+ "bookCanvas": {
+  "m_FileID": 0,
+  "m_PathID": 1351
+ },
+ "bookRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 1209
+ },
+ "bookAnimator": {
+  "m_FileID": 0,
+  "m_PathID": 1203
+ },
+ "openAnimation": "open",
+ "closeAnimation": "close",
+ "mainMenu": {
+  "m_FileID": 0,
+  "m_PathID": 701
+ },
+ "graphics": {
+  "m_FileID": 0,
+  "m_PathID": 622
+ },
+ "controls": {
+  "m_FileID": 0,
+  "m_PathID": 947
+ },
+ "tutorials": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 919
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 892
+  }
+ ],
+ "pageFlip": {
+  "m_FileID": 0,
+  "m_PathID": 438
+ },
+ "closeCrossFadeDuration": 0.07999999821186066,
+ "cameraDistance": 1.5,
+ "cleanRendererIndex": 1,
+ "canvasScalePercent": 1.0,
+ "canvasLocalPositionYOffset": 0.03500000014901161,
+ "__script__": "unknown"
+}

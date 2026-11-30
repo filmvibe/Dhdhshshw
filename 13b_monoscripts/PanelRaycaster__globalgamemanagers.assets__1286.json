@@ -1,0 +1,25 @@
+{
+ "m_Name": "PanelRaycaster",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 85,
+  "bytes[1]": 6,
+  "bytes[2]": 10,
+  "bytes[3]": 123,
+  "bytes[4]": 242,
+  "bytes[5]": 38,
+  "bytes[6]": 172,
+  "bytes[7]": 56,
+  "bytes[8]": 92,
+  "bytes[9]": 225,
+  "bytes[10]": 158,
+  "bytes[11]": 189,
+  "bytes[12]": 69,
+  "bytes[13]": 15,
+  "bytes[14]": 25,
+  "bytes[15]": 159
+ },
+ "m_ClassName": "PanelRaycaster",
+ "m_Namespace": "UnityEngine.UIElements",
+ "m_AssemblyName": "UnityEngine.UI"
+}

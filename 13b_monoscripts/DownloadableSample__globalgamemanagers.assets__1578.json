@@ -1,0 +1,25 @@
+{
+ "m_Name": "DownloadableSample",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 230,
+  "bytes[1]": 63,
+  "bytes[2]": 224,
+  "bytes[3]": 134,
+  "bytes[4]": 89,
+  "bytes[5]": 231,
+  "bytes[6]": 228,
+  "bytes[7]": 100,
+  "bytes[8]": 122,
+  "bytes[9]": 81,
+  "bytes[10]": 9,
+  "bytes[11]": 140,
+  "bytes[12]": 102,
+  "bytes[13]": 111,
+  "bytes[14]": 136,
+  "bytes[15]": 69
+ },
+ "m_ClassName": "DownloadableSample",
+ "m_Namespace": "",
+ "m_AssemblyName": "Unity.InputSystem"
+}

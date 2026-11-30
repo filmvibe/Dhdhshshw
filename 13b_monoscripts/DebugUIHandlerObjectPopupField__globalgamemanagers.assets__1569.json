@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerObjectPopupField",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 107,
+  "bytes[1]": 43,
+  "bytes[2]": 32,
+  "bytes[3]": 213,
+  "bytes[4]": 53,
+  "bytes[5]": 43,
+  "bytes[6]": 159,
+  "bytes[7]": 18,
+  "bytes[8]": 148,
+  "bytes[9]": 89,
+  "bytes[10]": 83,
+  "bytes[11]": 38,
+  "bytes[12]": 245,
+  "bytes[13]": 75,
+  "bytes[14]": 211,
+  "bytes[15]": 194
+ },
+ "m_ClassName": "DebugUIHandlerObjectPopupField",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

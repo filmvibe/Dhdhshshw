@@ -1,0 +1,16 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 77
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12129927168
+ },
+ "m_Name": "",
+ "minWidth": 100.0,
+ "maxWidth": 1000.0,
+ "padding": 20.0,
+ "__script__": "unknown"
+}

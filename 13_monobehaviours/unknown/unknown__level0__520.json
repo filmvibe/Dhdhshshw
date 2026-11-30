@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 14
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 37681627136
+ },
+ "m_Name": "",
+ "templates": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1596
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1592
+  }
+ ],
+ "resistDuration": 2.0,
+ "launchDuration": 3.0,
+ "bunchLength": 1.0,
+ "grabAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1627
+ },
+ "__script__": "unknown"
+}

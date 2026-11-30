@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 461
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 388
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 633
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 632
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 631
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Total Display",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

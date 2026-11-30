@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXEnabledBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 224,
+  "bytes[1]": 72,
+  "bytes[2]": 156,
+  "bytes[3]": 176,
+  "bytes[4]": 43,
+  "bytes[5]": 222,
+  "bytes[6]": 238,
+  "bytes[7]": 31,
+  "bytes[8]": 200,
+  "bytes[9]": 91,
+  "bytes[10]": 13,
+  "bytes[11]": 26,
+  "bytes[12]": 13,
+  "bytes[13]": 188,
+  "bytes[14]": 248,
+  "bytes[15]": 56
+ },
+ "m_ClassName": "VFXEnabledBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

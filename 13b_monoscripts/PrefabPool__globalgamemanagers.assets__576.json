@@ -1,0 +1,25 @@
+{
+ "m_Name": "PrefabPool",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 187,
+  "bytes[1]": 127,
+  "bytes[2]": 116,
+  "bytes[3]": 119,
+  "bytes[4]": 222,
+  "bytes[5]": 96,
+  "bytes[6]": 95,
+  "bytes[7]": 194,
+  "bytes[8]": 242,
+  "bytes[9]": 34,
+  "bytes[10]": 139,
+  "bytes[11]": 172,
+  "bytes[12]": 93,
+  "bytes[13]": 199,
+  "bytes[14]": 10,
+  "bytes[15]": 127
+ },
+ "m_ClassName": "PrefabPool",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

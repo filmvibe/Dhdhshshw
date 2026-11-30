@@ -1,0 +1,25 @@
+{
+ "m_Name": "GlobalMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 82,
+  "bytes[1]": 47,
+  "bytes[2]": 104,
+  "bytes[3]": 101,
+  "bytes[4]": 180,
+  "bytes[5]": 236,
+  "bytes[6]": 18,
+  "bytes[7]": 82,
+  "bytes[8]": 46,
+  "bytes[9]": 96,
+  "bytes[10]": 34,
+  "bytes[11]": 6,
+  "bytes[12]": 120,
+  "bytes[13]": 83,
+  "bytes[14]": 9,
+  "bytes[15]": 248
+ },
+ "m_ClassName": "GlobalMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

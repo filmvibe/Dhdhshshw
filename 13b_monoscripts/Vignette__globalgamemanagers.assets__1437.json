@@ -1,0 +1,25 @@
+{
+ "m_Name": "Vignette",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 5,
+  "bytes[1]": 175,
+  "bytes[2]": 208,
+  "bytes[3]": 52,
+  "bytes[4]": 191,
+  "bytes[5]": 122,
+  "bytes[6]": 7,
+  "bytes[7]": 66,
+  "bytes[8]": 120,
+  "bytes[9]": 164,
+  "bytes[10]": 10,
+  "bytes[11]": 217,
+  "bytes[12]": 233,
+  "bytes[13]": 125,
+  "bytes[14]": 141,
+  "bytes[15]": 180
+ },
+ "m_ClassName": "Vignette",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

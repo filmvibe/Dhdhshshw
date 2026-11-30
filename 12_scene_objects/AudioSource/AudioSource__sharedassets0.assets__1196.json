@@ -1,0 +1,108 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 841
+ },
+ "m_Enabled": 1,
+ "OutputAudioMixerGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Resource": {
+  "m_FileID": 0,
+  "m_PathID": 480
+ },
+ "m_PlayOnAwake": false,
+ "m_Volume": 0.0,
+ "m_Pitch": 1.0,
+ "Loop": true,
+ "Mute": false,
+ "Spatialize": false,
+ "SpatializePostEffects": false,
+ "Priority": 128,
+ "DopplerLevel": 1.0,
+ "MinDistance": 1.0,
+ "MaxDistance": 500.0,
+ "Pan2D": 0.0,
+ "rolloffMode": 0,
+ "BypassEffects": false,
+ "BypassListenerEffects": false,
+ "BypassReverbZones": false,
+ "rolloffCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "panLevelCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "spreadCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "reverbZoneMixCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

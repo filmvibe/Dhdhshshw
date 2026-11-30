@@ -1,0 +1,25 @@
+{
+ "m_Name": "SignalReceiver",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 104,
+  "bytes[1]": 45,
+  "bytes[2]": 252,
+  "bytes[3]": 101,
+  "bytes[4]": 59,
+  "bytes[5]": 34,
+  "bytes[6]": 254,
+  "bytes[7]": 234,
+  "bytes[8]": 83,
+  "bytes[9]": 179,
+  "bytes[10]": 138,
+  "bytes[11]": 219,
+  "bytes[12]": 59,
+  "bytes[13]": 198,
+  "bytes[14]": 100,
+  "bytes[15]": 20
+ },
+ "m_ClassName": "SignalReceiver",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "AnimatorMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 239,
+  "bytes[1]": 56,
+  "bytes[2]": 193,
+  "bytes[3]": 64,
+  "bytes[4]": 125,
+  "bytes[5]": 186,
+  "bytes[6]": 140,
+  "bytes[7]": 31,
+  "bytes[8]": 93,
+  "bytes[9]": 105,
+  "bytes[10]": 245,
+  "bytes[11]": 219,
+  "bytes[12]": 97,
+  "bytes[13]": 166,
+  "bytes[14]": 148,
+  "bytes[15]": 254
+ },
+ "m_ClassName": "AnimatorMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

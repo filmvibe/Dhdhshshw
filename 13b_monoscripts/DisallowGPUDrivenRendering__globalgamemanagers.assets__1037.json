@@ -1,0 +1,25 @@
+{
+ "m_Name": "DisallowGPUDrivenRendering",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 212,
+  "bytes[1]": 199,
+  "bytes[2]": 203,
+  "bytes[3]": 158,
+  "bytes[4]": 70,
+  "bytes[5]": 209,
+  "bytes[6]": 146,
+  "bytes[7]": 132,
+  "bytes[8]": 74,
+  "bytes[9]": 91,
+  "bytes[10]": 41,
+  "bytes[11]": 93,
+  "bytes[12]": 106,
+  "bytes[13]": 63,
+  "bytes[14]": 141,
+  "bytes[15]": 197
+ },
+ "m_ClassName": "DisallowGPUDrivenRendering",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.GPUDriven.Runtime"
+}

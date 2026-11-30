@@ -1,0 +1,48 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 978
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4898947072
+ },
+ "m_Name": "",
+ "collisionCenter1": {
+  "x": 0.0,
+  "y": 0.21874770522117615,
+  "z": 0.0
+ },
+ "collisionCenter2": {
+  "x": 0.0,
+  "y": 1.0,
+  "z": 0.0
+ },
+ "collisionSize": {
+  "x": 0.5507935285568237,
+  "y": 0.4380273222923279,
+  "z": 0.5507935285568237
+ },
+ "capsuleCollider": 0,
+ "collisionRadius": 0.5,
+ "handCarryInfo": {
+  "m_FileID": 0,
+  "m_PathID": 1578
+ },
+ "holsterCarryInfo": {
+  "m_FileID": 0,
+  "m_PathID": 1581
+ },
+ "carryOffset": 0.75,
+ "carryRotationOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "commandShape": 1,
+ "preventPlayerRunningWhileHolding": 0,
+ "selfMaterial": 5,
+ "axeSpawnGroups": [],
+ "__script__": "unknown"
+}

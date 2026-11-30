@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATStateDisplayEntry",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 247,
+  "bytes[1]": 223,
+  "bytes[2]": 241,
+  "bytes[3]": 59,
+  "bytes[4]": 118,
+  "bytes[5]": 28,
+  "bytes[6]": 95,
+  "bytes[7]": 152,
+  "bytes[8]": 244,
+  "bytes[9]": 39,
+  "bytes[10]": 143,
+  "bytes[11]": 155,
+  "bytes[12]": 165,
+  "bytes[13]": 231,
+  "bytes[14]": 185,
+  "bytes[15]": 57
+ },
+ "m_ClassName": "GATStateDisplayEntry",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1348
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1252
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1821
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1774
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Scrollbar",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

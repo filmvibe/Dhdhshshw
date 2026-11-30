@@ -1,0 +1,94 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 119
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32463912960
+ },
+ "m_Name": "",
+ "allowFollow": 1,
+ "angry": 0,
+ "ragePoints": 1,
+ "velocityAnimForwardMax": 1.0,
+ "idleTimerMin": 10.0,
+ "idleTimerMax": 30.0,
+ "idleAnimations": [
+  {
+   "animations": []
+  },
+  {
+   "animations": []
+  },
+  {
+   "animations": []
+  },
+  {
+   "animations": [
+    {
+     "animation": "holster_idle2",
+     "allowIfAngry": 0
+    }
+   ]
+  }
+ ],
+ "mouth": {
+  "m_FileID": 0,
+  "m_PathID": 694
+ },
+ "eyes": {
+  "m_FileID": 0,
+  "m_PathID": 695
+ },
+ "woahLines": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1675
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1676
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1677
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1678
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1679
+  }
+ ],
+ "sensualLines": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1670
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1671
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1672
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1673
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1674
+  }
+ ],
+ "angryPupilTexture": {
+  "m_FileID": 2,
+  "m_PathID": 78
+ },
+ "__script__": "unknown"
+}

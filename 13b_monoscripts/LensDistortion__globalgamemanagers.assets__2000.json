@@ -1,0 +1,25 @@
+{
+ "m_Name": "LensDistortion",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 53,
+  "bytes[1]": 148,
+  "bytes[2]": 216,
+  "bytes[3]": 233,
+  "bytes[4]": 252,
+  "bytes[5]": 189,
+  "bytes[6]": 116,
+  "bytes[7]": 229,
+  "bytes[8]": 30,
+  "bytes[9]": 236,
+  "bytes[10]": 128,
+  "bytes[11]": 239,
+  "bytes[12]": 191,
+  "bytes[13]": 22,
+  "bytes[14]": 197,
+  "bytes[15]": 153
+ },
+ "m_ClassName": "LensDistortion",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

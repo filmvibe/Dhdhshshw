@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26692550656
+ },
+ "m_Name": "",
+ "friction": 0.800000011920929,
+ "rollingResistance": 0.10000000149011612,
+ "__script__": "unknown"
+}

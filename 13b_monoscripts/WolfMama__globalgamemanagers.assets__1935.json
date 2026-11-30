@@ -1,0 +1,25 @@
+{
+ "m_Name": "WolfMama",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 166,
+  "bytes[1]": 66,
+  "bytes[2]": 65,
+  "bytes[3]": 226,
+  "bytes[4]": 254,
+  "bytes[5]": 132,
+  "bytes[6]": 17,
+  "bytes[7]": 93,
+  "bytes[8]": 68,
+  "bytes[9]": 109,
+  "bytes[10]": 171,
+  "bytes[11]": 77,
+  "bytes[12]": 125,
+  "bytes[13]": 170,
+  "bytes[14]": 204,
+  "bytes[15]": 187
+ },
+ "m_ClassName": "WolfMama",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

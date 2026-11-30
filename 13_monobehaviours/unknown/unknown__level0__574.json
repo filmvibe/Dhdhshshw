@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 54
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 31809601536
+ },
+ "m_Name": "",
+ "button": {
+  "m_FileID": 0,
+  "m_PathID": 544
+ },
+ "thumbnail": {
+  "m_FileID": 0,
+  "m_PathID": 534
+ },
+ "title": {
+  "m_FileID": 0,
+  "m_PathID": 498
+ },
+ "requirementsContainer": {
+  "m_FileID": 0,
+  "m_PathID": 608
+ },
+ "__script__": "unknown"
+}

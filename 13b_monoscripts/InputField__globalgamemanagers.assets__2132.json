@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputField",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 40,
+  "bytes[1]": 253,
+  "bytes[2]": 61,
+  "bytes[3]": 4,
+  "bytes[4]": 90,
+  "bytes[5]": 204,
+  "bytes[6]": 120,
+  "bytes[7]": 7,
+  "bytes[8]": 25,
+  "bytes[9]": 161,
+  "bytes[10]": 127,
+  "bytes[11]": 2,
+  "bytes[12]": 7,
+  "bytes[13]": 62,
+  "bytes[14]": 180,
+  "bytes[15]": 72
+ },
+ "m_ClassName": "InputField",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

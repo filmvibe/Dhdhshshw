@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXPlaneBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 143,
+  "bytes[1]": 96,
+  "bytes[2]": 242,
+  "bytes[3]": 181,
+  "bytes[4]": 44,
+  "bytes[5]": 250,
+  "bytes[6]": 95,
+  "bytes[7]": 145,
+  "bytes[8]": 70,
+  "bytes[9]": 172,
+  "bytes[10]": 12,
+  "bytes[11]": 206,
+  "bytes[12]": 104,
+  "bytes[13]": 151,
+  "bytes[14]": 7,
+  "bytes[15]": 136
+ },
+ "m_ClassName": "VFXPlaneBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

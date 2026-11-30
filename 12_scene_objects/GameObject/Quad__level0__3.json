@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 199
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 325
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 322
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 328
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "Quad",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

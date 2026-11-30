@@ -1,0 +1,25 @@
+{
+ "m_Name": "CoroutineRunner",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 252,
+  "bytes[1]": 233,
+  "bytes[2]": 184,
+  "bytes[3]": 53,
+  "bytes[4]": 209,
+  "bytes[5]": 232,
+  "bytes[6]": 176,
+  "bytes[7]": 142,
+  "bytes[8]": 126,
+  "bytes[9]": 206,
+  "bytes[10]": 168,
+  "bytes[11]": 218,
+  "bytes[12]": 25,
+  "bytes[13]": 242,
+  "bytes[14]": 25,
+  "bytes[15]": 134
+ },
+ "m_ClassName": "CoroutineRunner",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

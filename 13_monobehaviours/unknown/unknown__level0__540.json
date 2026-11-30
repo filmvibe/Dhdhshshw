@@ -1,0 +1,22 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 31
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9563013120
+ },
+ "m_Name": "",
+ "requirementIcon": {
+  "m_FileID": 0,
+  "m_PathID": 599
+ },
+ "preferredSizeScale": 0.3499999940395355,
+ "amount": {
+  "m_FileID": 0,
+  "m_PathID": 499
+ },
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATStateDisplayUI",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 251,
+  "bytes[1]": 62,
+  "bytes[2]": 139,
+  "bytes[3]": 223,
+  "bytes[4]": 83,
+  "bytes[5]": 209,
+  "bytes[6]": 70,
+  "bytes[7]": 6,
+  "bytes[8]": 111,
+  "bytes[9]": 201,
+  "bytes[10]": 95,
+  "bytes[11]": 203,
+  "bytes[12]": 127,
+  "bytes[13]": 12,
+  "bytes[14]": 235,
+  "bytes[15]": 112
+ },
+ "m_ClassName": "GATStateDisplayUI",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

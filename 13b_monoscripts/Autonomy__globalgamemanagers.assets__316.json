@@ -1,0 +1,25 @@
+{
+ "m_Name": "Autonomy",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 202,
+  "bytes[1]": 32,
+  "bytes[2]": 141,
+  "bytes[3]": 66,
+  "bytes[4]": 63,
+  "bytes[5]": 80,
+  "bytes[6]": 115,
+  "bytes[7]": 77,
+  "bytes[8]": 143,
+  "bytes[9]": 115,
+  "bytes[10]": 151,
+  "bytes[11]": 166,
+  "bytes[12]": 248,
+  "bytes[13]": 30,
+  "bytes[14]": 0,
+  "bytes[15]": 82
+ },
+ "m_ClassName": "Autonomy",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

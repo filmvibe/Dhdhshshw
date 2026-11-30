@@ -1,0 +1,25 @@
+{
+ "m_Name": "ChromaticAberration",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 78,
+  "bytes[1]": 225,
+  "bytes[2]": 229,
+  "bytes[3]": 242,
+  "bytes[4]": 133,
+  "bytes[5]": 200,
+  "bytes[6]": 38,
+  "bytes[7]": 36,
+  "bytes[8]": 142,
+  "bytes[9]": 40,
+  "bytes[10]": 42,
+  "bytes[11]": 77,
+  "bytes[12]": 241,
+  "bytes[13]": 99,
+  "bytes[14]": 91,
+  "bytes[15]": 25
+ },
+ "m_ClassName": "ChromaticAberration",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

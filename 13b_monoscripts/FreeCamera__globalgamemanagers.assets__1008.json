@@ -1,0 +1,25 @@
+{
+ "m_Name": "FreeCamera",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 141,
+  "bytes[1]": 122,
+  "bytes[2]": 177,
+  "bytes[3]": 48,
+  "bytes[4]": 59,
+  "bytes[5]": 28,
+  "bytes[6]": 20,
+  "bytes[7]": 218,
+  "bytes[8]": 95,
+  "bytes[9]": 221,
+  "bytes[10]": 98,
+  "bytes[11]": 191,
+  "bytes[12]": 150,
+  "bytes[13]": 202,
+  "bytes[14]": 110,
+  "bytes[15]": 137
+ },
+ "m_ClassName": "FreeCamera",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

@@ -1,0 +1,15 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 32933675008
+ },
+ "m_Name": "",
+ "pickupPositionLerpSpeed": 8.0,
+ "pickupBreakIgnoreStartupTime": 1.5,
+ "__script__": "unknown"
+}

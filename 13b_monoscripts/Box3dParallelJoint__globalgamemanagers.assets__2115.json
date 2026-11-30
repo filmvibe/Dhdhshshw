@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dParallelJoint",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 244,
+  "bytes[1]": 7,
+  "bytes[2]": 219,
+  "bytes[3]": 212,
+  "bytes[4]": 37,
+  "bytes[5]": 87,
+  "bytes[6]": 190,
+  "bytes[7]": 33,
+  "bytes[8]": 179,
+  "bytes[9]": 176,
+  "bytes[10]": 40,
+  "bytes[11]": 99,
+  "bytes[12]": 54,
+  "bytes[13]": 86,
+  "bytes[14]": 122,
+  "bytes[15]": 248
+ },
+ "m_ClassName": "Box3dParallelJoint",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

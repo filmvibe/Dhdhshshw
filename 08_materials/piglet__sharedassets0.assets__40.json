@@ -1,0 +1,333 @@
+{
+ "m_Name": "piglet",
+ "m_Shader": {
+  "m_FileID": 0,
+  "m_PathID": 216
+ },
+ "m_ValidKeywords": [
+  "_GAT_ANIMATION_TRANSITION"
+ ],
+ "m_InvalidKeywords": [],
+ "m_LightmapFlags": 4,
+ "m_EnableInstancingVariants": true,
+ "m_DoubleSidedGI": false,
+ "m_CustomRenderQueue": -1,
+ "stringTagMap": [],
+ "disabledShaderPasses": [
+  "MOTIONVECTORS"
+ ],
+ "m_SavedProperties": {
+  "m_TexEnvs": [
+   [
+    "_GATTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MainTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 138
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ],
+   [
+    "_MaskTex",
+    {
+     "m_Texture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+     },
+     "m_Scale": {
+      "x": 1.0,
+      "y": 1.0
+     },
+     "m_Offset": {
+      "x": 0.0,
+      "y": 0.0
+     }
+    }
+   ]
+  ],
+  "m_Ints": [],
+  "m_Floats": [
+   [
+    "_AddPrecomputedVelocity",
+    0.0
+   ],
+   [
+    "_AlphaClip",
+    0.0
+   ],
+   [
+    "_AlphaToMask",
+    0.0
+   ],
+   [
+    "_AnimProgress",
+    0.4202263355255127
+   ],
+   [
+    "_Blend",
+    0.0
+   ],
+   [
+    "_BlendModePreserveSpecular",
+    1.0
+   ],
+   [
+    "_BoneCount",
+    1.0
+   ],
+   [
+    "_BumpScale",
+    1.0
+   ],
+   [
+    "_ClearCoatMask",
+    0.0
+   ],
+   [
+    "_ClearCoatSmoothness",
+    0.0
+   ],
+   [
+    "_Cull",
+    2.0
+   ],
+   [
+    "_Cutoff",
+    0.5
+   ],
+   [
+    "_DetailAlbedoMapScale",
+    1.0
+   ],
+   [
+    "_DetailNormalMapScale",
+    1.0
+   ],
+   [
+    "_DstBlend",
+    0.0
+   ],
+   [
+    "_DstBlendAlpha",
+    0.0
+   ],
+   [
+    "_EnvironmentReflections",
+    1.0
+   ],
+   [
+    "_Frames",
+    50.0
+   ],
+   [
+    "_GATAnimationTransition",
+    1.0
+   ],
+   [
+    "_GATBlendshapes",
+    0.0
+   ],
+   [
+    "_GlossMapScale",
+    0.0
+   ],
+   [
+    "_Glossiness",
+    0.0
+   ],
+   [
+    "_GlossyReflections",
+    0.0
+   ],
+   [
+    "_ItemPresent",
+    0.0
+   ],
+   [
+    "_ItemYawSpeed",
+    1.7999999523162842
+   ],
+   [
+    "_Metallic",
+    0.0
+   ],
+   [
+    "_OcclusionStrength",
+    1.0
+   ],
+   [
+    "_Parallax",
+    0.004999999888241291
+   ],
+   [
+    "_QueueOffset",
+    0.0
+   ],
+   [
+    "_ReceiveShadows",
+    1.0
+   ],
+   [
+    "_RimThreshold",
+    0.699999988079071
+   ],
+   [
+    "_Scale",
+    0.5
+   ],
+   [
+    "_Smoothness",
+    0.5
+   ],
+   [
+    "_SmoothnessTextureChannel",
+    0.0
+   ],
+   [
+    "_SpecularHighlights",
+    1.0
+   ],
+   [
+    "_SrcBlend",
+    1.0
+   ],
+   [
+    "_SrcBlendAlpha",
+    1.0
+   ],
+   [
+    "_Surface",
+    0.0
+   ],
+   [
+    "_TexSize",
+    16.0
+   ],
+   [
+    "_TexWidth",
+    9.0
+   ],
+   [
+    "_WorkflowMode",
+    1.0
+   ],
+   [
+    "_XRMotionVectorsPass",
+    1.0
+   ],
+   [
+    "_ZWrite",
+    1.0
+   ]
+  ],
+  "m_Colors": [
+   [
+    "_BaseColor",
+    {
+     "r": 0.15094339847564697,
+     "g": 0.15094339847564697,
+     "b": 0.15094339847564697,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color",
+    {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color1",
+    {
+     "r": 0.15294118225574493,
+     "g": 0.15294118225574493,
+     "b": 0.15294118225574493,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color2",
+    {
+     "r": 0.15294118225574493,
+     "g": 0.15294118225574493,
+     "b": 0.15294118225574493,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color3",
+    {
+     "r": 0.15094339847564697,
+     "g": 0.15094339847564697,
+     "b": 0.15094339847564697,
+     "a": 1.0
+    }
+   ],
+   [
+    "_Color4",
+    {
+     "r": 0.15294118225574493,
+     "g": 0.15294118225574493,
+     "b": 0.15294118225574493,
+     "a": 1.0
+    }
+   ],
+   [
+    "_EmissionColor",
+    {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0
+    }
+   ],
+   [
+    "_RimColor",
+    {
+     "r": 0.8113207817077637,
+     "g": 0.8113207817077637,
+     "b": 0.8113207817077637,
+     "a": 1.0
+    }
+   ],
+   [
+    "_SpecColor",
+    {
+     "r": 0.19999995827674866,
+     "g": 0.19999995827674866,
+     "b": 0.19999995827674866,
+     "a": 1.0
+    }
+   ]
+  ]
+ },
+ "m_BuildTextureStacks": []
+}

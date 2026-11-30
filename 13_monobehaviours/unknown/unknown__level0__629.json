@@ -1,0 +1,47 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 17481859072
+ },
+ "m_Name": "",
+ "conversionSettings": [
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1596
+   },
+   "prefab": {
+    "m_FileID": 2,
+    "m_PathID": 1786
+   },
+   "spawnYOffset": 1.0,
+   "playWhenRestored": 16
+  },
+  {
+   "template": {
+    "m_FileID": 2,
+    "m_PathID": 1592
+   },
+   "prefab": {
+    "m_FileID": 2,
+    "m_PathID": 1847
+   },
+   "spawnYOffset": 1.0,
+   "playWhenRestored": 16
+  }
+ ],
+ "ropeTieAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1628
+ },
+ "ropeUntieAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1629
+ },
+ "__script__": "unknown"
+}

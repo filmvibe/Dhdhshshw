@@ -1,0 +1,25 @@
+{
+ "m_Name": "PauseMenuBookAnimationEvents",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 23,
+  "bytes[1]": 163,
+  "bytes[2]": 233,
+  "bytes[3]": 230,
+  "bytes[4]": 251,
+  "bytes[5]": 89,
+  "bytes[6]": 197,
+  "bytes[7]": 142,
+  "bytes[8]": 17,
+  "bytes[9]": 232,
+  "bytes[10]": 75,
+  "bytes[11]": 36,
+  "bytes[12]": 188,
+  "bytes[13]": 51,
+  "bytes[14]": 176,
+  "bytes[15]": 46
+ },
+ "m_ClassName": "PauseMenuBookAnimationEvents",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

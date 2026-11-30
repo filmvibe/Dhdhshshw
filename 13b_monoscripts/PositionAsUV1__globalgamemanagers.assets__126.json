@@ -1,0 +1,25 @@
+{
+ "m_Name": "PositionAsUV1",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 175,
+  "bytes[1]": 183,
+  "bytes[2]": 182,
+  "bytes[3]": 93,
+  "bytes[4]": 40,
+  "bytes[5]": 213,
+  "bytes[6]": 167,
+  "bytes[7]": 66,
+  "bytes[8]": 62,
+  "bytes[9]": 105,
+  "bytes[10]": 161,
+  "bytes[11]": 176,
+  "bytes[12]": 118,
+  "bytes[13]": 190,
+  "bytes[14]": 0,
+  "bytes[15]": 100
+ },
+ "m_ClassName": "PositionAsUV1",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

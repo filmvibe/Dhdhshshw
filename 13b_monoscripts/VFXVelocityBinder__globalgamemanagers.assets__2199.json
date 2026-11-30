@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXVelocityBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 43,
+  "bytes[1]": 227,
+  "bytes[2]": 49,
+  "bytes[3]": 28,
+  "bytes[4]": 113,
+  "bytes[5]": 78,
+  "bytes[6]": 215,
+  "bytes[7]": 217,
+  "bytes[8]": 240,
+  "bytes[9]": 172,
+  "bytes[10]": 251,
+  "bytes[11]": 216,
+  "bytes[12]": 156,
+  "bytes[13]": 2,
+  "bytes[14]": 100,
+  "bytes[15]": 133
+ },
+ "m_ClassName": "VFXVelocityBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

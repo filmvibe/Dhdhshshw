@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnMouseExitMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 248,
+  "bytes[1]": 84,
+  "bytes[2]": 175,
+  "bytes[3]": 88,
+  "bytes[4]": 96,
+  "bytes[5]": 17,
+  "bytes[6]": 221,
+  "bytes[7]": 25,
+  "bytes[8]": 69,
+  "bytes[9]": 116,
+  "bytes[10]": 248,
+  "bytes[11]": 149,
+  "bytes[12]": 70,
+  "bytes[13]": 100,
+  "bytes[14]": 46,
+  "bytes[15]": 41
+ },
+ "m_ClassName": "UnityOnMouseExitMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

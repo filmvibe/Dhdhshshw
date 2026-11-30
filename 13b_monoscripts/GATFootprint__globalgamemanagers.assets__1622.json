@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATFootprint",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 136,
+  "bytes[1]": 17,
+  "bytes[2]": 76,
+  "bytes[3]": 17,
+  "bytes[4]": 171,
+  "bytes[5]": 166,
+  "bytes[6]": 56,
+  "bytes[7]": 133,
+  "bytes[8]": 154,
+  "bytes[9]": 154,
+  "bytes[10]": 74,
+  "bytes[11]": 240,
+  "bytes[12]": 106,
+  "bytes[13]": 176,
+  "bytes[14]": 9,
+  "bytes[15]": 181
+ },
+ "m_ClassName": "GATFootprint",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

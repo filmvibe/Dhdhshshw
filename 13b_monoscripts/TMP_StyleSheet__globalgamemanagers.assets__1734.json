@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_StyleSheet",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 141,
+  "bytes[1]": 83,
+  "bytes[2]": 24,
+  "bytes[3]": 237,
+  "bytes[4]": 132,
+  "bytes[5]": 136,
+  "bytes[6]": 177,
+  "bytes[7]": 254,
+  "bytes[8]": 23,
+  "bytes[9]": 192,
+  "bytes[10]": 128,
+  "bytes[11]": 68,
+  "bytes[12]": 206,
+  "bytes[13]": 27,
+  "bytes[14]": 131,
+  "bytes[15]": 9
+ },
+ "m_ClassName": "TMP_StyleSheet",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

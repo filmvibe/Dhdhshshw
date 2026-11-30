@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1359
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1682
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUI Toggle 3",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

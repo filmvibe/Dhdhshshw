@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 413
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 351
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 534
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 535
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Icon",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

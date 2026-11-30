@@ -1,0 +1,25 @@
+{
+ "m_Name": "WeaponTool",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 211,
+  "bytes[1]": 169,
+  "bytes[2]": 157,
+  "bytes[3]": 47,
+  "bytes[4]": 142,
+  "bytes[5]": 220,
+  "bytes[6]": 93,
+  "bytes[7]": 184,
+  "bytes[8]": 164,
+  "bytes[9]": 241,
+  "bytes[10]": 189,
+  "bytes[11]": 162,
+  "bytes[12]": 156,
+  "bytes[13]": 68,
+  "bytes[14]": 135,
+  "bytes[15]": 94
+ },
+ "m_ClassName": "WeaponTool",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

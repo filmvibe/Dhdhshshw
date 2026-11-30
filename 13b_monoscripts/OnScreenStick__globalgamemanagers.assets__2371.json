@@ -1,0 +1,25 @@
+{
+ "m_Name": "OnScreenStick",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 33,
+  "bytes[1]": 93,
+  "bytes[2]": 45,
+  "bytes[3]": 198,
+  "bytes[4]": 236,
+  "bytes[5]": 110,
+  "bytes[6]": 160,
+  "bytes[7]": 103,
+  "bytes[8]": 40,
+  "bytes[9]": 57,
+  "bytes[10]": 142,
+  "bytes[11]": 163,
+  "bytes[12]": 154,
+  "bytes[13]": 16,
+  "bytes[14]": 60,
+  "bytes[15]": 179
+ },
+ "m_ClassName": "OnScreenStick",
+ "m_Namespace": "UnityEngine.InputSystem.OnScreen",
+ "m_AssemblyName": "Unity.InputSystem"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "VirtualMouseInput",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 237,
+  "bytes[1]": 142,
+  "bytes[2]": 98,
+  "bytes[3]": 240,
+  "bytes[4]": 126,
+  "bytes[5]": 200,
+  "bytes[6]": 120,
+  "bytes[7]": 35,
+  "bytes[8]": 63,
+  "bytes[9]": 84,
+  "bytes[10]": 147,
+  "bytes[11]": 163,
+  "bytes[12]": 53,
+  "bytes[13]": 0,
+  "bytes[14]": 52,
+  "bytes[15]": 147
+ },
+ "m_ClassName": "VirtualMouseInput",
+ "m_Namespace": "UnityEngine.InputSystem.UI",
+ "m_AssemblyName": "Unity.InputSystem"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnTriggerEnterMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 177,
+  "bytes[1]": 38,
+  "bytes[2]": 64,
+  "bytes[3]": 223,
+  "bytes[4]": 219,
+  "bytes[5]": 89,
+  "bytes[6]": 102,
+  "bytes[7]": 129,
+  "bytes[8]": 62,
+  "bytes[9]": 157,
+  "bytes[10]": 216,
+  "bytes[11]": 56,
+  "bytes[12]": 137,
+  "bytes[13]": 62,
+  "bytes[14]": 108,
+  "bytes[15]": 74
+ },
+ "m_ClassName": "UnityOnTriggerEnterMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1527
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1911
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1842
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "ViewDistance",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

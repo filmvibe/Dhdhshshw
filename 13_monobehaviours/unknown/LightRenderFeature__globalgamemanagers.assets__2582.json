@@ -1,0 +1,26 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 42530242560
+ },
+ "m_Name": "LightRenderFeature",
+ "m_Active": 1,
+ "renderPassEvent": 300,
+ "lightingCompute": {
+  "m_FileID": 0,
+  "m_PathID": 99
+ },
+ "applyShader": {
+  "m_FileID": 0,
+  "m_PathID": 74
+ },
+ "downsample": 0.5,
+ "upscaleResult": 1,
+ "debugTiles": 0,
+ "__script__": "unknown"
+}

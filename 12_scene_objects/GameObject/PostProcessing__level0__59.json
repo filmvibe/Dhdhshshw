@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 218
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 582
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "PostProcessing",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1236
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1839
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1835
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1845
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1857
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "DebugUIBitField",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

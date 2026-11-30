@@ -1,0 +1,25 @@
+{
+ "m_Name": "LensFlareDataSRP",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 212,
+  "bytes[1]": 151,
+  "bytes[2]": 226,
+  "bytes[3]": 119,
+  "bytes[4]": 238,
+  "bytes[5]": 9,
+  "bytes[6]": 146,
+  "bytes[7]": 58,
+  "bytes[8]": 164,
+  "bytes[9]": 76,
+  "bytes[10]": 81,
+  "bytes[11]": 144,
+  "bytes[12]": 26,
+  "bytes[13]": 143,
+  "bytes[14]": 104,
+  "bytes[15]": 249
+ },
+ "m_ClassName": "LensFlareDataSRP",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

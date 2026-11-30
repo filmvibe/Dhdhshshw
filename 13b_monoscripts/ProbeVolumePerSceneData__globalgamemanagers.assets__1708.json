@@ -1,0 +1,25 @@
+{
+ "m_Name": "ProbeVolumePerSceneData",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 17,
+  "bytes[1]": 62,
+  "bytes[2]": 84,
+  "bytes[3]": 246,
+  "bytes[4]": 116,
+  "bytes[5]": 86,
+  "bytes[6]": 208,
+  "bytes[7]": 231,
+  "bytes[8]": 117,
+  "bytes[9]": 76,
+  "bytes[10]": 5,
+  "bytes[11]": 152,
+  "bytes[12]": 238,
+  "bytes[13]": 42,
+  "bytes[14]": 109,
+  "bytes[15]": 212
+ },
+ "m_ClassName": "ProbeVolumePerSceneData",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "WaterManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 231,
+  "bytes[1]": 25,
+  "bytes[2]": 4,
+  "bytes[3]": 193,
+  "bytes[4]": 207,
+  "bytes[5]": 216,
+  "bytes[6]": 211,
+  "bytes[7]": 232,
+  "bytes[8]": 252,
+  "bytes[9]": 230,
+  "bytes[10]": 45,
+  "bytes[11]": 91,
+  "bytes[12]": 195,
+  "bytes[13]": 163,
+  "bytes[14]": 202,
+  "bytes[15]": 1
+ },
+ "m_ClassName": "WaterManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

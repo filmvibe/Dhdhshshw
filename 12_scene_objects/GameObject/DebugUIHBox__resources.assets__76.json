@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 970
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1571
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1442
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1488
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1392
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "DebugUIHBox",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

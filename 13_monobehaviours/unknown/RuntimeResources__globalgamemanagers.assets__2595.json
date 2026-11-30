@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 24444403712
+ },
+ "m_Name": "RuntimeResources",
+ "m_SDFRayMapCS": {
+  "m_FileID": 0,
+  "m_PathID": 101
+ },
+ "m_SDFNormalsCS": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_SDFRayMapShader": {
+  "m_FileID": 0,
+  "m_PathID": 53
+ },
+ "__script__": "unknown"
+}

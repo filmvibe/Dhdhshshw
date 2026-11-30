@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputStateWindow",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 221,
+  "bytes[1]": 142,
+  "bytes[2]": 199,
+  "bytes[3]": 166,
+  "bytes[4]": 66,
+  "bytes[5]": 219,
+  "bytes[6]": 170,
+  "bytes[7]": 87,
+  "bytes[8]": 57,
+  "bytes[9]": 10,
+  "bytes[10]": 7,
+  "bytes[11]": 124,
+  "bytes[12]": 122,
+  "bytes[13]": 156,
+  "bytes[14]": 31,
+  "bytes[15]": 223
+ },
+ "m_ClassName": "InputStateWindow",
+ "m_Namespace": "UnityEngine.InputSystem.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

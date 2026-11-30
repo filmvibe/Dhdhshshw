@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnMouseDragMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 182,
+  "bytes[1]": 48,
+  "bytes[2]": 125,
+  "bytes[3]": 252,
+  "bytes[4]": 84,
+  "bytes[5]": 204,
+  "bytes[6]": 169,
+  "bytes[7]": 186,
+  "bytes[8]": 68,
+  "bytes[9]": 244,
+  "bytes[10]": 113,
+  "bytes[11]": 133,
+  "bytes[12]": 197,
+  "bytes[13]": 120,
+  "bytes[14]": 176,
+  "bytes[15]": 206
+ },
+ "m_ClassName": "UnityOnMouseDragMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "ColorLookup",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 252,
+  "bytes[1]": 233,
+  "bytes[2]": 157,
+  "bytes[3]": 231,
+  "bytes[4]": 171,
+  "bytes[5]": 112,
+  "bytes[6]": 14,
+  "bytes[7]": 12,
+  "bytes[8]": 76,
+  "bytes[9]": 70,
+  "bytes[10]": 110,
+  "bytes[11]": 189,
+  "bytes[12]": 88,
+  "bytes[13]": 58,
+  "bytes[14]": 163,
+  "bytes[15]": 6
+ },
+ "m_ClassName": "ColorLookup",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

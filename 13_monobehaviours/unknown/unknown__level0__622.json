@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 33940307968
+ },
+ "m_Name": "",
+ "animSpeed": 1.0,
+ "animationFps": 24.0,
+ "subAnimationComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 284
+ },
+ "rootMotionComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 258
+ },
+ "updateAnimFramesShader": {
+  "m_FileID": 2,
+  "m_PathID": 267
+ },
+ "animationTransitionSpeed": 0.4000000059604645,
+ "updateFrequency": 60.0,
+ "__script__": "unknown"
+}

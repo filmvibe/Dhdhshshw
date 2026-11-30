@@ -1,0 +1,41 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 27
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36641439744
+ },
+ "m_Name": "",
+ "messageText": {
+  "m_FileID": 0,
+  "m_PathID": 503
+ },
+ "promptContainer": {
+  "m_FileID": 0,
+  "m_PathID": 100
+ },
+ "yesNoContainer": {
+  "m_FileID": 0,
+  "m_PathID": 5
+ },
+ "okContainer": {
+  "m_FileID": 0,
+  "m_PathID": 75
+ },
+ "acceptAudioClip": {
+  "m_FileID": 2,
+  "m_PathID": 474
+ },
+ "cancelAudioClip": {
+  "m_FileID": 2,
+  "m_PathID": 392
+ },
+ "alertAudioClip": {
+  "m_FileID": 2,
+  "m_PathID": 519
+ },
+ "__script__": "unknown"
+}

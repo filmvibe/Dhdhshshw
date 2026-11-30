@@ -1,0 +1,25 @@
+{
+ "m_Name": "TimelineAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 4,
+  "bytes[1]": 182,
+  "bytes[2]": 104,
+  "bytes[3]": 91,
+  "bytes[4]": 111,
+  "bytes[5]": 114,
+  "bytes[6]": 76,
+  "bytes[7]": 13,
+  "bytes[8]": 96,
+  "bytes[9]": 36,
+  "bytes[10]": 230,
+  "bytes[11]": 182,
+  "bytes[12]": 249,
+  "bytes[13]": 108,
+  "bytes[14]": 130,
+  "bytes[15]": 2
+ },
+ "m_ClassName": "TimelineAsset",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

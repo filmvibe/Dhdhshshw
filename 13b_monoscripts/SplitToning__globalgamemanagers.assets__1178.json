@@ -1,0 +1,25 @@
+{
+ "m_Name": "SplitToning",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 39,
+  "bytes[1]": 252,
+  "bytes[2]": 244,
+  "bytes[3]": 111,
+  "bytes[4]": 5,
+  "bytes[5]": 218,
+  "bytes[6]": 87,
+  "bytes[7]": 132,
+  "bytes[8]": 157,
+  "bytes[9]": 48,
+  "bytes[10]": 104,
+  "bytes[11]": 38,
+  "bytes[12]": 251,
+  "bytes[13]": 50,
+  "bytes[14]": 235,
+  "bytes[15]": 24
+ },
+ "m_ClassName": "SplitToning",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

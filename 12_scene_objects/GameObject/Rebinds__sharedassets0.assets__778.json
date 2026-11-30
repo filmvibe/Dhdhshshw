@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1492
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1785
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Rebinds",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

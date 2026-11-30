@@ -1,0 +1,80 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 212
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 547
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 548
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 691
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 549
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 550
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 494
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 551
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 339
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 485
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 552
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 692
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "Player",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "VariablesAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 198,
+  "bytes[1]": 54,
+  "bytes[2]": 155,
+  "bytes[3]": 76,
+  "bytes[4]": 195,
+  "bytes[5]": 190,
+  "bytes[6]": 98,
+  "bytes[7]": 13,
+  "bytes[8]": 108,
+  "bytes[9]": 147,
+  "bytes[10]": 0,
+  "bytes[11]": 233,
+  "bytes[12]": 32,
+  "bytes[13]": 188,
+  "bytes[14]": 61,
+  "bytes[15]": 82
+ },
+ "m_ClassName": "VariablesAsset",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

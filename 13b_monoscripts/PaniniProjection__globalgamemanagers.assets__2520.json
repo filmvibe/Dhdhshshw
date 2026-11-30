@@ -1,0 +1,25 @@
+{
+ "m_Name": "PaniniProjection",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 1,
+  "bytes[1]": 114,
+  "bytes[2]": 122,
+  "bytes[3]": 4,
+  "bytes[4]": 10,
+  "bytes[5]": 169,
+  "bytes[6]": 101,
+  "bytes[7]": 215,
+  "bytes[8]": 250,
+  "bytes[9]": 228,
+  "bytes[10]": 28,
+  "bytes[11]": 60,
+  "bytes[12]": 30,
+  "bytes[13]": 29,
+  "bytes[14]": 158,
+  "bytes[15]": 229
+ },
+ "m_ClassName": "PaniniProjection",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "LightManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 44,
+  "bytes[1]": 21,
+  "bytes[2]": 210,
+  "bytes[3]": 110,
+  "bytes[4]": 228,
+  "bytes[5]": 10,
+  "bytes[6]": 119,
+  "bytes[7]": 155,
+  "bytes[8]": 73,
+  "bytes[9]": 246,
+  "bytes[10]": 48,
+  "bytes[11]": 11,
+  "bytes[12]": 227,
+  "bytes[13]": 5,
+  "bytes[14]": 70,
+  "bytes[15]": 247
+ },
+ "m_ClassName": "LightManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

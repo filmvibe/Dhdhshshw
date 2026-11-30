@@ -1,0 +1,25 @@
+{
+ "m_Name": "WeatherRenderFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 131,
+  "bytes[1]": 202,
+  "bytes[2]": 96,
+  "bytes[3]": 158,
+  "bytes[4]": 155,
+  "bytes[5]": 144,
+  "bytes[6]": 28,
+  "bytes[7]": 150,
+  "bytes[8]": 74,
+  "bytes[9]": 153,
+  "bytes[10]": 24,
+  "bytes[11]": 127,
+  "bytes[12]": 203,
+  "bytes[13]": 219,
+  "bytes[14]": 235,
+  "bytes[15]": 203
+ },
+ "m_ClassName": "WeatherRenderFeature",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,19 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 102
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 22464692224
+ },
+ "m_Name": "",
+ "setGroupIndicesComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 286
+ },
+ "smallHuddleDistance": 1.0,
+ "largeHuddleDistance": 2.5,
+ "__script__": "unknown"
+}

@@ -1,0 +1,44 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1529
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1213
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1959
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1831
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1734
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1816
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Dropdown",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

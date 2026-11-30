@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 401
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 344
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 487
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "WorldSerializerStatus",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

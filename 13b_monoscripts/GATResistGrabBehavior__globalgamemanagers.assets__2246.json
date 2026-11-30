@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATResistGrabBehavior",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 150,
+  "bytes[1]": 35,
+  "bytes[2]": 44,
+  "bytes[3]": 205,
+  "bytes[4]": 220,
+  "bytes[5]": 5,
+  "bytes[6]": 169,
+  "bytes[7]": 44,
+  "bytes[8]": 48,
+  "bytes[9]": 55,
+  "bytes[10]": 198,
+  "bytes[11]": 88,
+  "bytes[12]": 66,
+  "bytes[13]": 33,
+  "bytes[14]": 195,
+  "bytes[15]": 203
+ },
+ "m_ClassName": "GATResistGrabBehavior",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

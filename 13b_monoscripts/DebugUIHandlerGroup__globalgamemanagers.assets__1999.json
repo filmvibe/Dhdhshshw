@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUIHandlerGroup",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 218,
+  "bytes[1]": 40,
+  "bytes[2]": 29,
+  "bytes[3]": 200,
+  "bytes[4]": 121,
+  "bytes[5]": 199,
+  "bytes[6]": 147,
+  "bytes[7]": 46,
+  "bytes[8]": 12,
+  "bytes[9]": 150,
+  "bytes[10]": 105,
+  "bytes[11]": 218,
+  "bytes[12]": 136,
+  "bytes[13]": 174,
+  "bytes[14]": 64,
+  "bytes[15]": 192
+ },
+ "m_ClassName": "DebugUIHandlerGroup",
+ "m_Namespace": "UnityEngine.Rendering.UI",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

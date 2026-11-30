@@ -1,0 +1,25 @@
+{
+ "m_Name": "SignalAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 163,
+  "bytes[1]": 144,
+  "bytes[2]": 25,
+  "bytes[3]": 133,
+  "bytes[4]": 235,
+  "bytes[5]": 7,
+  "bytes[6]": 108,
+  "bytes[7]": 28,
+  "bytes[8]": 155,
+  "bytes[9]": 117,
+  "bytes[10]": 98,
+  "bytes[11]": 252,
+  "bytes[12]": 168,
+  "bytes[13]": 44,
+  "bytes[14]": 163,
+  "bytes[15]": 224
+ },
+ "m_ClassName": "SignalAsset",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

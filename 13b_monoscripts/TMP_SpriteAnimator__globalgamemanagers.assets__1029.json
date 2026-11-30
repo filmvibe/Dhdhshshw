@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_SpriteAnimator",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 142,
+  "bytes[1]": 109,
+  "bytes[2]": 195,
+  "bytes[3]": 215,
+  "bytes[4]": 151,
+  "bytes[5]": 18,
+  "bytes[6]": 202,
+  "bytes[7]": 73,
+  "bytes[8]": 52,
+  "bytes[9]": 246,
+  "bytes[10]": 213,
+  "bytes[11]": 12,
+  "bytes[12]": 128,
+  "bytes[13]": 240,
+  "bytes[14]": 16,
+  "bytes[15]": 177
+ },
+ "m_ClassName": "TMP_SpriteAnimator",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

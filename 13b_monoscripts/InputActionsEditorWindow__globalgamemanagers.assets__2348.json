@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputActionsEditorWindow",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 255,
+  "bytes[1]": 81,
+  "bytes[2]": 114,
+  "bytes[3]": 188,
+  "bytes[4]": 129,
+  "bytes[5]": 220,
+  "bytes[6]": 45,
+  "bytes[7]": 164,
+  "bytes[8]": 199,
+  "bytes[9]": 222,
+  "bytes[10]": 42,
+  "bytes[11]": 139,
+  "bytes[12]": 245,
+  "bytes[13]": 109,
+  "bytes[14]": 196,
+  "bytes[15]": 184
+ },
+ "m_ClassName": "InputActionsEditorWindow",
+ "m_Namespace": "UnityEngine.InputSystem.Editor",
+ "m_AssemblyName": "Unity.InputSystem"
+}

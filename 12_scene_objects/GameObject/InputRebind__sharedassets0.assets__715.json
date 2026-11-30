@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1482
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1942
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1826
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "InputRebind",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

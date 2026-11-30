@@ -1,0 +1,25 @@
+{
+ "m_Name": "CloudRenderer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 255,
+  "bytes[1]": 76,
+  "bytes[2]": 24,
+  "bytes[3]": 196,
+  "bytes[4]": 219,
+  "bytes[5]": 125,
+  "bytes[6]": 126,
+  "bytes[7]": 179,
+  "bytes[8]": 14,
+  "bytes[9]": 220,
+  "bytes[10]": 249,
+  "bytes[11]": 141,
+  "bytes[12]": 18,
+  "bytes[13]": 152,
+  "bytes[14]": 107,
+  "bytes[15]": 107
+ },
+ "m_ClassName": "CloudRenderer",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

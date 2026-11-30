@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXPositionBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 250,
+  "bytes[1]": 204,
+  "bytes[2]": 208,
+  "bytes[3]": 92,
+  "bytes[4]": 190,
+  "bytes[5]": 139,
+  "bytes[6]": 2,
+  "bytes[7]": 95,
+  "bytes[8]": 146,
+  "bytes[9]": 102,
+  "bytes[10]": 14,
+  "bytes[11]": 39,
+  "bytes[12]": 167,
+  "bytes[13]": 39,
+  "bytes[14]": 254,
+  "bytes[15]": 98
+ },
+ "m_ClassName": "VFXPositionBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXPreviousPositionBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 117,
+  "bytes[1]": 166,
+  "bytes[2]": 78,
+  "bytes[3]": 92,
+  "bytes[4]": 115,
+  "bytes[5]": 232,
+  "bytes[6]": 121,
+  "bytes[7]": 97,
+  "bytes[8]": 135,
+  "bytes[9]": 191,
+  "bytes[10]": 176,
+  "bytes[11]": 18,
+  "bytes[12]": 3,
+  "bytes[13]": 95,
+  "bytes[14]": 128,
+  "bytes[15]": 61
+ },
+ "m_ClassName": "VFXPreviousPositionBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

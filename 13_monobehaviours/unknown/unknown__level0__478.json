@@ -1,0 +1,226 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 35920019456
+ },
+ "m_Name": "",
+ "particlePools": [
+  {
+   "type": "dirt",
+   "pool": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   }
+  }
+ ],
+ "_heightfield": {
+  "m_FileID": 0,
+  "m_PathID": 641
+ },
+ "_heightFieldMeshes": {
+  "m_FileID": 0,
+  "m_PathID": 561
+ },
+ "_propChunkManager": {
+  "m_FileID": 0,
+  "m_PathID": 562
+ },
+ "_waterManager": {
+  "m_FileID": 0,
+  "m_PathID": 651
+ },
+ "_waterWellLogicManager": {
+  "m_FileID": 0,
+  "m_PathID": 657
+ },
+ "_blockManager": {
+  "m_FileID": 0,
+  "m_PathID": 480
+ },
+ "_box3DManager": {
+  "m_FileID": 0,
+  "m_PathID": 645
+ },
+ "_rigidTransformManager": {
+  "m_FileID": 0,
+  "m_PathID": 648
+ },
+ "_gatRigidTransformConversion": {
+  "m_FileID": 0,
+  "m_PathID": 629
+ },
+ "_worldSerializer": {
+  "m_FileID": 0,
+  "m_PathID": 649
+ },
+ "_gat": {
+  "m_FileID": 0,
+  "m_PathID": 481
+ },
+ "_gatChunkManager": {
+  "m_FileID": 0,
+  "m_PathID": 483
+ },
+ "_gatInstanceRaycastShader": {
+  "m_FileID": 2,
+  "m_PathID": 285
+ },
+ "_gatAnimationManager": {
+  "m_FileID": 0,
+  "m_PathID": 622
+ },
+ "_gatSmartCombatBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 682
+ },
+ "_navManager": {
+  "m_FileID": 0,
+  "m_PathID": 640
+ },
+ "_weatherManager": {
+  "m_FileID": 0,
+  "m_PathID": 654
+ },
+ "_skyManager": {
+  "m_FileID": 0,
+  "m_PathID": 646
+ },
+ "_gatStationManager": {
+  "m_FileID": 0,
+  "m_PathID": 678
+ },
+ "_gatSightBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 676
+ },
+ "_gatUtilities": {
+  "m_FileID": 0,
+  "m_PathID": 626
+ },
+ "_mapManager": {
+  "m_FileID": 0,
+  "m_PathID": 650
+ },
+ "_gatRunRandomlyBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 683
+ },
+ "_gatSharedCollisionsBerserkBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 685
+ },
+ "_gatFleeHuddleBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 684
+ },
+ "_gatCommandManager": {
+  "m_FileID": 0,
+  "m_PathID": 627
+ },
+ "_staticRenderer": {
+  "m_FileID": 0,
+  "m_PathID": 638
+ },
+ "_gatBuncher": {
+  "m_FileID": 0,
+  "m_PathID": 675
+ },
+ "_speechManager": {
+  "m_FileID": 0,
+  "m_PathID": 624
+ },
+ "_soundManager": {
+  "m_FileID": 0,
+  "m_PathID": 623
+ },
+ "_bufferRelayoutUtil": {
+  "m_FileID": 0,
+  "m_PathID": 642
+ },
+ "_playerController": {
+  "m_FileID": 0,
+  "m_PathID": 547
+ },
+ "_fakeGATManager": {
+  "m_FileID": 0,
+  "m_PathID": 482
+ },
+ "_gatNames": {
+  "m_FileID": 0,
+  "m_PathID": 696
+ },
+ "_buildPartManager": {
+  "m_FileID": 0,
+  "m_PathID": 639
+ },
+ "_buildPlanManager": {
+  "m_FileID": 0,
+  "m_PathID": 644
+ },
+ "_commandService": {
+  "m_FileID": 0,
+  "m_PathID": 548
+ },
+ "_commandOwnershipService": {
+  "m_FileID": 0,
+  "m_PathID": 484
+ },
+ "_dayManager": {
+  "m_FileID": 0,
+  "m_PathID": 647
+ },
+ "_tutorialManager": {
+  "m_FileID": 0,
+  "m_PathID": 612
+ },
+ "_singleplayer": {
+  "m_FileID": 0,
+  "m_PathID": 634
+ },
+ "_gatHungerBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 679
+ },
+ "_crosshair": {
+  "m_FileID": 0,
+  "m_PathID": 565
+ },
+ "_buildPartIcons": {
+  "m_FileID": 0,
+  "m_PathID": 614
+ },
+ "_buildPartUI": {
+  "m_FileID": 0,
+  "m_PathID": 664
+ },
+ "_promptUI": {
+  "m_FileID": 0,
+  "m_PathID": 533
+ },
+ "_stateDisplayUI": {
+  "m_FileID": 0,
+  "m_PathID": 689
+ },
+ "_fadeUI": {
+  "m_FileID": 0,
+  "m_PathID": 510
+ },
+ "_movie2DManager": {
+  "m_FileID": 0,
+  "m_PathID": 557
+ },
+ "_movie3DManager": {
+  "m_FileID": 0,
+  "m_PathID": 567
+ },
+ "_vfxBurstSpawner": {
+  "m_FileID": 0,
+  "m_PathID": 526
+ },
+ "__script__": "unknown"
+}

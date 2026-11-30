@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXInputButtonBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 52,
+  "bytes[1]": 188,
+  "bytes[2]": 189,
+  "bytes[3]": 75,
+  "bytes[4]": 154,
+  "bytes[5]": 141,
+  "bytes[6]": 30,
+  "bytes[7]": 233,
+  "bytes[8]": 75,
+  "bytes[9]": 101,
+  "bytes[10]": 102,
+  "bytes[11]": 151,
+  "bytes[12]": 119,
+  "bytes[13]": 165,
+  "bytes[14]": 232,
+  "bytes[15]": 180
+ },
+ "m_ClassName": "VFXInputButtonBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

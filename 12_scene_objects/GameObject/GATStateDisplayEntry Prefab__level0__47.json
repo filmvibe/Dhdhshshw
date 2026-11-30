@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 426
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 361
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 569
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 568
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 570
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "GATStateDisplayEntry Prefab",
+ "m_Tag": 0,
+ "m_IsActive": false
+}

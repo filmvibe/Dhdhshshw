@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24310185984
+ },
+ "m_Name": "Shoulder_CarryInfo",
+ "localPosition": {
+  "x": 0.5,
+  "y": -0.699999988079071,
+  "z": 0.6000000238418579
+ },
+ "localEulerAngles": {
+  "x": -4.5,
+  "y": -29.5,
+  "z": -0.9200000166893005
+ },
+ "scaleLocalXByAspectRatio": 1,
+ "__script__": "unknown"
+}

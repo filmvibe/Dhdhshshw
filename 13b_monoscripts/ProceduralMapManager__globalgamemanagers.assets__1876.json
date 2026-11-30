@@ -1,0 +1,25 @@
+{
+ "m_Name": "ProceduralMapManager",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 16,
+  "bytes[1]": 131,
+  "bytes[2]": 129,
+  "bytes[3]": 152,
+  "bytes[4]": 93,
+  "bytes[5]": 158,
+  "bytes[6]": 227,
+  "bytes[7]": 20,
+  "bytes[8]": 235,
+  "bytes[9]": 184,
+  "bytes[10]": 231,
+  "bytes[11]": 48,
+  "bytes[12]": 179,
+  "bytes[13]": 221,
+  "bytes[14]": 147,
+  "bytes[15]": 145
+ },
+ "m_ClassName": "ProceduralMapManager",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

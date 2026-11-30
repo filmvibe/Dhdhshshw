@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1380
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1278
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1915
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1993
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Image",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

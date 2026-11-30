@@ -1,0 +1,149 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41506832384
+ },
+ "m_Name": "bp_bed",
+ "displayName": "Bed",
+ "meshMaterials": [
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 174
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 17
+   }
+  },
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 193
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 18
+   }
+  }
+ ],
+ "collisionShapes": [
+  {
+   "m00": 2.0,
+   "m10": 0.0,
+   "m20": 0.0,
+   "m30": 0.0,
+   "m01": 0.0,
+   "m11": 0.3999999761581421,
+   "m21": 0.0,
+   "m31": 0.19999998807907104,
+   "m02": 0.0,
+   "m12": 0.0,
+   "m22": 2.0,
+   "m32": 0.0,
+   "m03": 0.0,
+   "m13": 0.0,
+   "m23": 0.0,
+   "m33": 1.0
+  }
+ ],
+ "navPrevents": [
+  {
+   "cell": {
+    "x": -1,
+    "y": -1,
+    "z": 0
+   },
+   "side": 4
+  },
+  {
+   "cell": {
+    "x": 0,
+    "y": -1,
+    "z": 0
+   },
+   "side": 4
+  },
+  {
+   "cell": {
+    "x": -1,
+    "y": -1,
+    "z": -1
+   },
+   "side": 4
+  },
+  {
+   "cell": {
+    "x": 0,
+    "y": -1,
+    "z": -1
+   },
+   "side": 4
+  },
+  {
+   "cell": {
+    "x": -2,
+    "y": 0,
+    "z": -1
+   },
+   "side": 1
+  },
+  {
+   "cell": {
+    "x": -2,
+    "y": 0,
+    "z": 0
+   },
+   "side": 1
+  }
+ ],
+ "mask": 0,
+ "platformAttributes": 0,
+ "logicManager": 1,
+ "hideFromBlueprintTool": 0,
+ "stationTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 1587
+ },
+ "clearTerrainCells": [
+  {
+   "x": 0,
+   "y": 0
+  },
+  {
+   "x": -1,
+   "y": 0
+  },
+  {
+   "x": 0,
+   "y": -1
+  },
+  {
+   "x": -1,
+   "y": -1
+  }
+ ],
+ "placementStyle": 1,
+ "allowYOffsetPlacement": 0,
+ "allowXZOffsetPlacement": 1,
+ "rigidTransformPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "constructionRequirements": [
+  {
+   "req": 0,
+   "amount": 1
+  }
+ ],
+ "thumbnailAsset": {
+  "m_FileID": 0,
+  "m_PathID": 80
+ },
+ "__script__": "unknown"
+}

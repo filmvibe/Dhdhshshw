@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXTriggerEventBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 32,
+  "bytes[1]": 156,
+  "bytes[2]": 19,
+  "bytes[3]": 120,
+  "bytes[4]": 242,
+  "bytes[5]": 60,
+  "bytes[6]": 69,
+  "bytes[7]": 55,
+  "bytes[8]": 89,
+  "bytes[9]": 81,
+  "bytes[10]": 193,
+  "bytes[11]": 113,
+  "bytes[12]": 89,
+  "bytes[13]": 67,
+  "bytes[14]": 21,
+  "bytes[15]": 159
+ },
+ "m_ClassName": "VFXTriggerEventBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

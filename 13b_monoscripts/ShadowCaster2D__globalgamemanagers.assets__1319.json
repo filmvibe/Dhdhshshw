@@ -1,0 +1,25 @@
+{
+ "m_Name": "ShadowCaster2D",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 31,
+  "bytes[1]": 131,
+  "bytes[2]": 238,
+  "bytes[3]": 241,
+  "bytes[4]": 58,
+  "bytes[5]": 121,
+  "bytes[6]": 244,
+  "bytes[7]": 54,
+  "bytes[8]": 217,
+  "bytes[9]": 185,
+  "bytes[10]": 41,
+  "bytes[11]": 53,
+  "bytes[12]": 157,
+  "bytes[13]": 162,
+  "bytes[14]": 26,
+  "bytes[15]": 182
+ },
+ "m_ClassName": "ShadowCaster2D",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.2D.Runtime"
+}

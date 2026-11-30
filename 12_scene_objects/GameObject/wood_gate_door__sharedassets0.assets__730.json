@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1040
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1898
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "wood_gate_door",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "ScrollRect",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 213,
+  "bytes[1]": 205,
+  "bytes[2]": 127,
+  "bytes[3]": 32,
+  "bytes[4]": 126,
+  "bytes[5]": 145,
+  "bytes[6]": 202,
+  "bytes[7]": 131,
+  "bytes[8]": 54,
+  "bytes[9]": 198,
+  "bytes[10]": 90,
+  "bytes[11]": 87,
+  "bytes[12]": 122,
+  "bytes[13]": 111,
+  "bytes[14]": 178,
+  "bytes[15]": 160
+ },
+ "m_ClassName": "ScrollRect",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}

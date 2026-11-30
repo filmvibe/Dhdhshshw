@@ -1,0 +1,25 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10720641024
+ },
+ "m_Name": "",
+ "worldSerializerText": {
+  "m_FileID": 0,
+  "m_PathID": 487
+ },
+ "saveAudioClip": {
+  "m_FileID": 2,
+  "m_PathID": 366
+ },
+ "loadAudioClip": {
+  "m_FileID": 2,
+  "m_PathID": 497
+ },
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "Volume",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 19,
+  "bytes[1]": 98,
+  "bytes[2]": 3,
+  "bytes[3]": 60,
+  "bytes[4]": 212,
+  "bytes[5]": 145,
+  "bytes[6]": 214,
+  "bytes[7]": 106,
+  "bytes[8]": 211,
+  "bytes[9]": 204,
+  "bytes[10]": 32,
+  "bytes[11]": 106,
+  "bytes[12]": 242,
+  "bytes[13]": 156,
+  "bytes[14]": 192,
+  "bytes[15]": 222
+ },
+ "m_ClassName": "Volume",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

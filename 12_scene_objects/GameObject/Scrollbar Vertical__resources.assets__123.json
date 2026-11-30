@@ -1,0 +1,38 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 906
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 548
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1490
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1480
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1916
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Scrollbar Vertical",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

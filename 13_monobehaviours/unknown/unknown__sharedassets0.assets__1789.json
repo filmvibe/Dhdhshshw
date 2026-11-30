@@ -1,0 +1,37 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 686
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 3942645760
+ },
+ "m_Name": "",
+ "audioSource": {
+  "m_FileID": 0,
+  "m_PathID": 1195
+ },
+ "smr": {
+  "m_FileID": 0,
+  "m_PathID": 1204
+ },
+ "defaultMouthBlendshape": "",
+ "defaultMouthFilterBlendshapes": "",
+ "phonemeBlendshapes": [
+  {
+   "character": "a",
+   "blendshape": "mouth_open"
+  },
+  {
+   "character": "o",
+   "blendshape": "mouth_o"
+  },
+  {
+   "character": "e",
+   "blendshape": "mouth_e"
+  }
+ ],
+ "__script__": "unknown"
+}

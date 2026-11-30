@@ -1,0 +1,310 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 39996882944
+ },
+ "m_Name": "",
+ "headOffset": {
+  "x": 0.0,
+  "y": 1.5,
+  "z": 0.0
+ },
+ "health": 3,
+ "mouseSensitivity": 0.07999999821186066,
+ "walkSpeed": 15.0,
+ "runSpeed": 20.0,
+ "crouchSpeed": 5.0,
+ "minPitch": -85.0,
+ "maxPitch": 85.0,
+ "longPressDuration": 0.20000000298023224,
+ "reachDistance": 2.200000047683716,
+ "jumpHeight": 0.5,
+ "jumpInterval": 0.30000001192092896,
+ "jumpAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1621
+ },
+ "faction": 4,
+ "tools": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 549
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 550
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 494
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 691
+  }
+ ],
+ "headpatTool": {
+  "m_FileID": 0,
+  "m_PathID": 692
+ },
+ "handService": {
+  "m_FileID": 0,
+  "m_PathID": 485
+ },
+ "buildPartManager": {
+  "m_FileID": 0,
+  "m_PathID": 639
+ },
+ "pauseMenuBookPrefab": {
+  "m_FileID": 2,
+  "m_PathID": 1940
+ },
+ "koMovie3D": {
+  "m_FileID": 2,
+  "m_PathID": 1814
+ },
+ "koDizzyStrength": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.015459656715393066,
+    "value": 0.0,
+    "inSlope": -0.0,
+    "outSlope": 4.455875873565674,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.2398824244737625,
+    "value": 1.0,
+    "inSlope": 4.455875873565674,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.38630858063697815,
+    "value": 1.0,
+    "inSlope": -0.0,
+    "outSlope": -1.8674184083938599,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9218071699142456,
+    "value": 0.0,
+    "inSlope": -1.8674184083938599,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -0.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "koDizzyRadius": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.800000011920929,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.800000011920929,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "koDizzySpeed": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.014999999664723873,
+    "value": 0.0,
+    "inSlope": -0.0,
+    "outSlope": 96.98356628417969,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.06296394765377045,
+    "value": 4.65171480178833,
+    "inSlope": 96.98356628417969,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.38630858063697815,
+    "value": 4.65171480178833,
+    "inSlope": -0.0,
+    "outSlope": -8.686697959899902,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.9218071699142456,
+    "value": 0.0,
+    "inSlope": -8.686697959899902,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -0.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "koDizzyBlink": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   },
+   {
+    "time": 0.050546299666166306,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": -0.033261384814977646,
+    "weightedMode": 3,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.9395363330841064
+   },
+   {
+    "time": 0.18025757372379303,
+    "value": 1.0,
+    "inSlope": 13.61290454864502,
+    "outSlope": 0.0,
+    "weightedMode": 3,
+    "inWeight": 0.2062995284795761,
+    "outWeight": 0.26307204365730286
+   },
+   {
+    "time": 0.4059709906578064,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": -14.956416130065918,
+    "weightedMode": 1,
+    "inWeight": 0.4143306016921997,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.4543779492378235,
+    "value": 0.27600541710853577,
+    "inSlope": -2.594297409057617,
+    "outSlope": -0.03445955365896225,
+    "weightedMode": 3,
+    "inWeight": 1.0,
+    "outWeight": 0.9989485740661621
+   },
+   {
+    "time": 0.7132871150970459,
+    "value": 1.0,
+    "inSlope": 33.77841567993164,
+    "outSlope": 0.0,
+    "weightedMode": 1,
+    "inWeight": 0.09013976901769638,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 0.7167664766311646,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": -36.09059143066406,
+    "weightedMode": 2,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.45842093229293823
+   },
+   {
+    "time": 0.7444745302200317,
+    "value": 0.0,
+    "inSlope": -0.27264609932899475,
+    "outSlope": 0.0,
+    "weightedMode": 3,
+    "inWeight": 0.5745598077774048,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 1.0,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "koDizzyAnimDuration": 10.0,
+ "koMovie3DDelay": 4.0,
+ "passOutHours": 4.0,
+ "__script__": "unknown"
+}

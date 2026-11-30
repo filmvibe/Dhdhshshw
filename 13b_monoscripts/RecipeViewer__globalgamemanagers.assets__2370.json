@@ -1,0 +1,25 @@
+{
+ "m_Name": "RecipeViewer",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 121,
+  "bytes[1]": 129,
+  "bytes[2]": 44,
+  "bytes[3]": 229,
+  "bytes[4]": 97,
+  "bytes[5]": 50,
+  "bytes[6]": 64,
+  "bytes[7]": 247,
+  "bytes[8]": 94,
+  "bytes[9]": 211,
+  "bytes[10]": 148,
+  "bytes[11]": 229,
+  "bytes[12]": 114,
+  "bytes[13]": 62,
+  "bytes[14]": 196,
+  "bytes[15]": 208
+ },
+ "m_ClassName": "RecipeViewer",
+ "m_Namespace": "family",
+ "m_AssemblyName": "Assembly-CSharp"
+}

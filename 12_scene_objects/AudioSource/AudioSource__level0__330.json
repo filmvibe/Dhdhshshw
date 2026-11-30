@@ -1,0 +1,117 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 8
+ },
+ "m_Enabled": 1,
+ "OutputAudioMixerGroup": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_audioClip": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Resource": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_PlayOnAwake": true,
+ "m_Volume": 1.0,
+ "m_Pitch": 1.0,
+ "Loop": true,
+ "Mute": false,
+ "Spatialize": false,
+ "SpatializePostEffects": false,
+ "Priority": 150,
+ "DopplerLevel": 1.0,
+ "MinDistance": 1.0,
+ "MaxDistance": 20.0,
+ "Pan2D": 0.0,
+ "rolloffMode": 2,
+ "BypassEffects": false,
+ "BypassListenerEffects": false,
+ "BypassReverbZones": false,
+ "rolloffCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.05000000074505806,
+    "value": 1.0,
+    "inSlope": -4.432643413543701,
+    "outSlope": -4.432643413543701,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.462836891412735
+   },
+   {
+    "time": 0.3237365782260895,
+    "value": 0.354156494140625,
+    "inSlope": -1.049014687538147,
+    "outSlope": -1.049014687538147,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.1938086301088333
+   },
+   {
+    "time": 1.0,
+    "value": 0.0,
+    "inSlope": -0.14749999344348907,
+    "outSlope": -0.14749999344348907,
+    "weightedMode": 0,
+    "inWeight": 0.2506294250488281,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "panLevelCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "spreadCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.125,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "reverbZoneMixCustomCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": 0.0,
+    "outSlope": 0.0,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.3333333432674408
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ }
+}

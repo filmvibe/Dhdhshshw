@@ -1,0 +1,25 @@
+{
+ "m_Name": "DebugUpdater",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 234,
+  "bytes[1]": 94,
+  "bytes[2]": 12,
+  "bytes[3]": 178,
+  "bytes[4]": 246,
+  "bytes[5]": 44,
+  "bytes[6]": 91,
+  "bytes[7]": 175,
+  "bytes[8]": 195,
+  "bytes[9]": 223,
+  "bytes[10]": 183,
+  "bytes[11]": 188,
+  "bytes[12]": 220,
+  "bytes[13]": 149,
+  "bytes[14]": 149,
+  "bytes[15]": 225
+ },
+ "m_ClassName": "DebugUpdater",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

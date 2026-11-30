@@ -1,0 +1,45 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 42
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 10116661248
+ },
+ "m_Name": "",
+ "meshes": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1680
+  }
+ ],
+ "generateComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 241
+ },
+ "compactComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 274
+ },
+ "lodPrepassComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 280
+ },
+ "smallChunkListener": {
+  "m_FileID": 0,
+  "m_PathID": 516
+ },
+ "largeChunkListener": {
+  "m_FileID": 0,
+  "m_PathID": 613
+ },
+ "mainLight": {
+  "m_FileID": 0,
+  "m_PathID": 223
+ },
+ "maxShadowCasterDistance": 70.0,
+ "shadowOBBDilate": 10.0,
+ "__script__": "unknown"
+}

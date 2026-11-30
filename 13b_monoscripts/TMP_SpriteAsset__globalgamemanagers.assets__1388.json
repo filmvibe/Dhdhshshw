@@ -1,0 +1,25 @@
+{
+ "m_Name": "TMP_SpriteAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 129,
+  "bytes[1]": 14,
+  "bytes[2]": 60,
+  "bytes[3]": 34,
+  "bytes[4]": 139,
+  "bytes[5]": 41,
+  "bytes[6]": 92,
+  "bytes[7]": 198,
+  "bytes[8]": 12,
+  "bytes[9]": 77,
+  "bytes[10]": 226,
+  "bytes[11]": 205,
+  "bytes[12]": 217,
+  "bytes[13]": 75,
+  "bytes[14]": 24,
+  "bytes[15]": 203
+ },
+ "m_ClassName": "TMP_SpriteAsset",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

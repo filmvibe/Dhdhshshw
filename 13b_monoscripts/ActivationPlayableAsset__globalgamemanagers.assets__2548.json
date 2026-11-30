@@ -1,0 +1,25 @@
+{
+ "m_Name": "ActivationPlayableAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 11,
+  "bytes[1]": 99,
+  "bytes[2]": 246,
+  "bytes[3]": 211,
+  "bytes[4]": 51,
+  "bytes[5]": 94,
+  "bytes[6]": 17,
+  "bytes[7]": 147,
+  "bytes[8]": 156,
+  "bytes[9]": 232,
+  "bytes[10]": 121,
+  "bytes[11]": 11,
+  "bytes[12]": 144,
+  "bytes[13]": 76,
+  "bytes[14]": 134,
+  "bytes[15]": 145
+ },
+ "m_ClassName": "ActivationPlayableAsset",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

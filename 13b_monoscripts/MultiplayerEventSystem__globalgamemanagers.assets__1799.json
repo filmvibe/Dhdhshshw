@@ -1,0 +1,25 @@
+{
+ "m_Name": "MultiplayerEventSystem",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 64,
+  "bytes[1]": 190,
+  "bytes[2]": 42,
+  "bytes[3]": 209,
+  "bytes[4]": 89,
+  "bytes[5]": 170,
+  "bytes[6]": 26,
+  "bytes[7]": 43,
+  "bytes[8]": 114,
+  "bytes[9]": 236,
+  "bytes[10]": 199,
+  "bytes[11]": 76,
+  "bytes[12]": 179,
+  "bytes[13]": 140,
+  "bytes[14]": 120,
+  "bytes[15]": 36
+ },
+ "m_ClassName": "MultiplayerEventSystem",
+ "m_Namespace": "UnityEngine.InputSystem.UI",
+ "m_AssemblyName": "Unity.InputSystem"
+}

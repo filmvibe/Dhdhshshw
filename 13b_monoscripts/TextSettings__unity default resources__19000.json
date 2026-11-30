@@ -1,0 +1,25 @@
+{
+ "m_Name": "TextSettings",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 106,
+  "bytes[1]": 78,
+  "bytes[2]": 206,
+  "bytes[3]": 137,
+  "bytes[4]": 24,
+  "bytes[5]": 207,
+  "bytes[6]": 188,
+  "bytes[7]": 11,
+  "bytes[8]": 15,
+  "bytes[9]": 225,
+  "bytes[10]": 150,
+  "bytes[11]": 50,
+  "bytes[12]": 123,
+  "bytes[13]": 243,
+  "bytes[14]": 230,
+  "bytes[15]": 163
+ },
+ "m_ClassName": "TextSettings",
+ "m_Namespace": "UnityEngine.TextCore.Text",
+ "m_AssemblyName": "UnityEngine"
+}

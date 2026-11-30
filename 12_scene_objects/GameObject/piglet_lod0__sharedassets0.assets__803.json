@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1000
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1205
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "piglet_lod0",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

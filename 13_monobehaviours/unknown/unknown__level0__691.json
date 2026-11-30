@@ -1,0 +1,76 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 36
+ },
+ "m_Enabled": 0,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 30014439424
+ },
+ "m_Name": "",
+ "camera": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "buildPlanStencilMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 32
+ },
+ "buildPlanBehindMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 29
+ },
+ "buildPlanPreviewMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 31
+ },
+ "gridHelper": {
+  "m_FileID": 0,
+  "m_PathID": 551
+ },
+ "errorPointerLines": {
+  "m_FileID": 0,
+  "m_PathID": 339
+ },
+ "validBuildColor": {
+  "r": 0.0,
+  "g": 0.5737934112548828,
+  "b": 1.0,
+  "a": 0.501960813999176
+ },
+ "invalidBuildColor": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.501960813999176
+ },
+ "tooFarBuildColor": {
+  "r": 0.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 0.501960813999176
+ },
+ "buildShowDistance": 10.0,
+ "overlapVolumePercent": 0.5,
+ "rotation": 0,
+ "collisionMeshes": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1684
+  }
+ ],
+ "buildPlanPlacedAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1630
+ },
+ "buildPlanRemovedAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1631
+ },
+ "buildPartUI": {
+  "m_FileID": 0,
+  "m_PathID": 664
+ },
+ "__script__": "unknown"
+}

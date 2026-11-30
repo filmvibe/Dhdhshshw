@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 12331253760
+ },
+ "m_Name": "",
+ "skyManager": {
+  "m_FileID": 0,
+  "m_PathID": 646
+ },
+ "targetLength": 900.0,
+ "smoothCurve": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 0.0,
+    "inSlope": -0.04468219727277756,
+    "outSlope": -0.04468219727277756,
+    "weightedMode": 3,
+    "inWeight": 0.0,
+    "outWeight": 0.2987551987171173
+   },
+   {
+    "time": 1.0,
+    "value": 1.0034027099609375,
+    "inSlope": 0.007412592880427837,
+    "outSlope": 0.007412592880427837,
+    "weightedMode": 3,
+    "inWeight": 0.30013829469680786,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "timer": 0.0,
+ "__script__": "unknown"
+}

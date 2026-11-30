@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dWheelJoint",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 53,
+  "bytes[1]": 82,
+  "bytes[2]": 167,
+  "bytes[3]": 147,
+  "bytes[4]": 82,
+  "bytes[5]": 9,
+  "bytes[6]": 97,
+  "bytes[7]": 63,
+  "bytes[8]": 58,
+  "bytes[9]": 175,
+  "bytes[10]": 146,
+  "bytes[11]": 81,
+  "bytes[12]": 43,
+  "bytes[13]": 54,
+  "bytes[14]": 145,
+  "bytes[15]": 106
+ },
+ "m_ClassName": "Box3dWheelJoint",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

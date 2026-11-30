@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 26977763328
+ },
+ "m_Name": "",
+ "subdivisions": 4,
+ "centerMeshLowQuality": {
+  "m_FileID": 2,
+  "m_PathID": 168
+ },
+ "centerHighQualityMesh": {
+  "m_FileID": 2,
+  "m_PathID": 164
+ },
+ "centerRingHighQuality": {
+  "m_FileID": 2,
+  "m_PathID": 190
+ },
+ "lodCount": 4,
+ "lodMesh": {
+  "m_FileID": 2,
+  "m_PathID": 188
+ },
+ "material": {
+  "m_FileID": 2,
+  "m_PathID": 37
+ },
+ "useHighQualityMeshes": 0,
+ "collisionComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 281
+ },
+ "modifyComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 264
+ },
+ "__script__": "unknown"
+}

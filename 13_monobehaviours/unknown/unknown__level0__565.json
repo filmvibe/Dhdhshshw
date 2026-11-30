@@ -1,0 +1,226 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 44
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 15720251392
+ },
+ "m_Name": "",
+ "crosshairImage": {
+  "m_FileID": 0,
+  "m_PathID": 583
+ },
+ "crosshairAnchor": {
+  "m_FileID": 0,
+  "m_PathID": 425
+ },
+ "crosshairSprites": [
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 537
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 577
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 545
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 538
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 588
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 0,
+    "m_PathID": 0
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 568
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 541
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 540
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 576
+   },
+   "offset": {
+    "x": 5,
+    "y": -10
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 587
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 547
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 584
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 539
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 551
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 579
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 546
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 580
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  },
+  {
+   "sprite": {
+    "m_FileID": 2,
+    "m_PathID": 574
+   },
+   "offset": {
+    "x": 0,
+    "y": 0
+   }
+  }
+ ],
+ "crosshairText": {
+  "m_FileID": 0,
+  "m_PathID": 492
+ },
+ "rigidTransformPickupCounter": {
+  "m_FileID": 0,
+  "m_PathID": 504
+ },
+ "interact": {
+  "m_FileID": 0,
+  "m_PathID": 662
+ },
+ "sizeMultiplier": 0.5,
+ "__script__": "unknown"
+}

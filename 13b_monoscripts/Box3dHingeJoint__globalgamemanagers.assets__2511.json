@@ -1,0 +1,25 @@
+{
+ "m_Name": "Box3dHingeJoint",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 80,
+  "bytes[1]": 217,
+  "bytes[2]": 17,
+  "bytes[3]": 12,
+  "bytes[4]": 111,
+  "bytes[5]": 242,
+  "bytes[6]": 125,
+  "bytes[7]": 137,
+  "bytes[8]": 81,
+  "bytes[9]": 53,
+  "bytes[10]": 17,
+  "bytes[11]": 158,
+  "bytes[12]": 133,
+  "bytes[13]": 224,
+  "bytes[14]": 185,
+  "bytes[15]": 134
+ },
+ "m_ClassName": "Box3dHingeJoint",
+ "m_Namespace": "Box3d.Hybrid",
+ "m_AssemblyName": "Box3d.Hybrid"
+}

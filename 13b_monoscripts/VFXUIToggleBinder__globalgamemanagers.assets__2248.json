@@ -1,0 +1,25 @@
+{
+ "m_Name": "VFXUIToggleBinder",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 243,
+  "bytes[1]": 59,
+  "bytes[2]": 149,
+  "bytes[3]": 254,
+  "bytes[4]": 154,
+  "bytes[5]": 165,
+  "bytes[6]": 88,
+  "bytes[7]": 12,
+  "bytes[8]": 31,
+  "bytes[9]": 247,
+  "bytes[10]": 146,
+  "bytes[11]": 184,
+  "bytes[12]": 68,
+  "bytes[13]": 124,
+  "bytes[14]": 192,
+  "bytes[15]": 78
+ },
+ "m_ClassName": "VFXUIToggleBinder",
+ "m_Namespace": "UnityEngine.VFX.Utility",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

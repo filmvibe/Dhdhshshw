@@ -1,0 +1,25 @@
+{
+ "m_Name": "PlayerController",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 49,
+  "bytes[1]": 141,
+  "bytes[2]": 90,
+  "bytes[3]": 131,
+  "bytes[4]": 167,
+  "bytes[5]": 108,
+  "bytes[6]": 31,
+  "bytes[7]": 12,
+  "bytes[8]": 198,
+  "bytes[9]": 71,
+  "bytes[10]": 103,
+  "bytes[11]": 164,
+  "bytes[12]": 143,
+  "bytes[13]": 69,
+  "bytes[14]": 210,
+  "bytes[15]": 123
+ },
+ "m_ClassName": "PlayerController",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

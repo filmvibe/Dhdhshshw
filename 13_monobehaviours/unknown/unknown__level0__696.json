@@ -1,0 +1,65 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 88
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4412407808
+ },
+ "m_Name": "",
+ "maxVisibleNames": 10,
+ "namePrefab": {
+  "m_FileID": 2,
+  "m_PathID": 664
+ },
+ "nameContainer": {
+  "m_FileID": 0,
+  "m_PathID": 404
+ },
+ "nameOffset": {
+  "x": 0.0,
+  "y": 0.800000011920929,
+  "z": 0.0
+ },
+ "camera": {
+  "m_FileID": 0,
+  "m_PathID": 321
+ },
+ "labelScaling": {
+  "m_Curve": [
+   {
+    "time": 0.0,
+    "value": 1.0,
+    "inSlope": -0.5,
+    "outSlope": -0.5,
+    "weightedMode": 0,
+    "inWeight": 0.0,
+    "outWeight": 0.3333333432674408
+   },
+   {
+    "time": 1.0,
+    "value": 0.5,
+    "inSlope": -0.5,
+    "outSlope": -0.5,
+    "weightedMode": 0,
+    "inWeight": 0.3333333432674408,
+    "outWeight": 0.0
+   }
+  ],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "maxLabelDistance": 20.0,
+ "namingField": {
+  "m_FileID": 0,
+  "m_PathID": 609
+ },
+ "namingFieldContainer": {
+  "m_FileID": 0,
+  "m_PathID": 77
+ },
+ "__script__": "unknown"
+}

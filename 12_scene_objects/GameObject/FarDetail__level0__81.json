@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 221
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 613
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "FarDetail",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

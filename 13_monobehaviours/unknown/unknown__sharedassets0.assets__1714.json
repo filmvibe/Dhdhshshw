@@ -1,0 +1,32 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 980
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 19511902208
+ },
+ "m_Name": "",
+ "waitBeforeStarting": 2.0,
+ "rageColorOn": {
+  "r": 1.0,
+  "g": 0.0,
+  "b": 0.0,
+  "a": 1.0
+ },
+ "rageColorOff": {
+  "r": 0.349056601524353,
+  "g": 0.349056601524353,
+  "b": 0.349056601524353,
+  "a": 1.0
+ },
+ "rageAnimationDuration": 1.0,
+ "ragePointSound": {
+  "m_FileID": 0,
+  "m_PathID": 364
+ },
+ "ragePointDistortion": 0.05000000074505806,
+ "__script__": "unknown"
+}

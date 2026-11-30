@@ -1,0 +1,25 @@
+{
+ "m_Name": "PropRenderFeature",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 134,
+  "bytes[1]": 127,
+  "bytes[2]": 1,
+  "bytes[3]": 90,
+  "bytes[4]": 176,
+  "bytes[5]": 157,
+  "bytes[6]": 159,
+  "bytes[7]": 102,
+  "bytes[8]": 218,
+  "bytes[9]": 95,
+  "bytes[10]": 185,
+  "bytes[11]": 126,
+  "bytes[12]": 182,
+  "bytes[13]": 24,
+  "bytes[14]": 77,
+  "bytes[15]": 241
+ },
+ "m_ClassName": "PropRenderFeature",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

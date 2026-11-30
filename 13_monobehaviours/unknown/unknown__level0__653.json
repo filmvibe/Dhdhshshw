@@ -1,0 +1,27 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 29058138112
+ },
+ "m_Name": "",
+ "cloudTextureResolution": 128,
+ "cloudMeshResolution": 96,
+ "cloudComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 242
+ },
+ "material": {
+  "m_FileID": 2,
+  "m_PathID": 5
+ },
+ "cloudHeight": 500.0,
+ "cloudScale": 3000.0,
+ "perlinNoiseScale": 4.0,
+ "perlinNoisePow": 4.0,
+ "__script__": "unknown"
+}

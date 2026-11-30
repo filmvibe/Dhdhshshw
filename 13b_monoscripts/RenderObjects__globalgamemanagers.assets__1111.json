@@ -1,0 +1,25 @@
+{
+ "m_Name": "RenderObjects",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 113,
+  "bytes[1]": 31,
+  "bytes[2]": 205,
+  "bytes[3]": 67,
+  "bytes[4]": 12,
+  "bytes[5]": 237,
+  "bytes[6]": 82,
+  "bytes[7]": 209,
+  "bytes[8]": 24,
+  "bytes[9]": 119,
+  "bytes[10]": 28,
+  "bytes[11]": 156,
+  "bytes[12]": 113,
+  "bytes[13]": 225,
+  "bytes[14]": 50,
+  "bytes[15]": 56
+ },
+ "m_ClassName": "RenderObjects",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

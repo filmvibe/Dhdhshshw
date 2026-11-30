@@ -1,0 +1,96 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 144
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41926262784
+ },
+ "m_Name": "",
+ "m_Root": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Roots": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 247
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 231
+  }
+ ],
+ "m_QueueIndex": 2,
+ "m_Damping": 0.05000000074505806,
+ "m_DampingDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Elasticity": 0.05000000074505806,
+ "m_ElasticityDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Stiffness": 0.10000000149011612,
+ "m_StiffnessDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Inert": 0.8999999761581421,
+ "m_InertDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Friction": 0.0,
+ "m_FrictionDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_Radius": 0.0,
+ "m_RadiusDistrib": {
+  "m_Curve": [],
+  "m_PreInfinity": 2,
+  "m_PostInfinity": 2,
+  "m_RotationOrder": 4
+ },
+ "m_EndLength": 0.0,
+ "m_EndOffset": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_Gravity": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_Force": {
+  "x": 0.0,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "m_BlendWeight": 1.0,
+ "m_Colliders": [],
+ "m_Exclusions": [],
+ "m_FreezeAxis": 0,
+ "m_DistantDisable": 0,
+ "m_ReferenceObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_DistanceToObject": 20.0,
+ "__script__": "unknown"
+}

@@ -1,0 +1,97 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 930
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 4898947072
+ },
+ "m_Name": "",
+ "collisionCenter1": {
+  "x": -0.9100000262260437,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "collisionCenter2": {
+  "x": 0.8799999952316284,
+  "y": 0.0,
+  "z": 0.0
+ },
+ "collisionSize": {
+  "x": 2.450000047683716,
+  "y": 1.3600000143051147,
+  "z": 0.49000000953674316
+ },
+ "capsuleCollider": 1,
+ "collisionRadius": 0.15000000596046448,
+ "handCarryInfo": {
+  "m_FileID": 0,
+  "m_PathID": 1583
+ },
+ "holsterCarryInfo": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "carryOffset": 0.8999999761581421,
+ "carryRotationOffset": {
+  "x": 0.0,
+  "y": 90.0,
+  "z": 0.0
+ },
+ "commandShape": 3,
+ "preventPlayerRunningWhileHolding": 1,
+ "selfMaterial": 0,
+ "axeSpawnGroups": [
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 804
+   },
+   "posOffset": {
+    "x": 0.0,
+    "y": -0.10000000149011612,
+    "z": 0.0
+   },
+   "eulerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 804
+   },
+   "posOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "eulerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "prefab": {
+    "m_FileID": 0,
+    "m_PathID": 804
+   },
+   "posOffset": {
+    "x": 0.0,
+    "y": 0.10000000149011612,
+    "z": 0.0
+   },
+   "eulerOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   }
+  }
+ ],
+ "__script__": "unknown"
+}

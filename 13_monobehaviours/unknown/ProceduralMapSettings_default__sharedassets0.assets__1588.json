@@ -1,0 +1,75 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 9412018176
+ },
+ "m_Name": "ProceduralMapSettings_default",
+ "heightfield": {
+  "baseHeight": 0.5400000214576721,
+  "baseAmplitude": 1.0,
+  "frequency": 6.0,
+  "octaves": 5,
+  "gain": 0.5,
+  "lacunarity": 2.0999999046325684,
+  "scale": 0.10000000149011612,
+  "strength": 0.4580000042915344,
+  "gullyWeight": 1.0,
+  "gullyDirtCarveout": 0.27799999713897705,
+  "detail": 50.0,
+  "rounding": {
+   "x": 0.10000000149011612,
+   "y": 0.0,
+   "z": 0.10000000149011612,
+   "w": 2.0
+  },
+  "onset": {
+   "x": 1.25,
+   "y": 1.25,
+   "z": 2.799999952316284,
+   "w": 1.5
+  },
+  "assumedSlope": {
+   "x": 0.699999988079071,
+   "y": 1.0
+  },
+  "cellScale": 0.5,
+  "normalization": 0.5,
+  "erosionOctaves": 8,
+  "erosionGain": 0.25,
+  "erosionLacunarity": 4.0,
+  "terrainHeightOffset": {
+   "x": -1.0,
+   "y": -2.0
+  }
+ },
+ "foliage": [
+  {
+   "tree": {
+    "m_FileID": 0,
+    "m_PathID": 1684
+   },
+   "perlinSize": 80,
+   "density": 0.10000000149011612,
+   "sparsity": 5,
+   "maxSlope": 0.800000011920929
+  },
+  {
+   "tree": {
+    "m_FileID": 0,
+    "m_PathID": 1683
+   },
+   "perlinSize": 4,
+   "density": 0.009999999776482582,
+   "sparsity": 7,
+   "maxSlope": 0.800000011920929
+  }
+ ],
+ "seed": -2501,
+ "randomizeSeedOnGenerate": 1,
+ "__script__": "unknown"
+}

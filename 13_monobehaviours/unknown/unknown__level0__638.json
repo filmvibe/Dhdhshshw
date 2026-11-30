@@ -1,0 +1,30 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 91
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21743271936
+ },
+ "m_Name": "",
+ "chunkSize": 32.0,
+ "renderMaterial": {
+  "m_FileID": 2,
+  "m_PathID": 34
+ },
+ "atlasCopyComputeShader": {
+  "m_FileID": 2,
+  "m_PathID": 243
+ },
+ "generateTextureAtlas": 1,
+ "meshTextureResolution": 1024,
+ "highQualityShadows": 0,
+ "directionalLight": {
+  "m_FileID": 0,
+  "m_PathID": 338
+ },
+ "showShadowRays": 0,
+ "__script__": "unknown"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnBecameVisibleMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 19,
+  "bytes[1]": 33,
+  "bytes[2]": 153,
+  "bytes[3]": 61,
+  "bytes[4]": 184,
+  "bytes[5]": 36,
+  "bytes[6]": 158,
+  "bytes[7]": 30,
+  "bytes[8]": 5,
+  "bytes[9]": 225,
+  "bytes[10]": 224,
+  "bytes[11]": 73,
+  "bytes[12]": 43,
+  "bytes[13]": 43,
+  "bytes[14]": 189,
+  "bytes[15]": 195
+ },
+ "m_ClassName": "UnityOnBecameVisibleMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

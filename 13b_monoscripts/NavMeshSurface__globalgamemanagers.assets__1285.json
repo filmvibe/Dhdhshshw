@@ -1,0 +1,25 @@
+{
+ "m_Name": "NavMeshSurface",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 16,
+  "bytes[1]": 57,
+  "bytes[2]": 155,
+  "bytes[3]": 78,
+  "bytes[4]": 68,
+  "bytes[5]": 248,
+  "bytes[6]": 116,
+  "bytes[7]": 214,
+  "bytes[8]": 138,
+  "bytes[9]": 45,
+  "bytes[10]": 173,
+  "bytes[11]": 1,
+  "bytes[12]": 250,
+  "bytes[13]": 123,
+  "bytes[14]": 140,
+  "bytes[15]": 48
+ },
+ "m_ClassName": "NavMeshSurface",
+ "m_Namespace": "Unity.AI.Navigation",
+ "m_AssemblyName": "Unity.AI.Navigation"
+}

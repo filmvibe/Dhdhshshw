@@ -1,0 +1,25 @@
+{
+ "m_Name": "StyleSheet",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 237,
+  "bytes[1]": 85,
+  "bytes[2]": 72,
+  "bytes[3]": 122,
+  "bytes[4]": 21,
+  "bytes[5]": 3,
+  "bytes[6]": 146,
+  "bytes[7]": 120,
+  "bytes[8]": 206,
+  "bytes[9]": 9,
+  "bytes[10]": 227,
+  "bytes[11]": 82,
+  "bytes[12]": 215,
+  "bytes[13]": 239,
+  "bytes[14]": 23,
+  "bytes[15]": 27
+ },
+ "m_ClassName": "StyleSheet",
+ "m_Namespace": "UnityEngine.UIElements",
+ "m_AssemblyName": "UnityEngine"
+}

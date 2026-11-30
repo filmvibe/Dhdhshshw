@@ -1,0 +1,80 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 93
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 5301600256
+ },
+ "m_Name": "",
+ "combatBehavior": {
+  "m_FileID": 0,
+  "m_PathID": 682
+ },
+ "templates": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1600
+  }
+ ],
+ "templatesItShouldAttackIfHungry": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1595
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1599
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1591
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1597
+  }
+ ],
+ "templatesItShouldAttackIfNotHungry": [],
+ "templatesItShouldEatIfHungry": [
+  {
+   "m_FileID": 2,
+   "m_PathID": 1593
+  },
+  {
+   "m_FileID": 2,
+   "m_PathID": 1598
+  }
+ ],
+ "templatesItShouldFleeFrom": [],
+ "templatesItShouldHuddleTo": [],
+ "eatAudioGroup": {
+  "m_FileID": 2,
+  "m_PathID": 1614
+ },
+ "animationEventAudioGroups": [
+  {
+   "eventName": "startle",
+   "audioGroup": {
+    "m_FileID": 2,
+    "m_PathID": 1637
+   }
+  },
+  {
+   "eventName": "slurp",
+   "audioGroup": {
+    "m_FileID": 2,
+    "m_PathID": 1634
+   }
+  }
+ ],
+ "alertRadius": 10.0,
+ "alertMotionSetFilter": 0,
+ "minFleeHuddleInterval": 5.0,
+ "fleeTime": 2.0,
+ "huddleTime": 3.0,
+ "fleeSoundChance": 0.5,
+ "__script__": "unknown"
+}

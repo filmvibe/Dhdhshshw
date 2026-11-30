@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1098
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1193
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1178
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1952
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "rt_wood_plank",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

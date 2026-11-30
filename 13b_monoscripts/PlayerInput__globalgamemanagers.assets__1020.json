@@ -1,0 +1,25 @@
+{
+ "m_Name": "PlayerInput",
+ "m_ExecutionOrder": -100,
+ "m_PropertiesHash": {
+  "bytes[0]": 15,
+  "bytes[1]": 25,
+  "bytes[2]": 118,
+  "bytes[3]": 82,
+  "bytes[4]": 144,
+  "bytes[5]": 216,
+  "bytes[6]": 31,
+  "bytes[7]": 158,
+  "bytes[8]": 147,
+  "bytes[9]": 239,
+  "bytes[10]": 247,
+  "bytes[11]": 130,
+  "bytes[12]": 138,
+  "bytes[13]": 9,
+  "bytes[14]": 29,
+  "bytes[15]": 64
+ },
+ "m_ClassName": "PlayerInput",
+ "m_Namespace": "UnityEngine.InputSystem",
+ "m_AssemblyName": "Unity.InputSystem"
+}

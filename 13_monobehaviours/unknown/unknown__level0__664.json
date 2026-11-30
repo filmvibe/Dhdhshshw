@@ -1,0 +1,29 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 96
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 21290287104
+ },
+ "m_Name": "",
+ "gridLayoutContainer": {
+  "m_FileID": 0,
+  "m_PathID": 663
+ },
+ "buildPartButtonPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 574
+ },
+ "buildPartRequirementPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 540
+ },
+ "openMenuSound": {
+  "m_FileID": 2,
+  "m_PathID": 472
+ },
+ "__script__": "unknown"
+}

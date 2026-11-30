@@ -1,0 +1,25 @@
+{
+ "m_Name": "BlinkingImage",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 7,
+  "bytes[1]": 57,
+  "bytes[2]": 233,
+  "bytes[3]": 33,
+  "bytes[4]": 245,
+  "bytes[5]": 33,
+  "bytes[6]": 168,
+  "bytes[7]": 205,
+  "bytes[8]": 44,
+  "bytes[9]": 132,
+  "bytes[10]": 190,
+  "bytes[11]": 28,
+  "bytes[12]": 67,
+  "bytes[13]": 162,
+  "bytes[14]": 107,
+  "bytes[15]": 11
+ },
+ "m_ClassName": "BlinkingImage",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

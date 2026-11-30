@@ -1,0 +1,32 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 213
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 561
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 562
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 479
+   }
+  }
+ ],
+ "m_Layer": 0,
+ "m_Name": "Environment Meshes",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

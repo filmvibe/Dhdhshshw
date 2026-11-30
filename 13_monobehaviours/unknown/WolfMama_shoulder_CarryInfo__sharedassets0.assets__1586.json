@@ -1,0 +1,24 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 24310185984
+ },
+ "m_Name": "WolfMama_shoulder_CarryInfo",
+ "localPosition": {
+  "x": 0.20000000298023224,
+  "y": -1.2599999904632568,
+  "z": 0.47999998927116394
+ },
+ "localEulerAngles": {
+  "x": 9.65999984741211,
+  "y": -90.0,
+  "z": 0.0
+ },
+ "scaleLocalXByAspectRatio": 0,
+ "__script__": "unknown"
+}

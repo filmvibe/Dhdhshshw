@@ -1,0 +1,44 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1528
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1214
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1960
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1832
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1735
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1815
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Resolution",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

@@ -1,0 +1,35 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 36792434688
+ },
+ "m_Name": "wolf_mama_wow",
+ "clips": [
+  {
+   "m_FileID": 0,
+   "m_PathID": 404
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 462
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 504
+  },
+  {
+   "m_FileID": 0,
+   "m_PathID": 385
+  }
+ ],
+ "phonemes": "ooaa",
+ "phonemeFramerate": 8,
+ "pitchRandom": 0.05000000074505806,
+ "volume": 0.699999988079071,
+ "__script__": "unknown"
+}

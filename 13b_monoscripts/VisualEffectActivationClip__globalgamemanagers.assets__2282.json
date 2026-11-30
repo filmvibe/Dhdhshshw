@@ -1,0 +1,25 @@
+{
+ "m_Name": "VisualEffectActivationClip",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 15,
+  "bytes[1]": 114,
+  "bytes[2]": 62,
+  "bytes[3]": 132,
+  "bytes[4]": 87,
+  "bytes[5]": 186,
+  "bytes[6]": 98,
+  "bytes[7]": 201,
+  "bytes[8]": 16,
+  "bytes[9]": 28,
+  "bytes[10]": 47,
+  "bytes[11]": 122,
+  "bytes[12]": 80,
+  "bytes[13]": 122,
+  "bytes[14]": 56,
+  "bytes[15]": 103
+ },
+ "m_ClassName": "VisualEffectActivationClip",
+ "m_Namespace": "",
+ "m_AssemblyName": "Unity.VisualEffectGraph.Runtime"
+}

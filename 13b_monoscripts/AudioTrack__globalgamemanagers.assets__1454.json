@@ -1,0 +1,25 @@
+{
+ "m_Name": "AudioTrack",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 242,
+  "bytes[1]": 149,
+  "bytes[2]": 65,
+  "bytes[3]": 43,
+  "bytes[4]": 192,
+  "bytes[5]": 11,
+  "bytes[6]": 88,
+  "bytes[7]": 185,
+  "bytes[8]": 9,
+  "bytes[9]": 90,
+  "bytes[10]": 113,
+  "bytes[11]": 233,
+  "bytes[12]": 118,
+  "bytes[13]": 76,
+  "bytes[14]": 200,
+  "bytes[15]": 134
+ },
+ "m_ClassName": "AudioTrack",
+ "m_Namespace": "UnityEngine.Timeline",
+ "m_AssemblyName": "Unity.Timeline"
+}

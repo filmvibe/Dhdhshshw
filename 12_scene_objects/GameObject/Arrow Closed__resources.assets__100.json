@@ -1,0 +1,26 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 950
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 556
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1453
+   }
+  }
+ ],
+ "m_Layer": 5,
+ "m_Name": "Arrow Closed",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

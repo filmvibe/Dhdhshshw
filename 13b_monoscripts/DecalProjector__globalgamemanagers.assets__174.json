@@ -1,0 +1,25 @@
+{
+ "m_Name": "DecalProjector",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 153,
+  "bytes[1]": 163,
+  "bytes[2]": 120,
+  "bytes[3]": 178,
+  "bytes[4]": 93,
+  "bytes[5]": 127,
+  "bytes[6]": 127,
+  "bytes[7]": 14,
+  "bytes[8]": 224,
+  "bytes[9]": 30,
+  "bytes[10]": 106,
+  "bytes[11]": 79,
+  "bytes[12]": 237,
+  "bytes[13]": 221,
+  "bytes[14]": 150,
+  "bytes[15]": 103
+ },
+ "m_ClassName": "DecalProjector",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.Runtime"
+}

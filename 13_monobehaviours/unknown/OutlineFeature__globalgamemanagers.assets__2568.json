@@ -1,0 +1,18 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 0,
+  "m_PathID": 15837691904
+ },
+ "m_Name": "OutlineFeature",
+ "m_Active": 1,
+ "settings": {
+  "outlineWidth": 2.5,
+  "renderPassEvent": 600
+ },
+ "__script__": "unknown"
+}

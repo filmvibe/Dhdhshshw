@@ -1,0 +1,87 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 41506832384
+ },
+ "m_Name": "bp_cot",
+ "displayName": "Cot",
+ "meshMaterials": [
+  {
+   "mesh": {
+    "m_FileID": 0,
+    "m_PathID": 196
+   },
+   "material": {
+    "m_FileID": 0,
+    "m_PathID": 19
+   }
+  }
+ ],
+ "collisionShapes": [
+  {
+   "m00": 0.9814894199371338,
+   "m10": 0.0,
+   "m20": 0.0,
+   "m30": -0.5,
+   "m01": 0.0,
+   "m11": 0.1069866418838501,
+   "m21": 0.0,
+   "m31": 0.05349332094192505,
+   "m02": 0.0,
+   "m12": 0.0,
+   "m22": 1.0317597389221191,
+   "m32": 0.5,
+   "m03": 0.0,
+   "m13": 0.0,
+   "m23": 0.0,
+   "m33": 1.0
+  }
+ ],
+ "navPrevents": [
+  {
+   "cell": {
+    "x": -1,
+    "y": -1,
+    "z": 0
+   },
+   "side": 4
+  }
+ ],
+ "mask": 2,
+ "platformAttributes": 0,
+ "logicManager": 0,
+ "hideFromBlueprintTool": 0,
+ "stationTemplate": {
+  "m_FileID": 0,
+  "m_PathID": 1587
+ },
+ "clearTerrainCells": [
+  {
+   "x": -1,
+   "y": 0
+  }
+ ],
+ "placementStyle": 0,
+ "allowYOffsetPlacement": 0,
+ "allowXZOffsetPlacement": 1,
+ "rigidTransformPrefab": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "constructionRequirements": [
+  {
+   "req": 3,
+   "amount": 1
+  }
+ ],
+ "thumbnailAsset": {
+  "m_FileID": 0,
+  "m_PathID": 142
+ },
+ "__script__": "unknown"
+}

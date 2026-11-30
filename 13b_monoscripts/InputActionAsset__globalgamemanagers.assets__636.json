@@ -1,0 +1,25 @@
+{
+ "m_Name": "InputActionAsset",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 216,
+  "bytes[1]": 82,
+  "bytes[2]": 146,
+  "bytes[3]": 177,
+  "bytes[4]": 215,
+  "bytes[5]": 221,
+  "bytes[6]": 177,
+  "bytes[7]": 14,
+  "bytes[8]": 90,
+  "bytes[9]": 45,
+  "bytes[10]": 245,
+  "bytes[11]": 210,
+  "bytes[12]": 33,
+  "bytes[13]": 220,
+  "bytes[14]": 186,
+  "bytes[15]": 134
+ },
+ "m_ClassName": "InputActionAsset",
+ "m_Namespace": "UnityEngine.InputSystem",
+ "m_AssemblyName": "Unity.InputSystem"
+}

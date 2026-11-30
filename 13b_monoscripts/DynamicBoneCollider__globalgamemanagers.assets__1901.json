@@ -1,0 +1,25 @@
+{
+ "m_Name": "DynamicBoneCollider",
+ "m_ExecutionOrder": 10120,
+ "m_PropertiesHash": {
+  "bytes[0]": 192,
+  "bytes[1]": 155,
+  "bytes[2]": 49,
+  "bytes[3]": 233,
+  "bytes[4]": 155,
+  "bytes[5]": 205,
+  "bytes[6]": 1,
+  "bytes[7]": 131,
+  "bytes[8]": 10,
+  "bytes[9]": 66,
+  "bytes[10]": 78,
+  "bytes[11]": 25,
+  "bytes[12]": 168,
+  "bytes[13]": 205,
+  "bytes[14]": 15,
+  "bytes[15]": 62
+ },
+ "m_ClassName": "DynamicBoneCollider",
+ "m_Namespace": "",
+ "m_AssemblyName": "Assembly-CSharp"
+}

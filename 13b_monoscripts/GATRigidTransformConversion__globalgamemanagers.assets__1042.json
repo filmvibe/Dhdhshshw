@@ -1,0 +1,25 @@
+{
+ "m_Name": "GATRigidTransformConversion",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 143,
+  "bytes[1]": 91,
+  "bytes[2]": 49,
+  "bytes[3]": 170,
+  "bytes[4]": 96,
+  "bytes[5]": 192,
+  "bytes[6]": 26,
+  "bytes[7]": 42,
+  "bytes[8]": 219,
+  "bytes[9]": 197,
+  "bytes[10]": 242,
+  "bytes[11]": 42,
+  "bytes[12]": 213,
+  "bytes[13]": 41,
+  "bytes[14]": 127,
+  "bytes[15]": 197
+ },
+ "m_ClassName": "GATRigidTransformConversion",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

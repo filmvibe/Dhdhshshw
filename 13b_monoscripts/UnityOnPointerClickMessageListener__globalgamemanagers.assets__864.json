@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnPointerClickMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 126,
+  "bytes[1]": 156,
+  "bytes[2]": 173,
+  "bytes[3]": 127,
+  "bytes[4]": 113,
+  "bytes[5]": 249,
+  "bytes[6]": 204,
+  "bytes[7]": 82,
+  "bytes[8]": 246,
+  "bytes[9]": 153,
+  "bytes[10]": 187,
+  "bytes[11]": 210,
+  "bytes[12]": 210,
+  "bytes[13]": 167,
+  "bytes[14]": 87,
+  "bytes[15]": 52
+ },
+ "m_ClassName": "UnityOnPointerClickMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

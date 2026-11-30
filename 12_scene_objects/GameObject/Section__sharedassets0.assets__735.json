@@ -1,0 +1,20 @@
+{
+ "m_Component": [
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1489
+   }
+  },
+  {
+   "component": {
+    "m_FileID": 0,
+    "m_PathID": 1963
+   }
+  }
+ ],
+ "m_Layer": 6,
+ "m_Name": "Section",
+ "m_Tag": 0,
+ "m_IsActive": true
+}

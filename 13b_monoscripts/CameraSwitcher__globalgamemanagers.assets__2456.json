@@ -1,0 +1,25 @@
+{
+ "m_Name": "CameraSwitcher",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 143,
+  "bytes[1]": 230,
+  "bytes[2]": 212,
+  "bytes[3]": 240,
+  "bytes[4]": 149,
+  "bytes[5]": 206,
+  "bytes[6]": 131,
+  "bytes[7]": 143,
+  "bytes[8]": 83,
+  "bytes[9]": 150,
+  "bytes[10]": 209,
+  "bytes[11]": 134,
+  "bytes[12]": 113,
+  "bytes[13]": 64,
+  "bytes[14]": 169,
+  "bytes[15]": 182
+ },
+ "m_ClassName": "CameraSwitcher",
+ "m_Namespace": "UnityEngine.Rendering",
+ "m_AssemblyName": "Unity.RenderPipelines.Core.Runtime"
+}

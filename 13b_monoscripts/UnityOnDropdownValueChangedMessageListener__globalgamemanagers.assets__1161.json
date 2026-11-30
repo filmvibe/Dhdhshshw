@@ -1,0 +1,25 @@
+{
+ "m_Name": "UnityOnDropdownValueChangedMessageListener",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 185,
+  "bytes[1]": 128,
+  "bytes[2]": 1,
+  "bytes[3]": 104,
+  "bytes[4]": 44,
+  "bytes[5]": 186,
+  "bytes[6]": 131,
+  "bytes[7]": 120,
+  "bytes[8]": 103,
+  "bytes[9]": 117,
+  "bytes[10]": 201,
+  "bytes[11]": 228,
+  "bytes[12]": 21,
+  "bytes[13]": 184,
+  "bytes[14]": 154,
+  "bytes[15]": 97
+ },
+ "m_ClassName": "UnityOnDropdownValueChangedMessageListener",
+ "m_Namespace": "Unity.VisualScripting",
+ "m_AssemblyName": "Unity.VisualScripting.Core"
+}

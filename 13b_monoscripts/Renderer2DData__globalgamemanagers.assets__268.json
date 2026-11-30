@@ -1,0 +1,25 @@
+{
+ "m_Name": "Renderer2DData",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 90,
+  "bytes[1]": 251,
+  "bytes[2]": 67,
+  "bytes[3]": 211,
+  "bytes[4]": 165,
+  "bytes[5]": 40,
+  "bytes[6]": 247,
+  "bytes[7]": 85,
+  "bytes[8]": 162,
+  "bytes[9]": 30,
+  "bytes[10]": 212,
+  "bytes[11]": 42,
+  "bytes[12]": 121,
+  "bytes[13]": 57,
+  "bytes[14]": 21,
+  "bytes[15]": 244
+ },
+ "m_ClassName": "Renderer2DData",
+ "m_Namespace": "UnityEngine.Rendering.Universal",
+ "m_AssemblyName": "Unity.RenderPipelines.Universal.2D.Runtime"
+}

@@ -1,0 +1,25 @@
+{
+ "m_Name": "TextMeshProUGUI",
+ "m_ExecutionOrder": -100,
+ "m_PropertiesHash": {
+  "bytes[0]": 207,
+  "bytes[1]": 98,
+  "bytes[2]": 170,
+  "bytes[3]": 217,
+  "bytes[4]": 127,
+  "bytes[5]": 108,
+  "bytes[6]": 45,
+  "bytes[7]": 213,
+  "bytes[8]": 212,
+  "bytes[9]": 130,
+  "bytes[10]": 226,
+  "bytes[11]": 80,
+  "bytes[12]": 156,
+  "bytes[13]": 108,
+  "bytes[14]": 149,
+  "bytes[15]": 40
+ },
+ "m_ClassName": "TextMeshProUGUI",
+ "m_Namespace": "TMPro",
+ "m_AssemblyName": "Unity.TextMeshPro"
+}

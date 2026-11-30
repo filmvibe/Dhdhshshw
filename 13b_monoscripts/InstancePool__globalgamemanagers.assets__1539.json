@@ -1,0 +1,25 @@
+{
+ "m_Name": "InstancePool",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 72,
+  "bytes[1]": 154,
+  "bytes[2]": 136,
+  "bytes[3]": 212,
+  "bytes[4]": 136,
+  "bytes[5]": 17,
+  "bytes[6]": 239,
+  "bytes[7]": 102,
+  "bytes[8]": 176,
+  "bytes[9]": 174,
+  "bytes[10]": 109,
+  "bytes[11]": 129,
+  "bytes[12]": 135,
+  "bytes[13]": 95,
+  "bytes[14]": 130,
+  "bytes[15]": 160
+ },
+ "m_ClassName": "InstancePool",
+ "m_Namespace": "GAT",
+ "m_AssemblyName": "Assembly-CSharp"
+}

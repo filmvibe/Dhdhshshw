@@ -1,0 +1,44 @@
+{
+ "m_GameObject": {
+  "m_FileID": 0,
+  "m_PathID": 0
+ },
+ "m_Enabled": 1,
+ "m_Script": {
+  "m_FileID": 16777216,
+  "m_PathID": 34745614336
+ },
+ "m_Name": "GAT_Station_bed_small",
+ "slots": [
+  {
+   "position": {
+    "x": -0.25,
+    "y": 0.07999999821186066,
+    "z": 0.44999998807907104
+   },
+   "rotation": {
+    "x": 0.0,
+    "y": -20.0,
+    "z": 0.0
+   }
+  },
+  {
+   "position": {
+    "x": -0.75,
+    "y": 0.07999999821186066,
+    "z": 0.550000011920929
+   },
+   "rotation": {
+    "x": 0.0,
+    "y": 160.0,
+    "z": 0.0
+   }
+  }
+ ],
+ "setAnimationMotionSet": 3,
+ "alsoAssignAsIdleAnimation": 0,
+ "playAnimationWhenReached": 9,
+ "delayJumpAnimationTime": 0.4099999964237213,
+ "jumpTransitionTime": 0.30000001192092896,
+ "__script__": "unknown"
+}

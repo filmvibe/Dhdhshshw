@@ -1,0 +1,25 @@
+{
+ "m_Name": "Button",
+ "m_ExecutionOrder": 0,
+ "m_PropertiesHash": {
+  "bytes[0]": 145,
+  "bytes[1]": 82,
+  "bytes[2]": 4,
+  "bytes[3]": 218,
+  "bytes[4]": 200,
+  "bytes[5]": 172,
+  "bytes[6]": 173,
+  "bytes[7]": 153,
+  "bytes[8]": 240,
+  "bytes[9]": 118,
+  "bytes[10]": 214,
+  "bytes[11]": 231,
+  "bytes[12]": 42,
+  "bytes[13]": 218,
+  "bytes[14]": 10,
+  "bytes[15]": 15
+ },
+ "m_ClassName": "Button",
+ "m_Namespace": "UnityEngine.UI",
+ "m_AssemblyName": "UnityEngine.UI"
+}
